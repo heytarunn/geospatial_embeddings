@@ -1,0 +1,4 @@
+pair,global_mean_abs_angle_diff_deg,mean_agreement_changes,spearman_local_distortion_vs_agreement_changes,spearman_local_distortion_vs_agreement_all
+AE vs TESSERA,16.43856,0.6731483,0.09436917864768876,0.06106825930508511
+AE vs Prithvi,36.141045,0.45032224,0.22032133564811648,0.011112082917273888
+TESSERA vs Prithvi,51.69574,0.44367808,0.19536920886913436,0.02420004062339398

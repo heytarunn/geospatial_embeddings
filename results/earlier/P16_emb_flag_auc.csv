@@ -1,0 +1,169 @@
+product,L,h,type,events,algorithm,n_events,flag_auc
+AE,2022,1,deforestation,changes in L+1,mean-K,1685,0.586901726117442
+AE,2022,1,deforestation,changes in L+1,trend,1685,0.6120251561512118
+AE,2022,1,deforestation,changes in L+1,damped trend,1685,0.6120245811346938
+AE,2022,1,deforestation,changes in L+1,Ridge,1685,0.4879760486453022
+AE,2022,1,deforestation,changes in L+1,PCA-Ridge,1685,0.3628977984808064
+AE,2022,1,deforestation,changes in L+1,kNN,1685,0.4405159376780669
+AE,2022,1,deforestation,changes in L+1,MLP,1685,0.48457677004459665
+AE,2022,1,deforestation,changes in L+1,GRU,1685,0.43406345827529547
+AE,2022,1,deforestation,changes in L+1,transformer full,1685,0.32493159357065815
+AE,2022,1,deforestation,changes in L+1,transformer time only,1685,0.4781326146904672
+AE,2022,1,deforestation,changes in L+1,transformer space only,1685,0.32455473869743423
+AE,2022,1,deforestation,changes in L+1,actual movement to L+1 (ceiling),1685,0.9159650598058251
+AE,2022,1,deforestation,changes in L+2 only,mean-K,1692,0.5005756371384176
+AE,2022,1,deforestation,changes in L+2 only,trend,1692,0.4924352935863934
+AE,2022,1,deforestation,changes in L+2 only,damped trend,1692,0.49243638432469444
+AE,2022,1,deforestation,changes in L+2 only,Ridge,1692,0.46604256257183874
+AE,2022,1,deforestation,changes in L+2 only,PCA-Ridge,1692,0.3970548375225319
+AE,2022,1,deforestation,changes in L+2 only,kNN,1692,0.4362487731920958
+AE,2022,1,deforestation,changes in L+2 only,MLP,1692,0.46844684974054607
+AE,2022,1,deforestation,changes in L+2 only,GRU,1692,0.4247141883892653
+AE,2022,1,deforestation,changes in L+2 only,transformer full,1692,0.3173568258730106
+AE,2022,1,deforestation,changes in L+2 only,transformer time only,1692,0.41708204708019175
+AE,2022,1,deforestation,changes in L+2 only,transformer space only,1692,0.3756450898997415
+AE,2022,1,deforestation,changes in L+2 only,actual movement to L+1 (ceiling),1692,0.6163641067693182
+AE,2022,1,deforestation,changes by L+2,mean-K,3377,0.543649211295852
+AE,2022,1,deforestation,changes by L+2,trend,3377,0.5521062792013531
+AE,2022,1,deforestation,changes by L+2,damped trend,3377,0.552106538788671
+AE,2022,1,deforestation,changes by L+2,Ridge,3377,0.4769865732421929
+AE,2022,1,deforestation,changes by L+2,PCA-Ridge,3377,0.3800117191377799
+AE,2022,1,deforestation,changes by L+2,kNN,3377,0.4383779328482585
+AE,2022,1,deforestation,changes by L+2,MLP,3377,0.4764950924744298
+AE,2022,1,deforestation,changes by L+2,GRU,3377,0.42937913353524126
+AE,2022,1,deforestation,changes by L+2,transformer full,3377,0.32113635905942933
+AE,2022,1,deforestation,changes by L+2,transformer time only,3377,0.44754405668141006
+AE,2022,1,deforestation,changes by L+2,transformer space only,3377,0.3501528655065263
+AE,2022,1,deforestation,changes by L+2,actual movement to L+1 (ceiling),3377,0.765854070010809
+AE,2022,2,deforestation,changes in L+1,mean-K,1685,0.586901726117442
+AE,2022,2,deforestation,changes in L+1,trend,1685,0.6120438031154395
+AE,2022,2,deforestation,changes in L+1,damped trend,1685,0.6120245811346938
+AE,2022,2,deforestation,changes in L+1,Ridge,1685,0.6057669501863191
+AE,2022,2,deforestation,changes in L+1,PCA-Ridge,1685,0.48706678323985675
+AE,2022,2,deforestation,changes in L+1,kNN,1685,0.5172502491053701
+AE,2022,2,deforestation,changes in L+1,MLP,1685,0.5819649081109913
+AE,2022,2,deforestation,changes in L+1,GRU,1685,0.5423400269819656
+AE,2022,2,deforestation,changes in L+1,Ridge (iterated),1685,0.46345687882676917
+AE,2022,2,deforestation,changes in L+1,kNN (iterated),1685,0.442498758922682
+AE,2022,2,deforestation,changes in L+1,MLP (iterated),1685,0.48593178277847426
+AE,2022,2,deforestation,changes in L+1,GRU (iterated),1685,0.4304165666092289
+AE,2022,2,deforestation,changes in L+1,transformer full,1685,0.4664843134124793
+AE,2022,2,deforestation,changes in L+1,transformer time only,1685,0.5923759928960817
+AE,2022,2,deforestation,changes in L+1,transformer space only,1685,0.5359924470211269
+AE,2022,2,deforestation,changes in L+1,actual movement to L+2 (ceiling),1685,0.816221763608519
+AE,2022,2,deforestation,changes in L+2 only,mean-K,1692,0.5005756371384176
+AE,2022,2,deforestation,changes in L+2 only,trend,1692,0.4924353208548508
+AE,2022,2,deforestation,changes in L+2 only,damped trend,1692,0.492436466130067
+AE,2022,2,deforestation,changes in L+2 only,Ridge,1692,0.5432891398895868
+AE,2022,2,deforestation,changes in L+2 only,PCA-Ridge,1692,0.5230591348132907
+AE,2022,2,deforestation,changes in L+2 only,kNN,1692,0.5093144687962677
+AE,2022,2,deforestation,changes in L+2 only,MLP,1692,0.517693847646983
+AE,2022,2,deforestation,changes in L+2 only,GRU,1692,0.48810918006802284
+AE,2022,2,deforestation,changes in L+2 only,Ridge (iterated),1692,0.44035752983551013
+AE,2022,2,deforestation,changes in L+2 only,kNN (iterated),1692,0.4473110955789977
+AE,2022,2,deforestation,changes in L+2 only,MLP (iterated),1692,0.48296438564928706
+AE,2022,2,deforestation,changes in L+2 only,GRU (iterated),1692,0.43584173692657435
+AE,2022,2,deforestation,changes in L+2 only,transformer full,1692,0.46810103116217516
+AE,2022,2,deforestation,changes in L+2 only,transformer time only,1692,0.5924763653371221
+AE,2022,2,deforestation,changes in L+2 only,transformer space only,1692,0.5228619020599901
+AE,2022,2,deforestation,changes in L+2 only,actual movement to L+2 (ceiling),1692,0.8906530490171248
+AE,2022,2,deforestation,changes by L+2,mean-K,3377,0.543649211295852
+AE,2022,2,deforestation,changes by L+2,trend,3377,0.5521155970198174
+AE,2022,2,deforestation,changes by L+2,damped trend,3377,0.5521065797761423
+AE,2022,2,deforestation,changes by L+2,Ridge,3377,0.5744632916070856
+AE,2022,2,deforestation,changes by L+2,PCA-Ridge,3377,0.5051002623225485
+AE,2022,2,deforestation,changes by L+2,kNN,3377,0.5132741341266904
+AE,2022,2,deforestation,changes by L+2,MLP,3377,0.5497627658826519
+AE,2022,2,deforestation,changes by L+2,GRU,3377,0.5151683974355068
+AE,2022,2,deforestation,changes by L+2,Ridge (iterated),3377,0.4518832636377818
+AE,2022,2,deforestation,changes by L+2,kNN (iterated),3377,0.44490991486656295
+AE,2022,2,deforestation,changes by L+2,MLP (iterated),3377,0.4844450087356597
+AE,2022,2,deforestation,changes by L+2,GRU (iterated),3377,0.4331347745384408
+AE,2022,2,deforestation,changes by L+2,transformer full,3377,0.467294347890562
+AE,2022,2,deforestation,changes by L+2,transformer time only,3377,0.5924262831448943
+AE,2022,2,deforestation,changes by L+2,transformer space only,3377,0.5294135657435897
+AE,2022,2,deforestation,changes by L+2,actual movement to L+2 (ceiling),3377,0.8535145485985576
+TE,2022,1,deforestation,changes in L+1,mean-K,1685,0.6728560166853366
+TE,2022,1,deforestation,changes in L+1,trend,1685,0.6773272082208743
+TE,2022,1,deforestation,changes in L+1,damped trend,1685,0.6773248260095852
+TE,2022,1,deforestation,changes in L+1,Ridge,1685,0.6702827356219173
+TE,2022,1,deforestation,changes in L+1,PCA-Ridge,1685,0.35465729152433867
+TE,2022,1,deforestation,changes in L+1,kNN,1685,0.5656732389229229
+TE,2022,1,deforestation,changes in L+1,MLP,1685,0.6759240036264376
+TE,2022,1,deforestation,changes in L+1,GRU,1685,0.6860866538939981
+TE,2022,1,deforestation,changes in L+1,transformer full,1685,0.5011114795476208
+TE,2022,1,deforestation,changes in L+1,transformer time only,1685,0.3627458298296117
+TE,2022,1,deforestation,changes in L+1,transformer space only,1685,0.3527162821951064
+TE,2022,1,deforestation,changes in L+1,actual movement to L+1 (ceiling),1685,0.8879971325842968
+TE,2022,1,deforestation,changes in L+2 only,mean-K,1692,0.5571487697235481
+TE,2022,1,deforestation,changes in L+2 only,trend,1692,0.5999489316327414
+TE,2022,1,deforestation,changes in L+2 only,damped trend,1692,0.5999483862635908
+TE,2022,1,deforestation,changes in L+2 only,Ridge,1692,0.6334871437948661
+TE,2022,1,deforestation,changes in L+2 only,PCA-Ridge,1692,0.3492921981016354
+TE,2022,1,deforestation,changes in L+2 only,kNN,1692,0.5857102157022249
+TE,2022,1,deforestation,changes in L+2 only,MLP,1692,0.6236321596334771
+TE,2022,1,deforestation,changes in L+2 only,GRU,1692,0.6401182054911693
+TE,2022,1,deforestation,changes in L+2 only,transformer full,1692,0.4390690406803938
+TE,2022,1,deforestation,changes in L+2 only,transformer time only,1692,0.36631423276049935
+TE,2022,1,deforestation,changes in L+2 only,transformer space only,1692,0.3982839632456096
+TE,2022,1,deforestation,changes in L+2 only,actual movement to L+1 (ceiling),1692,0.6699266380326049
+TE,2022,1,deforestation,changes by L+2,mean-K,3377,0.6148824715685625
+TE,2022,1,deforestation,changes by L+2,trend,3377,0.6385578733120437
+TE,2022,1,deforestation,changes by L+2,damped trend,3377,0.6385564114255692
+TE,2022,1,deforestation,changes by L+2,Ridge,3377,0.6518468039158555
+TE,2022,1,deforestation,changes by L+2,PCA-Ridge,3377,0.3519691843075149
+TE,2022,1,deforestation,changes by L+2,kNN,3377,0.5757124940933638
+TE,2022,1,deforestation,changes by L+2,MLP,3377,0.6497238851674239
+TE,2022,1,deforestation,changes by L+2,GRU,3377,0.6630547869417961
+TE,2022,1,deforestation,changes by L+2,transformer full,3377,0.4700259579120425
+TE,2022,1,deforestation,changes by L+2,transformer time only,3377,0.36453372966942865
+TE,2022,1,deforestation,changes by L+2,transformer space only,3377,0.37554735010669993
+TE,2022,1,deforestation,changes by L+2,actual movement to L+1 (ceiling),3377,0.778735872062691
+TE,2022,2,deforestation,changes in L+1,mean-K,1685,0.6728560166853366
+TE,2022,2,deforestation,changes in L+1,trend,1685,0.6775547504715821
+TE,2022,2,deforestation,changes in L+1,damped trend,1685,0.677324935536541
+TE,2022,2,deforestation,changes in L+1,Ridge,1685,0.7174174146216843
+TE,2022,2,deforestation,changes in L+1,PCA-Ridge,1685,0.4046028155546897
+TE,2022,2,deforestation,changes in L+1,kNN,1685,0.6098473221617664
+TE,2022,2,deforestation,changes in L+1,MLP,1685,0.6968846426505085
+TE,2022,2,deforestation,changes in L+1,GRU,1685,0.7131586506169516
+TE,2022,2,deforestation,changes in L+1,Ridge (iterated),1685,0.6667953973487357
+TE,2022,2,deforestation,changes in L+1,kNN (iterated),1685,0.5313472171527975
+TE,2022,2,deforestation,changes in L+1,MLP (iterated),1685,0.6524944627278401
+TE,2022,2,deforestation,changes in L+1,GRU (iterated),1685,0.6358922846200332
+TE,2022,2,deforestation,changes in L+1,transformer full,1685,0.5652694130368292
+TE,2022,2,deforestation,changes in L+1,transformer time only,1685,0.37886135229098905
+TE,2022,2,deforestation,changes in L+1,transformer space only,1685,0.4001123198931893
+TE,2022,2,deforestation,changes in L+1,actual movement to L+2 (ceiling),1685,0.8735222965393041
+TE,2022,2,deforestation,changes in L+2 only,mean-K,1692,0.5571487697235481
+TE,2022,2,deforestation,changes in L+2 only,trend,1692,0.6007569505662131
+TE,2022,2,deforestation,changes in L+2 only,damped trend,1692,0.5999484680689635
+TE,2022,2,deforestation,changes in L+2 only,Ridge,1692,0.6687708371918202
+TE,2022,2,deforestation,changes in L+2 only,PCA-Ridge,1692,0.47948086746853386
+TE,2022,2,deforestation,changes in L+2 only,kNN,1692,0.6786235853396919
+TE,2022,2,deforestation,changes in L+2 only,MLP,1692,0.6468900269652322
+TE,2022,2,deforestation,changes in L+2 only,GRU,1692,0.6802084008227656
+TE,2022,2,deforestation,changes in L+2 only,Ridge (iterated),1692,0.6447760943322838
+TE,2022,2,deforestation,changes in L+2 only,kNN (iterated),1692,0.585383348701836
+TE,2022,2,deforestation,changes in L+2 only,MLP (iterated),1692,0.6322010542640123
+TE,2022,2,deforestation,changes in L+2 only,GRU (iterated),1692,0.619903061724226
+TE,2022,2,deforestation,changes in L+2 only,transformer full,1692,0.5240010418732253
+TE,2022,2,deforestation,changes in L+2 only,transformer time only,1692,0.3843202224408062
+TE,2022,2,deforestation,changes in L+2 only,transformer space only,1692,0.4375988345243105
+TE,2022,2,deforestation,changes in L+2 only,actual movement to L+2 (ceiling),1692,0.8949099824587468
+TE,2022,2,deforestation,changes by L+2,mean-K,3377,0.6148824715685625
+TE,2022,2,deforestation,changes by L+2,trend,3377,0.6390762555234375
+TE,2022,2,deforestation,changes by L+2,damped trend,3377,0.638556507063002
+TE,2022,2,deforestation,changes by L+2,Ridge,3377,0.6930437074818174
+TE,2022,2,deforestation,changes by L+2,PCA-Ridge,3377,0.44211944683636695
+TE,2022,2,deforestation,changes by L+2,kNN,3377,0.6443067350421484
+TE,2022,2,deforestation,changes by L+2,MLP,3377,0.6718355192452709
+TE,2022,2,deforestation,changes by L+2,GRU,3377,0.6966493753277119
+TE,2022,2,deforestation,changes by L+2,Ridge (iterated),3377,0.6557629245314907
+TE,2022,2,deforestation,changes by L+2,kNN (iterated),3377,0.5584212872093486
+TE,2022,2,deforestation,changes by L+2,MLP (iterated),3377,0.6423267259434763
+TE,2022,2,deforestation,changes by L+2,GRU (iterated),3377,0.6278811015759983
+TE,2022,2,deforestation,changes by L+2,transformer full,3377,0.5445924559717366
+TE,2022,2,deforestation,changes by L+2,transformer time only,3377,0.3815964450637135
+TE,2022,2,deforestation,changes by L+2,transformer space only,3377,0.41889442908947505
+TE,2022,2,deforestation,changes by L+2,actual movement to L+2 (ceiling),3377,0.884238306185646

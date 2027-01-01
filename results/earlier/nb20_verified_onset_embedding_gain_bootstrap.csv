@@ -1,0 +1,97 @@
+type,regime,label,comparison,diff,lo,hi
+built_gain,all,raw,history + embeddings - history,0.0026175449053570943,0.0011493101174099407,0.004096175005873262
+built_gain,all,raw,own history + embeddings - history,-0.006964528240406387,-0.010441444672083206,-0.003634077175651535
+built_gain,zero history (onset),raw,history + embeddings - history,0.009757879562297789,0.006095388110040317,0.01325565654751747
+built_gain,zero history (onset),raw,own history + embeddings - history,-0.03007074541221577,-0.04382814567419898,-0.016817911672622896
+built_gain,"onset, isolated",raw,history + embeddings - history,0.04039139846366396,-0.0007778203400789966,0.08525299281911707
+built_gain,"onset, isolated",raw,own history + embeddings - history,0.03485741326009317,-0.03188109574396468,0.11196737642376234
+built_gain,"onset, frontier",raw,history + embeddings - history,0.016699822577598444,0.011254620981008347,0.021629601382910278
+built_gain,"onset, frontier",raw,own history + embeddings - history,-0.02312701764334585,-0.03874516536845318,-0.009953066894721694
+built_gain,all,verified,history + embeddings - history,0.003570838304352897,-0.0013871511537008523,0.008639309686211162
+built_gain,all,verified,own history + embeddings - history,-0.020356952833154196,-0.03377482491095448,-0.009148685131114873
+built_gain,zero history (onset),verified,history + embeddings - history,0.010627350882167208,-0.004367544597525988,0.023319975221226284
+built_gain,zero history (onset),verified,own history + embeddings - history,-0.06853610147327299,-0.11350300945728797,-0.03166935238228222
+built_gain,"onset, isolated",verified,history + embeddings - history,0.053830740068615324,-0.058950167057927716,0.17669040191469543
+built_gain,"onset, isolated",verified,own history + embeddings - history,-0.01563734973827996,-0.16173964747300335,0.11373469352085197
+built_gain,"onset, frontier",verified,history + embeddings - history,0.01764188455503296,-0.0022154940399950946,0.03427805452508089
+built_gain,"onset, frontier",verified,own history + embeddings - history,-0.061799131666956275,-0.10962754009902274,-0.01816156770301787
+crop_expansion,all,raw,history + embeddings - history,0.008013860531694228,-0.0023217159113141754,0.019142510918329903
+crop_expansion,all,raw,own history + embeddings - history,-0.013327327420374901,-0.031355019060675046,0.003070990895869908
+crop_expansion,zero history (onset),raw,history + embeddings - history,0.02100002981429605,0.003997363624449949,0.03879451970357388
+crop_expansion,zero history (onset),raw,own history + embeddings - history,-0.007126935742814422,-0.03593264491118557,0.01838068093394758
+crop_expansion,"onset, isolated",raw,history + embeddings - history,0.05447255327475836,0.020687884482780083,0.08912663290000408
+crop_expansion,"onset, isolated",raw,own history + embeddings - history,0.053749684261541975,0.018391584044273723,0.10139186943236718
+crop_expansion,"onset, frontier",raw,history + embeddings - history,0.003271167982434098,-0.028616223142537263,0.03626730538598166
+crop_expansion,"onset, frontier",raw,own history + embeddings - history,-0.04677431916089825,-0.09646506355196251,0.005757407674945423
+crop_expansion,all,verified,history + embeddings - history,0.04248964249796128,-0.006940537429426144,0.10207319647943008
+crop_expansion,all,verified,own history + embeddings - history,0.036195110969690525,-0.03562367611898676,0.10645861061668249
+crop_expansion,zero history (onset),verified,history + embeddings - history,0.07172912838443629,0.009722357270960833,0.142762823733237
+crop_expansion,zero history (onset),verified,own history + embeddings - history,0.06321579679704087,-0.03386731988549885,0.1520936959025624
+crop_expansion,"onset, isolated",verified,history + embeddings - history,0.12402678199293427,0.019863640335623073,0.2511135662797566
+crop_expansion,"onset, isolated",verified,own history + embeddings - history,0.13973645188975248,0.025488891318918478,0.33212186272205796
+crop_expansion,"onset, frontier",verified,history + embeddings - history,0.08490106286716875,-0.027666304726742575,0.1978990214727583
+crop_expansion,"onset, frontier",verified,own history + embeddings - history,0.06302189707407996,-0.124931208262618,0.23523914620345113
+tree_gain,all,raw,history + embeddings - history,0.006503329877802666,0.0030523345235287493,0.010360205937153154
+tree_gain,all,raw,own history + embeddings - history,3.2338435788092923e-06,-0.0039979911932935515,0.004267649225286678
+tree_gain,zero history (onset),raw,history + embeddings - history,0.022218074413297872,0.014168005850422763,0.03145251345867054
+tree_gain,zero history (onset),raw,own history + embeddings - history,0.004476995069348233,-0.005829347246491498,0.014810906885263583
+tree_gain,"onset, isolated",raw,history + embeddings - history,0.11939026202763958,0.06189395519890845,0.19039091209008804
+tree_gain,"onset, isolated",raw,own history + embeddings - history,0.11551322001000175,0.057100914544937334,0.18854736009372342
+tree_gain,"onset, frontier",raw,history + embeddings - history,0.019540889985624088,0.005463034026430747,0.033242448622092545
+tree_gain,"onset, frontier",raw,own history + embeddings - history,0.00204401449331576,-0.012995044371024814,0.01863734753007716
+tree_gain,all,verified,history + embeddings - history,0.007772657770120928,0.0015542366872726894,0.014400195448668681
+tree_gain,all,verified,own history + embeddings - history,0.002390009110389113,-0.004225561315212572,0.0097335792738455
+tree_gain,zero history (onset),verified,history + embeddings - history,0.020794160257353367,0.007988570405020204,0.03758740853623584
+tree_gain,zero history (onset),verified,own history + embeddings - history,0.008023784399984912,-0.00530071482929528,0.025632917327261324
+tree_gain,"onset, isolated",verified,history + embeddings - history,0.08789204753535651,0.004192687127822639,0.27199647448383063
+tree_gain,"onset, isolated",verified,own history + embeddings - history,0.08452988998705852,0.0017893955810097512,0.26626045627157735
+tree_gain,"onset, frontier",verified,history + embeddings - history,0.02447468718235435,0.00254060662797341,0.04659009163934297
+tree_gain,"onset, frontier",verified,own history + embeddings - history,0.009140584111921701,-0.011095274144348641,0.031011628699261086
+water_gain,all,raw,history + embeddings - history,0.044625048350247554,0.030236729175025907,0.06044621571604102
+water_gain,all,raw,own history + embeddings - history,0.034793683276653775,0.0196235012130777,0.05195384355913153
+water_gain,zero history (onset),raw,history + embeddings - history,0.10442593262961336,0.0802698767610196,0.13034055056720648
+water_gain,zero history (onset),raw,own history + embeddings - history,0.07826916330680361,0.05071754618213999,0.10488101393082376
+water_gain,"onset, isolated",raw,history + embeddings - history,0.1438804890230212,0.08503146189247222,0.23865527906831108
+water_gain,"onset, isolated",raw,own history + embeddings - history,0.15227668753821433,0.0948548658264447,0.2441937020685267
+water_gain,"onset, frontier",raw,history + embeddings - history,0.05407741475846428,0.025961604372507215,0.08325197489303436
+water_gain,"onset, frontier",raw,own history + embeddings - history,0.03234955286208835,-0.0027236761625350466,0.06931180631182784
+water_gain,all,verified,history + embeddings - history,0.03951153384078848,0.024392817988067174,0.05988729421044954
+water_gain,all,verified,own history + embeddings - history,0.031078579582847154,0.014647737202919231,0.04997702442052152
+water_gain,zero history (onset),verified,history + embeddings - history,0.09114348228002772,0.061231050399884926,0.13710156101706744
+water_gain,zero history (onset),verified,own history + embeddings - history,0.07417214806112288,0.04420361952826382,0.10848666013086856
+water_gain,"onset, isolated",verified,history + embeddings - history,0.12380794865133354,0.07336174897415298,0.24293270810683565
+water_gain,"onset, isolated",verified,own history + embeddings - history,0.13250940687584006,0.08334753898661793,0.2603900265495856
+water_gain,"onset, frontier",verified,history + embeddings - history,0.06874183957782937,0.02970459501148607,0.11065436982759198
+water_gain,"onset, frontier",verified,own history + embeddings - history,0.04098857833764702,-0.008117947981746906,0.0876870210877848
+water_loss,all,raw,history + embeddings - history,0.06409225384826145,0.03664290140953178,0.09636101314246073
+water_loss,all,raw,own history + embeddings - history,0.06969493610991312,0.03555175973158119,0.1066733949554984
+water_loss,zero history (onset),raw,history + embeddings - history,0.08706287569014537,0.05111091643507867,0.12835377844090534
+water_loss,zero history (onset),raw,own history + embeddings - history,0.09778752217224246,0.05267363169844021,0.14198889893609049
+water_loss,"onset, isolated",raw,history + embeddings - history,0.06358758155239508,0.008556989373787186,0.10456110334931072
+water_loss,"onset, isolated",raw,own history + embeddings - history,0.07398710314172718,0.009754993514249221,0.1244370220986382
+water_loss,"onset, frontier",raw,history + embeddings - history,0.11584576678168157,0.06298529413218533,0.18240375013669347
+water_loss,"onset, frontier",raw,own history + embeddings - history,0.12344904263800943,0.061309585791243834,0.19361780028093853
+water_loss,all,verified,history + embeddings - history,0.07593677311785912,0.027058521046889262,0.12790212934355044
+water_loss,all,verified,own history + embeddings - history,0.08644123755217992,0.02449649306967525,0.15051127609972925
+water_loss,zero history (onset),verified,history + embeddings - history,0.13531966270930557,0.06810265855197156,0.1956097336893603
+water_loss,zero history (onset),verified,own history + embeddings - history,0.15603868182414465,0.07730828667970542,0.22730601153352759
+water_loss,"onset, isolated",verified,history + embeddings - history,0.13855928309466514,0.02765917093495428,0.22445912215357114
+water_loss,"onset, isolated",verified,own history + embeddings - history,0.16683674941488802,0.04951805034175962,0.24751161160589677
+water_loss,"onset, frontier",verified,history + embeddings - history,0.14143293492420256,0.05144516668682915,0.2250011112825089
+water_loss,"onset, frontier",verified,own history + embeddings - history,0.15515002528709432,0.0386735712753748,0.25494696362837665
+deforestation,all,raw,history + embeddings - history,0.03199262976586653,-0.007787575384556055,0.09607206956092731
+deforestation,all,raw,own history + embeddings - history,-0.006957070829691436,-0.0704856771682944,0.07750419937959599
+deforestation,zero history (onset),raw,history + embeddings - history,0.05133432960185713,-0.008936765629497401,0.14050560140661622
+deforestation,zero history (onset),raw,own history + embeddings - history,-0.0030817045510188046,-0.09586754408011508,0.11496047803199155
+deforestation,"onset, isolated",raw,history + embeddings - history,0.20222533851279434,-0.013239051075141827,0.41206761984603085
+deforestation,"onset, isolated",raw,own history + embeddings - history,0.1880095892701928,-0.06206976328060843,0.41254410550177056
+deforestation,"onset, frontier",raw,history + embeddings - history,0.01701993191042639,-0.02806863190667642,0.06428639086353943
+deforestation,"onset, frontier",raw,own history + embeddings - history,-0.006528026384254704,-0.078996618025958,0.06596718501251568
+new_buildings,all,raw,history + embeddings - history,0.0034318692625197045,0.002102821920795439,0.004876496099658339
+new_buildings,all,raw,own history + embeddings - history,-0.003598039382502194,-0.006306490176864468,-0.0012777629313083492
+new_buildings,zero history (onset),raw,history + embeddings - history,0.003614793043005049,0.001659462592344113,0.00568936358496174
+new_buildings,zero history (onset),raw,own history + embeddings - history,-0.00765322610923197,-0.013166050421835312,-0.0030854910987164175
+new_buildings,"onset, isolated",raw,history + embeddings - history,0.00020168118823676862,-0.014388538567430567,0.016636341386985505
+new_buildings,"onset, isolated",raw,own history + embeddings - history,0.0008287408253453421,-0.016653610094569584,0.019730525372677596
+new_buildings,"onset, frontier",raw,history + embeddings - history,0.007488252825592956,0.003763704924944136,0.011313683759628984
+new_buildings,"onset, frontier",raw,own history + embeddings - history,-0.006570370161580408,-0.013605667567221045,9.338300655244073e-05

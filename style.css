@@ -1,0 +1,63 @@
+@font-face{font-family:"Anek Latin";src:url(vendor/anek.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+@font-face{font-family:Mukta;src:url(vendor/mukta-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Mukta;src:url(vendor/mukta-600.woff2) format("woff2");font-weight:600;font-display:swap}
+/* The palette is a false-colour infrared image: vegetation red, water blue, dry ground pale green-grey. */
+:root{--ink:#17203f;--soft:#55608a;--line:#ccd4df;--ground:#eef2ef;--paper:#fff;--veg:#c4124f;--water:#1f6fd1;--rest:#a3abb9;--nav:56px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 16px)}
+body{margin:0;font:400 17px/1.55 Mukta,"Noto Sans",sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,.name,nav,button,select,th{font-family:"Anek Latin",Mukta,sans-serif}
+h1{font-size:clamp(2rem,4.4vw,3.3rem);line-height:1.02;font-weight:700;font-stretch:88%;margin:0 0 .35em;text-wrap:balance}
+h2{font-size:clamp(1.55rem,2.6vw,2.1rem);line-height:1.1;font-weight:650;font-stretch:92%;margin:0 0 .5em;text-wrap:balance}
+h3{font-size:1.18rem;line-height:1.25;font-weight:650;margin:1.9em 0 .45em}
+p{margin:0 0 1em;max-width:68ch} a{color:var(--veg);text-underline-offset:.18em} img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--water);outline-offset:2px}
+button,select{font-size:1rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:.4em .7em;min-height:40px}
+button{cursor:pointer} button:hover{border-color:var(--ink)} button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+header{position:sticky;top:0;z-index:1100;height:var(--nav);display:flex;align-items:center;gap:28px;padding:0 24px;background:var(--ink);color:#fff}
+header .name{font-weight:700;font-size:1.2rem;font-stretch:90%;color:#fff;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:4px;margin-left:auto} nav a{color:#dfe5f5;text-decoration:none;padding:.4em .8em;border-radius:4px;font-weight:550} nav a:hover{background:#2b3764} nav a[aria-current]{background:#fff;color:var(--ink)}
+main{display:block} .wrap{max-width:1180px;margin:0 auto;padding:56px 24px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:.92rem} footer .wrap{padding:28px 24px 48px}
+.note{border-left:4px solid var(--water);padding:.2em 0 .2em 1em;max-width:70ch} .note p:last-child{margin:0}
+.scroll{overflow-x:auto} table{border-collapse:collapse;width:100%;font-size:.95rem;font-variant-numeric:tabular-nums} caption{text-align:left;color:var(--soft);padding-bottom:.5em}
+th,td{text-align:left;vertical-align:top;padding:.5em .9em .5em 0;border-bottom:1px solid var(--line)} thead th{font-weight:600;border-bottom:2px solid var(--ink)} .num{text-align:right}
+.missing{background:var(--ground);padding:22px 24px;border-radius:4px;max-width:70ch} .missing p:last-child{margin:0}
+
+/* map page */
+.mapview{display:grid;grid-template-columns:minmax(320px,400px) 1fr;height:calc(100vh - var(--nav));height:calc(100dvh - var(--nav));min-height:560px}
+#map{background:var(--ground);z-index:0} .panel{overflow:auto;padding:28px 24px;border-right:1px solid var(--line)} .panel h1{font-size:2.15rem} .panel p{font-size:1rem}
+.controls{display:grid;gap:14px;margin:18px 0} .controls label{display:grid;gap:4px;font-weight:600;font-size:.95rem}
+.kinds{display:flex;flex-wrap:wrap;gap:6px;border:0;padding:0;margin:0} .kinds legend{font-weight:600;font-size:.95rem;padding:0 0 4px}
+.legend{list-style:none;padding:0;margin:0;display:grid;gap:4px;font-size:.95rem} .legend i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:8px;vertical-align:-1px;border:1px solid #0003}
+#picked{border-top:2px solid var(--ink);margin-top:22px;padding-top:16px} #picked h2{font-size:1.35rem} #picked img{width:100%;aspect-ratio:1;object-fit:cover;background:var(--ground)} #picked figcaption{color:var(--soft);font-size:.9rem;margin:.35em 0 1em} figure{margin:0}
+.leaflet-container{font:inherit} .leaflet-control-attribution{font-size:11px} .go{display:inline-block;background:var(--veg);color:#fff;text-decoration:none;font:600 1rem "Anek Latin",sans-serif;padding:.55em 1em;border-radius:4px} .go:hover{background:#9d0d3e}
+.shares{display:flex;height:14px;margin:.3em 0} .shares span{display:block;border-right:1px solid #fff} .key{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:.88rem;color:var(--soft)} .key i{display:inline-block;width:10px;height:10px;margin-right:5px}
+
+/* places page */
+.viewer{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(290px,1fr);gap:36px;align-items:start}
+.swipe{position:relative;aspect-ratio:1;overflow:hidden;background:var(--ground);touch-action:none;cursor:ew-resize;user-select:none} .swipe img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none} .swipe img.px,.strip img.px{image-rendering:pixelated}
+.swipe .bar{position:absolute;top:0;bottom:0;width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px #0006;pointer-events:none} .swipe .tag{position:absolute;bottom:10px;background:#fff;color:var(--ink);padding:.1em .6em;font:600 .95rem/1.6 "Anek Latin",sans-serif;border-radius:3px;pointer-events:none} .swipe .tag.l{left:10px}.swipe .tag.r{right:10px}
+input[type=range]{width:100%;accent-color:var(--veg);min-height:32px} .two{display:grid;grid-template-columns:1fr 1fr;gap:12px} .two label{display:grid;gap:4px;font-weight:600;font-size:.95rem} .two select{width:100%;min-width:0}
+.years{display:flex;align-items:center;gap:14px;margin:18px 0 8px} .years output{font:700 1.7rem/1 "Anek Latin",sans-serif;min-width:2.6em}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px;list-style:none;padding:0;margin:0} .strip img{width:100%;aspect-ratio:1;background:var(--ground)} .strip button{all:unset;display:block;cursor:pointer;width:100%} .strip button:focus-visible{outline:3px solid var(--water)} .strip span{font-size:.88rem;color:var(--soft)} .strip button[aria-current=true] img{outline:3px solid var(--veg);outline-offset:-3px}
+.mosaic{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 10px;list-style:none;padding:0;margin:0} .mosaic a{text-decoration:none;color:inherit;display:block} .mosaic img{width:100%;aspect-ratio:1;background:var(--ground)} .mosaic b{display:block;font:600 1rem/1.25 "Anek Latin",sans-serif;margin-top:.4em} .mosaic small{color:var(--soft);font-size:.88rem;line-height:1.3;display:block} .mosaic a[aria-current=true] img{outline:4px solid var(--veg);outline-offset:-4px}
+
+/* experiments page */
+.exp{display:grid;grid-template-columns:230px minmax(0,1fr);gap:56px} .toc{position:sticky;top:calc(var(--nav) + 24px);align-self:start;max-height:calc(100vh - var(--nav) - 48px);overflow:auto;font-size:.97rem} .toc a{display:block;padding:.4em 0 .4em 12px;border-left:3px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.25} .toc a:hover{border-color:var(--veg)}
+.exp section{padding:0 0 60px;margin:0 0 60px;border-bottom:1px solid var(--line)} .answer{font:600 1.32rem/1.35 "Anek Latin",sans-serif;font-stretch:95%;max-width:54ch;color:var(--veg)}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:.25em 1.2em;margin:0 0 1.6em;font-size:.97rem} .facts dt{color:var(--soft)} .facts dd{margin:0;max-width:64ch}
+.bars{margin:1.2em 0 1.8em} .bars figcaption{font:650 1.08rem/1.3 "Anek Latin",sans-serif;margin-bottom:.7em} .bars .row{display:grid;grid-template-columns:minmax(110px,230px) 1fr 4.2em;gap:12px;align-items:center;padding:3px 0;font-size:.96rem} .bars .track{position:relative;height:18px} .bars .fill{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0} .bars .err{position:absolute;top:8px;height:2px;background:var(--ink)} .bars .v{font-variant-numeric:tabular-nums;font-weight:600} .bars .rule{position:absolute;top:-3px;bottom:-3px;border-left:2px dashed var(--ink)}
+.e{background:var(--veg)}.i{background:var(--water)}.o{background:var(--rest)} .ck{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.92rem;color:var(--soft);margin-top:.6em} .ck i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.run{margin-top:2em} .run details{border-top:1px solid var(--line)} .run details:last-child{border-bottom:1px solid var(--line)} summary{cursor:pointer;font:600 1.05rem/1.4 "Anek Latin",sans-serif;padding:.7em 0} .figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;padding:6px 0 22px} .figs a{color:inherit;font-size:.9rem;line-height:1.3} .figs img{width:100%;height:190px;object-fit:contain;object-position:left top;background:#fff;border:1px solid var(--line);margin-bottom:.4em}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:4px 0 14px} .csv{max-height:460px;overflow:auto;border:1px solid var(--line);margin-bottom:20px} .csv table{font-size:.85rem} .csv th,.csv td{padding:.35em .8em;white-space:nowrap} .csv thead th{position:sticky;top:0;background:#fff}
+dialog{border:0;padding:0;max-width:96vw;max-height:94vh;background:#fff} dialog::backdrop{background:#17203fd9} dialog img{max-width:96vw;max-height:84vh} dialog form{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:10px 14px}
+.home-more .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 44px}
+@media (max-width:900px){header{padding:0 14px;gap:10px} header .name{font-size:1rem} nav a{padding:.4em .55em} .mapview{display:flex;flex-direction:column-reverse;height:auto} #map{height:62vh} .panel{border:0;overflow:visible} .viewer,.exp{grid-template-columns:minmax(0,1fr);gap:28px} .toc{position:static;max-height:none} .wrap{padding:36px 16px} .bars .row{grid-template-columns:minmax(90px,130px) 1fr 3.6em;gap:8px} .facts{grid-template-columns:1fr} .facts dd{margin-bottom:.6em}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.r{background:#8fb8ec}
+.exp nav a{font-weight:500} .toc a:hover{background:none}
+.panel .controls label{max-width:260px}
+img{height:auto} [hidden]{display:none!important} #play{white-space:nowrap;min-width:7em}
+.swipe{touch-action:pan-y} .swipe .tag{max-width:47%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.leaflet-tooltip.rg{font-size:.85rem;padding:0 5px;box-shadow:none;border:1px solid var(--ink);color:var(--ink)}

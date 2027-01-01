@@ -1,0 +1,79 @@
+model,hidden,skill,change_in_skill
+presto forecast h=1,last 3 months,0.48959094285964966,-0.10218734294176102
+presto forecast h=1,months 10-14 back,0.26683300733566284,-0.3249453008174896
+presto forecast h=1,640 m blocks,0.5895626544952393,-0.0022155996412038803
+presto forecast h=1,160 m neighbours,0.5573432445526123,-0.03443506360054016
+presto forecast h=1,everything but the own cell's series,0.2437647581100464,-0.3480135500431061
+presto forecast h=12,last 3 months,-0.39499008655548096,-0.46443411707878113
+presto forecast h=12,months 10-14 back,-0.1463991403579712,-0.21584318578243256
+presto forecast h=12,640 m blocks,0.06104695796966553,-0.008397073484957218
+presto forecast h=12,160 m neighbours,0.03661847114562988,-0.03282560035586357
+presto forecast h=12,everything but the own cell's series,-0.11150884628295898,-0.18095284700393677
+presto classify built_gain,Y-1 (last 12 months),0.6555578982869281,-0.010547190696431064
+presto classify built_gain,Y-2 (months 13-24 back),0.6645439617704294,-0.0015611272129297804
+presto classify built_gain,640 m blocks,0.675352801074279,0.00924771209091979
+presto classify built_gain,160 m neighbours,0.6444513537181883,-0.021653735265170893
+presto classify deforestation,Y-1 (last 12 months),0.5847251306338924,0.016188164993378606
+presto classify deforestation,Y-2 (months 13-24 back),0.595957144689947,0.02742017904943317
+presto classify deforestation,640 m blocks,0.5869300872197324,0.018393121579218574
+presto classify deforestation,160 m neighbours,0.5755771702187343,0.007040204578220521
+presto classify water_gain,Y-1 (last 12 months),0.675163341790624,-0.024619718042930838
+presto classify water_gain,Y-2 (months 13-24 back),0.7193594224167952,0.01957636258324036
+presto classify water_gain,640 m blocks,0.7024389926111233,0.0026559327775684816
+presto classify water_gain,160 m neighbours,0.6595733213936288,-0.040209738439926035
+presto classify new_buildings,Y-1 (last 12 months),0.7950328522665013,-0.028383119400327117
+presto classify new_buildings,Y-2 (months 13-24 back),0.8262001782529944,0.0027842065861659604
+presto classify new_buildings,640 m blocks,0.8330485596271658,0.009632587960337391
+presto classify new_buildings,160 m neighbours,0.7970746284131484,-0.026341343253680094
+prithvi forecast h=1,last 3 months,0.19882583618164062,-0.04426107928156853
+prithvi forecast h=1,months 10-14 back,0.11624103784561157,-0.12684591114521027
+prithvi forecast h=1,640 m blocks,0.23678374290466309,-0.006303226575255394
+prithvi forecast h=1,160 m neighbours,0.21186673641204834,-0.031220197677612305
+prithvi forecast h=1,everything but the own cell's series,0.156191885471344,-0.08689502626657486
+prithvi forecast h=12,last 3 months,0.12447875738143921,-0.021470332518219948
+prithvi forecast h=12,months 10-14 back,0.07536417245864868,-0.07058493047952652
+prithvi forecast h=12,640 m blocks,0.13441312313079834,-0.011535975150763988
+prithvi forecast h=12,160 m neighbours,0.07320505380630493,-0.07274406403303146
+prithvi forecast h=12,everything but the own cell's series,-0.06268393993377686,-0.20863305032253265
+prithvi classify built_gain,Y-1 (last 12 months),0.7565213792670414,-0.022068410610170952
+prithvi classify built_gain,Y-2 (months 13-24 back),0.7804302729412862,0.0018404830640738057
+prithvi classify built_gain,640 m blocks,0.7800193198040001,0.001429529926787687
+prithvi classify built_gain,160 m neighbours,0.7417877632837626,-0.03680202659344978
+prithvi classify deforestation,Y-1 (last 12 months),0.667396650814464,-0.0234545189650186
+prithvi classify deforestation,Y-2 (months 13-24 back),0.6870622976343468,-0.003788872145135791
+prithvi classify deforestation,640 m blocks,0.6832379809208194,-0.0076131888586631336
+prithvi classify deforestation,160 m neighbours,0.6564512376243006,-0.034399932155182
+prithvi classify water_gain,Y-1 (last 12 months),0.8090864349321639,-0.03464009727068784
+prithvi classify water_gain,Y-2 (months 13-24 back),0.8574309854283487,0.01370445322549696
+prithvi classify water_gain,640 m blocks,0.8789610976473571,0.03523456544450532
+prithvi classify water_gain,160 m neighbours,0.8078406428488515,-0.03588588935400028
+prithvi classify new_buildings,Y-1 (last 12 months),0.8689723549930892,-0.012577787021714082
+prithvi classify new_buildings,Y-2 (months 13-24 back),0.8890794935457114,0.007529351530908057
+prithvi classify new_buildings,640 m blocks,0.8722560650338156,-0.00929407698098772
+prithvi classify new_buildings,160 m neighbours,0.8747893040983851,-0.006760837916418239
+olmoearth forecast h=1,last 3 months,0.08707892894744873,-0.17854908108711243
+olmoearth forecast h=1,months 10-14 back,0.19041913747787476,-0.0752088874578476
+olmoearth forecast h=1,640 m blocks,0.2476952075958252,-0.017932845279574394
+olmoearth forecast h=1,160 m neighbours,0.0771249532699585,-0.18850308656692505
+olmoearth forecast h=1,everything but the own cell's series,-0.20329010486602783,-0.46891817450523376
+olmoearth forecast h=12,last 3 months,0.09769052267074585,-0.03286464884877205
+olmoearth forecast h=12,months 10-14 back,0.10658812522888184,-0.02396700158715248
+olmoearth forecast h=12,640 m blocks,0.09884333610534668,-0.03171179071068764
+olmoearth forecast h=12,160 m neighbours,-0.1787506341934204,-0.30930572748184204
+olmoearth forecast h=12,everything but the own cell's series,-0.2494335174560547,-0.3799887001514435
+olmoearth classify built_gain,Y-1 (last 12 months),0.6969559595042828,-0.014849848757068074
+olmoearth classify built_gain,Y-2 (months 13-24 back),0.693923216444119,-0.01788259181723184
+olmoearth classify built_gain,640 m blocks,0.7225260043182367,0.010720196056885789
+olmoearth classify built_gain,160 m neighbours,0.6837205856400319,-0.02808522262131896
+olmoearth classify deforestation,Y-1 (last 12 months),0.5960995753175334,-0.0070860868109238195
+olmoearth classify deforestation,Y-2 (months 13-24 back),0.6201059857830313,0.016920323654574076
+olmoearth classify deforestation,640 m blocks,0.6535234727848777,0.0503378106564204
+olmoearth classify deforestation,160 m neighbours,0.5840155869120387,-0.01917007521641856
+olmoearth classify water_gain,Y-1 (last 12 months),0.674994477294425,-0.10044372644336585
+olmoearth classify water_gain,Y-2 (months 13-24 back),0.8139154709194757,0.03847726718168487
+olmoearth classify water_gain,640 m blocks,0.785896105619005,0.010457901881214204
+olmoearth classify water_gain,160 m neighbours,0.7396287883095132,-0.03580941542827765
+olmoearth classify new_buildings,Y-1 (last 12 months),0.8088650319405462,-3.861713699426783e-05
+olmoearth classify new_buildings,Y-2 (months 13-24 back),0.8009791706608226,-0.00792447841671784
+olmoearth classify new_buildings,640 m blocks,0.8180851710795571,0.009181522002016718
+olmoearth classify new_buildings,160 m neighbours,0.7940177768180663,-0.014885872259474131

@@ -1,0 +1,49 @@
+block,input,years before,average rank,events
+160 m,Strongest simple rule,3,81.84439570125096,138
+160 m,Strongest simple rule,2,85.26313144791048,138
+160 m,Strongest simple rule,1,87.63137331106222,138
+160 m,Map history,3,89.63853249601875,138
+160 m,Map history,2,92.7106738998022,138
+160 m,Map history,1,95.22432346017938,138
+160 m,"Images, yearly + monthly",3,68.3650331019701,138
+160 m,"Images, yearly + monthly",2,65.70623229827245,138
+160 m,"Images, yearly + monthly",1,73.24777013357148,138
+160 m,Image network,3,44.093092822397836,138
+160 m,Image network,2,48.52597362472303,138
+160 m,Image network,1,40.57840089084404,138
+160 m,Yearly embeddings,3,69.76846983096794,138
+160 m,Yearly embeddings,2,70.66319133925049,138
+160 m,Yearly embeddings,1,74.65280648949013,138
+160 m,Monthly embeddings,3,69.27345933114992,138
+160 m,Monthly embeddings,2,69.5662019995016,138
+160 m,Monthly embeddings,1,74.46406717713793,138
+160 m,Yearly + monthly embeddings,3,71.63580154175389,138
+160 m,Yearly + monthly embeddings,2,73.30353705216454,138
+160 m,Yearly + monthly embeddings,1,77.77324132722532,138
+160 m,History + everything,3,89.63913343950001,138
+160 m,History + everything,2,91.80829746303814,138
+160 m,History + everything,1,95.27342048831042,138
+320 m,Strongest simple rule,3,84.70240454485402,24
+320 m,Strongest simple rule,2,86.62461466291381,24
+320 m,Strongest simple rule,1,87.87050286181521,24
+320 m,Map history,3,91.08121944774739,24
+320 m,Map history,2,91.2679265514006,24
+320 m,Map history,1,94.0268124829654,24
+320 m,"Images, yearly + monthly",3,60.2515193552649,24
+320 m,"Images, yearly + monthly",2,61.964716525934854,24
+320 m,"Images, yearly + monthly",1,73.28716952848187,24
+320 m,Image network,3,46.12399260140045,24
+320 m,Image network,2,48.72671223696555,24
+320 m,Image network,1,43.72359634777868,24
+320 m,Yearly embeddings,3,60.9046769718589,24
+320 m,Yearly embeddings,2,54.30823616137246,24
+320 m,Yearly embeddings,1,67.69811256473155,24
+320 m,Monthly embeddings,3,66.6699696128947,24
+320 m,Monthly embeddings,2,65.64552338828575,24
+320 m,Monthly embeddings,1,75.77763014445354,24
+320 m,Yearly + monthly embeddings,3,66.18113357114545,24
+320 m,Yearly + monthly embeddings,2,62.749631416700176,24
+320 m,Yearly + monthly embeddings,1,73.40300490596893,24
+320 m,History + everything,3,89.11431496895231,24
+320 m,History + everything,2,89.25663449939687,24
+320 m,History + everything,1,91.99032433905695,24

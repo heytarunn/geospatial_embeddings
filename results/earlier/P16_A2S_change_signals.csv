@@ -1,0 +1,106 @@
+model_emb,type,signal,events,auc
+presto,new_buildings,month-to-month drift,1599,0.3157734282226239
+presto,new_buildings,drift from same month last year,1599,0.38816879525895176
+presto,new_buildings,distance from climatology,1599,0.4038085130435517
+presto,new_buildings,surprise vs 1-month forecast (Ridge-anom),1599,0.3560594805239172
+presto,new_buildings,predicted anomaly 12 months ahead (Ridge-anom),1599,0.42296788246508876
+presto,built_gain,month-to-month drift,1323,0.3555540809429149
+presto,built_gain,drift from same month last year,1323,0.4185122751988705
+presto,built_gain,distance from climatology,1323,0.42676173399224737
+presto,built_gain,surprise vs 1-month forecast (Ridge-anom),1323,0.39981203445646496
+presto,built_gain,predicted anomaly 12 months ahead (Ridge-anom),1323,0.45249034723322235
+presto,crop_expansion,month-to-month drift,223,0.4982825382169004
+presto,crop_expansion,drift from same month last year,223,0.5883186449948837
+presto,crop_expansion,distance from climatology,223,0.5631943631759733
+presto,crop_expansion,surprise vs 1-month forecast (Ridge-anom),223,0.5649531915039547
+presto,crop_expansion,predicted anomaly 12 months ahead (Ridge-anom),223,0.5943620185673628
+presto,tree_gain,month-to-month drift,516,0.3579066252341308
+presto,tree_gain,drift from same month last year,516,0.48182421963626465
+presto,tree_gain,distance from climatology,516,0.5126573578130413
+presto,tree_gain,surprise vs 1-month forecast (Ridge-anom),516,0.4725760243208438
+presto,tree_gain,predicted anomaly 12 months ahead (Ridge-anom),516,0.40453617449324347
+presto,water_gain,month-to-month drift,168,0.5568973410467615
+presto,water_gain,drift from same month last year,168,0.7685696162948539
+presto,water_gain,distance from climatology,168,0.7981800538234297
+presto,water_gain,surprise vs 1-month forecast (Ridge-anom),168,0.6931547767109432
+presto,water_gain,predicted anomaly 12 months ahead (Ridge-anom),168,0.640093643173403
+presto,water_loss,month-to-month drift,147,0.4336585073912263
+presto,water_loss,drift from same month last year,147,0.5843756857581742
+presto,water_loss,distance from climatology,147,0.6353329210472068
+presto,water_loss,surprise vs 1-month forecast (Ridge-anom),147,0.5689814537740805
+presto,water_loss,predicted anomaly 12 months ahead (Ridge-anom),147,0.49068033860660587
+presto,deforestation,month-to-month drift,1260,0.5969849876736959
+presto,deforestation,drift from same month last year,1260,0.6450449011688053
+presto,deforestation,distance from climatology,1260,0.7067133926091358
+presto,deforestation,surprise vs 1-month forecast (Ridge-anom),1260,0.5910570162128206
+presto,deforestation,predicted anomaly 12 months ahead (Ridge-anom),1260,0.5518572171894238
+prithvi,new_buildings,month-to-month drift,1595,0.3644663641613168
+prithvi,new_buildings,drift from same month last year,1599,0.524181018069274
+prithvi,new_buildings,distance from climatology,1599,0.5694562281912136
+prithvi,new_buildings,surprise vs 1-month forecast (Ridge-anom),1599,0.4684317890280483
+prithvi,new_buildings,predicted anomaly 12 months ahead (Ridge-anom),1599,0.5694977009806008
+prithvi,built_gain,month-to-month drift,1323,0.461024725990798
+prithvi,built_gain,drift from same month last year,1323,0.5318995579416934
+prithvi,built_gain,distance from climatology,1323,0.5464387747966818
+prithvi,built_gain,surprise vs 1-month forecast (Ridge-anom),1323,0.4932864573002126
+prithvi,built_gain,predicted anomaly 12 months ahead (Ridge-anom),1323,0.5471959883876633
+prithvi,crop_expansion,month-to-month drift,223,0.6985092971382387
+prithvi,crop_expansion,drift from same month last year,223,0.6905481742840872
+prithvi,crop_expansion,distance from climatology,223,0.7118102128640952
+prithvi,crop_expansion,surprise vs 1-month forecast (Ridge-anom),223,0.6769928708082079
+prithvi,crop_expansion,predicted anomaly 12 months ahead (Ridge-anom),223,0.6437830369731177
+prithvi,tree_gain,month-to-month drift,516,0.3374424259247836
+prithvi,tree_gain,drift from same month last year,516,0.38034282277465914
+prithvi,tree_gain,distance from climatology,516,0.41282099829768704
+prithvi,tree_gain,surprise vs 1-month forecast (Ridge-anom),516,0.424299998539179
+prithvi,tree_gain,predicted anomaly 12 months ahead (Ridge-anom),516,0.32328753545344113
+prithvi,water_gain,month-to-month drift,168,0.22107249546569935
+prithvi,water_gain,drift from same month last year,168,0.5690301338359591
+prithvi,water_gain,distance from climatology,168,0.6180204402292233
+prithvi,water_gain,surprise vs 1-month forecast (Ridge-anom),168,0.4421038339717759
+prithvi,water_gain,predicted anomaly 12 months ahead (Ridge-anom),168,0.5688691749522057
+prithvi,water_loss,month-to-month drift,147,0.8216197524953285
+prithvi,water_loss,drift from same month last year,147,0.8223046794475366
+prithvi,water_loss,distance from climatology,147,0.8499012508229098
+prithvi,water_loss,surprise vs 1-month forecast (Ridge-anom),147,0.8441159454984339
+prithvi,water_loss,predicted anomaly 12 months ahead (Ridge-anom),147,0.6795672325626242
+prithvi,deforestation,month-to-month drift,1260,0.5348604844564493
+prithvi,deforestation,drift from same month last year,1260,0.8055914781672676
+prithvi,deforestation,distance from climatology,1260,0.8555619827828552
+prithvi,deforestation,surprise vs 1-month forecast (Ridge-anom),1260,0.6741458075196324
+prithvi,deforestation,predicted anomaly 12 months ahead (Ridge-anom),1260,0.6058120438415147
+olmoearth,new_buildings,month-to-month drift,1595,0.3253335464467821
+olmoearth,new_buildings,drift from same month last year,1599,0.4888508328528255
+olmoearth,new_buildings,distance from climatology,1599,0.5430734673819426
+olmoearth,new_buildings,surprise vs 1-month forecast (Ridge-anom),1599,0.425879860360542
+olmoearth,new_buildings,predicted anomaly 12 months ahead (Ridge-anom),1599,0.5615059580554047
+olmoearth,built_gain,month-to-month drift,1323,0.43490017904604206
+olmoearth,built_gain,drift from same month last year,1323,0.5089792290020876
+olmoearth,built_gain,distance from climatology,1323,0.523673336196936
+olmoearth,built_gain,surprise vs 1-month forecast (Ridge-anom),1323,0.4657681637790421
+olmoearth,built_gain,predicted anomaly 12 months ahead (Ridge-anom),1323,0.5529097912852297
+olmoearth,crop_expansion,month-to-month drift,223,0.6402906338063855
+olmoearth,crop_expansion,drift from same month last year,223,0.6694787693370082
+olmoearth,crop_expansion,distance from climatology,223,0.6892973817334768
+olmoearth,crop_expansion,surprise vs 1-month forecast (Ridge-anom),223,0.6615895127021012
+olmoearth,crop_expansion,predicted anomaly 12 months ahead (Ridge-anom),223,0.6088298068889658
+olmoearth,tree_gain,month-to-month drift,516,0.34188182692593283
+olmoearth,tree_gain,drift from same month last year,516,0.37208479838792585
+olmoearth,tree_gain,distance from climatology,516,0.39929433785776985
+olmoearth,tree_gain,surprise vs 1-month forecast (Ridge-anom),516,0.4169042212705582
+olmoearth,tree_gain,predicted anomaly 12 months ahead (Ridge-anom),516,0.310856405175141
+olmoearth,water_gain,month-to-month drift,168,0.4072183547304906
+olmoearth,water_gain,drift from same month last year,168,0.6766819884538331
+olmoearth,water_gain,distance from climatology,168,0.7153889228443977
+olmoearth,water_gain,surprise vs 1-month forecast (Ridge-anom),168,0.6283883945598537
+olmoearth,water_gain,predicted anomaly 12 months ahead (Ridge-anom),168,0.5697840488864567
+olmoearth,water_loss,month-to-month drift,147,0.6076964510144233
+olmoearth,water_loss,drift from same month last year,147,0.7772457956789754
+olmoearth,water_loss,distance from climatology,147,0.8110732073865714
+olmoearth,water_loss,surprise vs 1-month forecast (Ridge-anom),147,0.7738876586802854
+olmoearth,water_loss,predicted anomaly 12 months ahead (Ridge-anom),147,0.6246633550781018
+olmoearth,deforestation,month-to-month drift,1260,0.4861945871109926
+olmoearth,deforestation,drift from same month last year,1260,0.7203594945496069
+olmoearth,deforestation,distance from climatology,1260,0.7543970769058798
+olmoearth,deforestation,surprise vs 1-month forecast (Ridge-anom),1260,0.5913670600688663
+olmoearth,deforestation,predicted anomaly 12 months ahead (Ridge-anom),1260,0.5434542043288214

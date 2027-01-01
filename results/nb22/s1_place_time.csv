@@ -1,0 +1,9 @@
+encoder,pairs,same type,different type,n same-type pairs
+AlphaEarth,"same place, same year",0.63118505,0.09585627,9376
+AlphaEarth,"same place, different year",0.3080284,0.019381491,7103
+AlphaEarth,"different place, same year",0.17843045,0.0061626737,74018
+AlphaEarth,"different place, different year",0.18968189,0.002532572,196303
+TESSERA,"same place, same year",0.5095012,0.044062696,16165
+TESSERA,"same place, different year",0.3257745,-0.0010142005,6190
+TESSERA,"different place, same year",0.07994246,0.002007144,94763
+TESSERA,"different place, different year",0.123056136,0.004299184,119046

@@ -1,0 +1,559 @@
+part,scale,metres,product,model,track,rows,all:skill,stable:skill,changed:skill,cos,dir_cos,spearman_chip,spearman,big_auc,n,type,score,events,base,auc
+A,1,10,AE,persistence,C,461191.0,0.0,0.0,0.0,0.945969223976135,,,,,,,,,,
+A,1,10,AE,mean of 2 years,C,461191.0,0.132336378097534,0.14063912630081102,0.103990256786346,0.9531199932098381,0.424356162548065,,,,,,,,,
+A,1,10,AE,damped trend,C,461191.0,0.136509656906127,0.157266616821289,0.10669791698455801,0.9533455371856691,0.41655686497688205,,,,,,,,,
+A,1,10,AE,Ridge,C,461191.0,0.016735911369323002,0.07493245601654,0.15630364418029702,0.9468741416931151,0.38322934508323603,,,,,,,,,
+A,1,10,AE,MLP,C,461191.0,-0.023162126541137,0.047912240028381,0.138467729091644,0.9447185397148131,0.36877626180648804,,,,,,,,,
+A,1,10,AE,mean of 3 years,C,461191.0,0.16979455947875902,0.051274240016937006,0.092034339904785,0.955143868923187,0.5171742439270021,,,,,,,,,
+A,1,10,AE,persistence,B,230698.0,0.0,0.0,0.0,0.9497681260108941,,,,,,,,,,
+A,1,10,AE,mean of 2 years,B,230698.0,-0.048401832580566004,-0.048129320144653,-0.07546103000640801,0.9473375082015991,0.313932746648788,,,,,,,,,
+A,1,10,AE,damped trend,B,230698.0,0.019218564033508002,0.020165026187896,-0.013577222824096001,0.9507340788841241,0.30563649535179105,,,,,,,,,
+A,1,10,AE,Ridge,B,230698.0,0.312621891498565,0.315621197223663,0.252737998962402,0.9654719233512871,0.615419387817382,,,,,,,,,
+A,1,10,AE,MLP,B,230698.0,0.38994139432907104,0.39402145147323603,0.318041563034057,0.9693556427955621,0.651505529880523,,,,,,,,,
+A,1,10,AE,mean of 3 years,B,230698.0,-0.17467594146728502,-0.17913782596588101,-0.165115237236022,0.940994679927825,0.35021060705184903,,,,,,,,,
+B,1,10,AE,last drift,C,461191.0,,,,,,0.36641538639957305,0.41906238276758906,0.78327750379261,,,,,,
+B,1,10,AE,Ridge,C,461191.0,,,,,,0.43098614379417305,0.415759434924155,0.717313197728886,,,,,,
+B,1,10,AE,XGB,C,461191.0,,,,,,0.42776986650685106,0.42006123475296403,0.783332085369363,,,,,,
+B,1,10,AE,XGB big-change classifier,C,461191.0,,,,,,0.38997575692760905,0.329166812010458,0.790528878513408,,,,,,
+B-dir,1,10,AE,last direction,C,,,,,,-0.45400720834732006,,,,25801.0,,,,,
+B-dir,1,10,AE,reversal,C,,,,,,0.45400720834732006,,,,25801.0,,,,,
+B-dir,1,10,AE,Ridge (direction),C,,,,,,0.551072835922241,,,,25801.0,,,,,
+C-free,1,10,AE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),2878.0,0.01380130532151,0.6146920850607881
+C-free,1,10,AE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),2878.0,0.01380130532151,0.49804408602794703
+C-free,1,10,AE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),2878.0,0.01380130532151,0.504972859431842
+C-free,1,10,AE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),5955.0,0.082008978984768,0.534404037068796
+C-free,1,10,AE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),5955.0,0.082008978984768,0.46685952259824703
+C-free,1,10,AE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),5955.0,0.082008978984768,0.48687120933265005
+C-free,1,10,AE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),2299.0,0.08667948572936601,0.548199289953187
+C-free,1,10,AE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),2299.0,0.08667948572936601,0.548155620400691
+C-free,1,10,AE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),2299.0,0.08667948572936601,0.553824554987149
+C-free,1,10,AE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),2615.0,0.034325693733427004,0.477688576230805
+C-free,1,10,AE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),2615.0,0.034325693733427004,0.456669157686437
+C-free,1,10,AE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),2615.0,0.034325693733427004,0.419232914749658
+C-free,1,10,AE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),1118.0,0.012180904960613002,0.745891794154245
+C-free,1,10,AE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),1118.0,0.012180904960613002,0.8039592616551111
+C-free,1,10,AE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),1118.0,0.012180904960613002,0.783845945684377
+C-free,1,10,AE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),1377.0,0.295240137221269,0.7402979851305691
+C-free,1,10,AE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),1377.0,0.295240137221269,0.6519827122050971
+C-free,1,10,AE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),1377.0,0.295240137221269,0.72146606899078
+C-free,1,10,AE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),2368.0,0.06863569171908,0.960721620170726
+C-free,1,10,AE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),2368.0,0.06863569171908,0.6028305155472901
+C-free,1,10,AE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),2368.0,0.06863569171908,0.640945603198193
+B,1,10,AE,last drift,B,230698.0,,,,,,0.446745024940972,0.44454697148015404,0.717427911849543,,,,,,
+B,1,10,AE,Ridge,B,230698.0,,,,,,0.462922730340917,0.43346250206163905,0.7144901318193341,,,,,,
+B,1,10,AE,XGB,B,230698.0,,,,,,0.540701779727165,0.519653663480355,0.7629929712812501,,,,,,
+B,1,10,AE,XGB big-change classifier,B,230698.0,,,,,,0.45843249564582106,0.418563094744189,0.767554451421611,,,,,,
+B-dir,1,10,AE,last direction,B,,,,,,-0.309357702732086,,,,13099.0,,,,,
+B-dir,1,10,AE,reversal,B,,,,,,0.309357702732086,,,,13099.0,,,,,
+B-dir,1,10,AE,Ridge (direction),B,,,,,,0.63881492614746,,,,13099.0,,,,,
+A,1,10,TE,persistence,C,461191.0,0.0,0.0,0.0,0.8785044550895691,,,,,,,,,,
+A,1,10,TE,mean of 2 years,C,461191.0,0.182931900024414,0.233767092227935,0.143001914024353,0.9007298350334161,0.44713142514228804,,,,,,,,,
+A,1,10,TE,damped trend,C,461191.0,0.182636439800262,0.21831578016281103,0.137390911579132,0.9006939530372621,0.43442386388778603,,,,,,,,,
+A,1,10,TE,Ridge,C,461191.0,0.18213123083114602,0.20769429206848103,0.18689185380935602,0.9006325602531431,0.514464139938354,,,,,,,,,
+A,1,10,TE,MLP,C,461191.0,0.16802656650543202,0.19289898872375402,0.186107277870178,0.89891892671585,0.5127378702163691,,,,,,,,,
+A,1,10,TE,mean of 3 years,C,461191.0,0.23268693685531602,0.278770625591278,0.17679345607757502,0.9067748785018921,0.5203671455383301,,,,,,,,,
+A,1,10,TE,persistence,B,230698.0,0.0,0.0,0.0,0.8725339770317071,,,,,,,,,,
+A,1,10,TE,mean of 2 years,B,230698.0,0.10084265470504701,0.10420900583267201,0.038156509399414,0.8853878974914551,0.37433901429176303,,,,,,,,,
+A,1,10,TE,damped trend,B,230698.0,0.113075852394104,0.116192758083343,0.056096136569976,0.8869472146034241,0.36212641000747603,,,,,,,,,
+A,1,10,TE,Ridge,B,230698.0,0.303340256214141,0.30562949180603005,0.25965678691864,0.9111995100975031,0.5742422938346861,,,,,,,,,
+A,1,10,TE,MLP,B,230698.0,0.34580779075622503,0.34819322824478105,0.308245480060577,0.9166126847267151,0.6072252392768861,,,,,,,,,
+B,1,10,TE,last drift,C,461191.0,,,,,,0.511118722999113,0.6233745942326441,0.767863260336453,,,,,,
+B,1,10,TE,Ridge,C,461191.0,,,,,,0.48290492562842,0.511099502513304,0.7436877407337991,,,,,,
+B,1,10,TE,XGB,C,461191.0,,,,,,0.555551351077327,0.61861591179427,0.769117147856152,,,,,,
+B,1,10,TE,XGB big-change classifier,C,461191.0,,,,,,0.5107112557394521,0.5710817112683161,0.795603292538228,,,,,,
+B-dir,1,10,TE,last direction,C,,,,,,-0.477846652269363,,,,25898.0,,,,,
+B-dir,1,10,TE,reversal,C,,,,,,0.477846652269363,,,,25898.0,,,,,
+B-dir,1,10,TE,Ridge (direction),C,,,,,,0.639100849628448,,,,25898.0,,,,,
+C-free,1,10,TE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),2878.0,0.01380130532151,0.773466516513254
+C-free,1,10,TE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),2878.0,0.01380130532151,0.5594919604332801
+C-free,1,10,TE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),2878.0,0.01380130532151,0.61361074165738
+C-free,1,10,TE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),5955.0,0.082008978984768,0.5680612451792151
+C-free,1,10,TE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),5955.0,0.082008978984768,0.5164922089465981
+C-free,1,10,TE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),5955.0,0.082008978984768,0.512634975692229
+C-free,1,10,TE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),2299.0,0.08667948572936601,0.584986506611053
+C-free,1,10,TE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),2299.0,0.08667948572936601,0.606721078115061
+C-free,1,10,TE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),2299.0,0.08667948572936601,0.554260146203937
+C-free,1,10,TE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),2615.0,0.034325693733427004,0.49381227154154805
+C-free,1,10,TE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),2615.0,0.034325693733427004,0.46030797591644
+C-free,1,10,TE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),2615.0,0.034325693733427004,0.48386007619749904
+C-free,1,10,TE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),1118.0,0.012180904960613002,0.5766530684081751
+C-free,1,10,TE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),1118.0,0.012180904960613002,0.617789081214366
+C-free,1,10,TE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),1118.0,0.012180904960613002,0.600602944038912
+C-free,1,10,TE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),1377.0,0.295240137221269,0.6754718473491771
+C-free,1,10,TE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),1377.0,0.295240137221269,0.6072337959510841
+C-free,1,10,TE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),1377.0,0.295240137221269,0.6657546431343381
+C-free,1,10,TE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),2368.0,0.06863569171908,0.9438542844204951
+C-free,1,10,TE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),2368.0,0.06863569171908,0.636073972219348
+C-free,1,10,TE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),2368.0,0.06863569171908,0.6122977131155051
+B,1,10,TE,last drift,B,230698.0,,,,,,0.5229394320948031,0.547114216263448,0.7302104991283761,,,,,,
+B,1,10,TE,Ridge,B,230698.0,,,,,,0.558634385095514,0.550251031994749,0.73463819271412,,,,,,
+B,1,10,TE,XGB,B,230698.0,,,,,,0.589560082111339,0.6053113450198411,0.7565888461163951,,,,,,
+B,1,10,TE,XGB big-change classifier,B,230698.0,,,,,,0.504625623960066,0.5384546002895431,0.761747900323252,,,,,,
+B-dir,1,10,TE,last direction,B,,,,,,-0.40029969811439503,,,,13438.0,,,,,
+B-dir,1,10,TE,reversal,B,,,,,,0.40029969811439503,,,,13438.0,,,,,
+B-dir,1,10,TE,Ridge (direction),B,,,,,,0.6524555087089531,,,,13438.0,,,,,
+A,2,20,AE,persistence,C,461164.0,0.0,0.0,0.0,0.948050200939178,,,,,,,,,,
+A,2,20,AE,mean of 2 years,C,461164.0,0.135007679462432,0.14550906419754,0.121963381767272,0.9550639390945431,0.43171879649162204,,,,,,,,,
+A,2,20,AE,damped trend,C,461164.0,0.138477563858032,0.16140639781951902,0.12068831920623702,0.9552441835403441,0.42445021867752003,,,,,,,,,
+A,2,20,AE,Ridge,C,461164.0,0.005123972892761001,0.067214608192443,0.15523624420166002,0.948316514492034,0.369564563035964,,,,,,,,,
+A,2,20,AE,MLP,C,461164.0,-0.017799615859985,0.053333401679992,0.14153164625167802,0.947125613689422,0.366035729646682,,,,,,,,,
+A,2,20,AE,mean of 3 years,C,461164.0,0.176334500312805,0.05271703004837001,0.116464734077453,0.957210838794708,0.527851819992065,,,,,,,,,
+A,2,20,AE,persistence,B,230687.0,0.0,0.0,0.0,0.9518653154373161,,,,,,,,,,
+A,2,20,AE,mean of 2 years,B,230687.0,-0.053011536598205004,-0.05239462852478,-0.083052158355712,0.9493135809898371,0.319115161895751,,,,,,,,,
+A,2,20,AE,damped trend,B,230687.0,0.01499330997467,0.015937387943267,-0.017517209053039003,0.9525870084762571,0.31133520603179904,,,,,,,,,
+A,2,20,AE,Ridge,B,230687.0,0.32195949554443304,0.32528531551361,0.26514571905136103,0.9673627018928521,0.624918699264526,,,,,,,,,
+A,2,20,AE,MLP,B,230687.0,0.40091186761856,0.405123531818389,0.336208701133728,0.971163034439086,0.660477340221405,,,,,,,,,
+A,2,20,AE,mean of 3 years,B,230687.0,-0.18369174003601002,-0.18588817119598303,-0.18722414970397902,0.9430233240127561,0.351482987403869,,,,,,,,,
+B,2,20,AE,last drift,C,461164.0,,,,,,0.35824795767069,0.40647979964611003,0.7841924649392781,,,,,,
+B,2,20,AE,Ridge,C,461164.0,,,,,,0.42817051261841105,0.397400777014206,0.7173497671669451,,,,,,
+B,2,20,AE,XGB,C,461164.0,,,,,,0.430332656035928,0.41267883552787205,0.7838151502146451,,,,,,
+B,2,20,AE,XGB big-change classifier,C,461164.0,,,,,,0.384558355862877,0.33126204536055504,0.7901277850784161,,,,,,
+B-dir,2,20,AE,last direction,C,,,,,,-0.463469922542572,,,,25732.0,,,,,
+B-dir,2,20,AE,reversal,C,,,,,,0.463469922542572,,,,25732.0,,,,,
+B-dir,2,20,AE,Ridge (direction),C,,,,,,0.5411779284477231,,,,25732.0,,,,,
+C-free,2,20,AE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),2694.0,0.012451182030365,0.5591495618413861
+C-free,2,20,AE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),2694.0,0.012451182030365,0.46066118717847704
+C-free,2,20,AE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),2694.0,0.012451182030365,0.449776693583034
+C-free,2,20,AE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),6209.0,0.08432245973327501,0.5321120900903771
+C-free,2,20,AE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),6209.0,0.08432245973327501,0.46556885232382106
+C-free,2,20,AE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),6209.0,0.08432245973327501,0.47501159971295204
+C-free,2,20,AE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),2389.0,0.08939864536167301,0.5379530276348441
+C-free,2,20,AE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),2389.0,0.08939864536167301,0.5385840963158071
+C-free,2,20,AE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),2389.0,0.08939864536167301,0.5489450256636711
+C-free,2,20,AE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),2787.0,0.036025438845945,0.48942884694888006
+C-free,2,20,AE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),2787.0,0.036025438845945,0.46636536835152803
+C-free,2,20,AE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),2787.0,0.036025438845945,0.42204832767815603
+C-free,2,20,AE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),1166.0,0.012617408994502002,0.7256926255824211
+C-free,2,20,AE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),1166.0,0.012617408994502002,0.7929145013109711
+C-free,2,20,AE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),1166.0,0.012617408994502002,0.784002688865253
+C-free,2,20,AE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),1370.0,0.304986642920748,0.7268652651070571
+C-free,2,20,AE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),1370.0,0.304986642920748,0.655134622668418
+C-free,2,20,AE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),1370.0,0.304986642920748,0.718809414702347
+C-free,2,20,AE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),2327.0,0.06090985237147901,0.947136158362971
+C-free,2,20,AE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),2327.0,0.06090985237147901,0.58630990315129
+C-free,2,20,AE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),2327.0,0.06090985237147901,0.6342085159198191
+B,2,20,AE,last drift,B,230687.0,,,,,,0.436739713165869,0.434187655729979,0.7135976613617171,,,,,,
+B,2,20,AE,Ridge,B,230687.0,,,,,,0.45679299743600604,0.44215318631112105,0.7147980721729961,,,,,,
+B,2,20,AE,XGB,B,230687.0,,,,,,0.5351792162642011,0.512036549019487,0.7641222716700611,,,,,,
+B,2,20,AE,XGB big-change classifier,B,230687.0,,,,,,0.451431087308575,0.40341899855795504,0.772212155912775,,,,,,
+B-dir,2,20,AE,last direction,B,,,,,,-0.313897758722305,,,,12965.0,,,,,
+B-dir,2,20,AE,reversal,B,,,,,,0.313897758722305,,,,12965.0,,,,,
+B-dir,2,20,AE,Ridge (direction),B,,,,,,0.6399955749511711,,,,12965.0,,,,,
+A,2,20,TE,persistence,C,461164.0,0.0,0.0,0.0,0.887081682682037,,,,,,,,,,
+A,2,20,TE,mean of 2 years,C,461164.0,0.195384383201599,0.25057345628738403,0.17143470048904402,0.9091441631317131,0.462007850408554,,,,,,,,,
+A,2,20,TE,damped trend,C,461164.0,0.19305682182312,0.231671154499053,0.16088539361953702,0.9088812470436091,0.450354188680648,,,,,,,,,
+A,2,20,TE,Ridge,C,461164.0,0.182257890701293,0.21314656734466503,0.188087165355682,0.9076619148254391,0.5193799138069151,,,,,,,,,
+A,2,20,TE,MLP,C,461164.0,0.172438144683837,0.199405789375305,0.18974936008453303,0.9065530896186821,0.527223825454711,,,,,,,,,
+A,2,20,TE,mean of 3 years,C,461164.0,0.2521653175354,0.30233669281005804,0.21622419357299802,0.9155557751655571,0.535499513149261,,,,,,,,,
+A,2,20,TE,persistence,B,230687.0,0.0,0.0,0.0,0.881471693515777,,,,,,,,,,
+A,2,20,TE,mean of 2 years,B,230687.0,0.10461950302124001,0.10712021589279101,0.05555325746536201,0.8938720822334291,0.38426229357719405,,,,,,,,,
+A,2,20,TE,damped trend,B,230687.0,0.115452349185943,0.117775917053222,0.070550024509429,0.8951560854911801,0.37305974960327104,,,,,,,,,
+A,2,20,TE,Ridge,B,230687.0,0.321774542331695,0.32312399148941,0.291819870471954,0.9196110963821411,0.589344143867492,,,,,,,,,
+A,2,20,TE,MLP,B,230687.0,0.35791873931884705,0.36023837327957103,0.325622141361236,0.9238952398300171,0.6150220632553101,,,,,,,,,
+B,2,20,TE,last drift,C,461164.0,,,,,,0.496896525622587,0.62581630969248,0.7743241547099871,,,,,,
+B,2,20,TE,Ridge,C,461164.0,,,,,,0.46002816054043805,0.508142667747286,0.7537498263256821,,,,,,
+B,2,20,TE,XGB,C,461164.0,,,,,,0.534620368720083,0.611062570982936,0.775212623767758,,,,,,
+B,2,20,TE,XGB big-change classifier,C,461164.0,,,,,,0.5018606957365941,0.5738292026394021,0.7990764783595821,,,,,,
+B-dir,2,20,TE,last direction,C,,,,,,-0.488459736108779,,,,25387.0,,,,,
+B-dir,2,20,TE,reversal,C,,,,,,0.488459736108779,,,,25387.0,,,,,
+B-dir,2,20,TE,Ridge (direction),C,,,,,,0.6367365121841431,,,,25387.0,,,,,
+C-free,2,20,TE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),2694.0,0.012451182030365,0.651979722296248
+C-free,2,20,TE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),2694.0,0.012451182030365,0.508082160649695
+C-free,2,20,TE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),2694.0,0.012451182030365,0.537311606698024
+C-free,2,20,TE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),6209.0,0.08432245973327501,0.559246263796026
+C-free,2,20,TE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),6209.0,0.08432245973327501,0.5054621023592181
+C-free,2,20,TE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),6209.0,0.08432245973327501,0.5041438370377821
+C-free,2,20,TE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),2389.0,0.08939864536167301,0.5814599206666341
+C-free,2,20,TE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),2389.0,0.08939864536167301,0.603955322060994
+C-free,2,20,TE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),2389.0,0.08939864536167301,0.542158351734235
+C-free,2,20,TE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),2787.0,0.036025438845945,0.5105104093631401
+C-free,2,20,TE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),2787.0,0.036025438845945,0.47283628156732105
+C-free,2,20,TE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),2787.0,0.036025438845945,0.497962127453248
+C-free,2,20,TE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),1166.0,0.012617408994502002,0.5756517384309591
+C-free,2,20,TE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),1166.0,0.012617408994502002,0.595150767482126
+C-free,2,20,TE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),1166.0,0.012617408994502002,0.5789950509449711
+C-free,2,20,TE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),1370.0,0.304986642920748,0.6802666033845041
+C-free,2,20,TE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),1370.0,0.304986642920748,0.591060264569315
+C-free,2,20,TE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),1370.0,0.304986642920748,0.6712719246973441
+C-free,2,20,TE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),2327.0,0.06090985237147901,0.935302622019014
+C-free,2,20,TE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),2327.0,0.06090985237147901,0.6509583805883871
+C-free,2,20,TE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),2327.0,0.06090985237147901,0.6223437167664201
+B,2,20,TE,last drift,B,230687.0,,,,,,0.5251637365659341,0.54368180283416,0.7380092884454831,,,,,,
+B,2,20,TE,Ridge,B,230687.0,,,,,,0.5392783313286981,0.545919062212334,0.741317942590065,,,,,,
+B,2,20,TE,XGB,B,230687.0,,,,,,0.5740887613576701,0.592890112575957,0.763017931271272,,,,,,
+B,2,20,TE,XGB big-change classifier,B,230687.0,,,,,,0.492641646226795,0.5351227903846071,0.773357704003642,,,,,,
+B-dir,2,20,TE,last direction,B,,,,,,-0.410755336284637,,,,13062.0,,,,,
+B-dir,2,20,TE,reversal,B,,,,,,0.410755336284637,,,,13062.0,,,,,
+B-dir,2,20,TE,Ridge (direction),B,,,,,,0.652478337287902,,,,13062.0,,,,,
+A,4,40,AE,persistence,C,461278.0,0.0,0.0,0.0,0.9497770071029661,,,,,,,,,,
+A,4,40,AE,mean of 2 years,C,461278.0,0.139346063137054,0.15177309513092002,0.13786494731903,0.956775367259979,0.440104722976684,,,,,,,,,
+A,4,40,AE,damped trend,C,461278.0,0.141518890857696,0.16603666543960502,0.134317934513092,0.9568846225738521,0.43325573205947804,,,,,,,,,
+A,4,40,AE,Ridge,C,461278.0,-0.0010011196136470002,0.065597832202911,0.14876657724380402,0.9497268199920651,0.357779294252395,,,,,,,,,
+A,4,40,AE,MLP,C,461278.0,-0.042616128921508005,0.053758680820465005,0.11354339122772202,0.947636842727661,0.344166994094848,,,,,,,,,
+A,4,40,AE,mean of 3 years,C,461278.0,0.18580090999603202,0.060961246490478,0.135349690914154,0.959108591079711,0.541075825691223,,,,,,,,,
+A,4,40,AE,persistence,B,230751.0,0.0,0.0,0.0,0.953783988952636,,,,,,,,,,
+A,4,40,AE,mean of 2 years,B,230751.0,-0.05520856380462601,-0.053752422332763006,-0.082229256629943,0.9512324929237361,0.32510286569595304,,,,,,,,,
+A,4,40,AE,damped trend,B,230751.0,0.012763619422912001,0.013899981975555002,-0.012941122055053001,0.9543737769126891,0.31772598624229403,,,,,,,,,
+A,4,40,AE,Ridge,B,230751.0,0.329665780067443,0.33265280723571705,0.28267902135849,0.9690197706222531,0.63109803199768,,,,,,,,,
+A,4,40,AE,MLP,B,230751.0,0.41223269701004,0.41718107461929305,0.35127979516983004,0.972835719585418,0.6634753942489621,,,,,,,,,
+A,4,40,AE,mean of 3 years,B,230751.0,-0.18811178207397403,-0.18814671039581302,-0.20411729812622,0.9450901746749871,0.35945564508438105,,,,,,,,,
+B,4,40,AE,last drift,C,461278.0,,,,,,0.33621129367524305,0.39809580053985805,0.786972905691644,,,,,,
+B,4,40,AE,Ridge,C,461278.0,,,,,,0.429025160534921,0.40363408902624603,0.7215250584963501,,,,,,
+B,4,40,AE,XGB,C,461278.0,,,,,,0.40465088517422504,0.405341650250916,0.786206243611081,,,,,,
+B,4,40,AE,XGB big-change classifier,C,461278.0,,,,,,0.35764842607121305,0.30665475608098003,0.785757303325012,,,,,,
+B-dir,4,40,AE,last direction,C,,,,,,-0.470523595809936,,,,25350.0,,,,,
+B-dir,4,40,AE,reversal,C,,,,,,0.470523595809936,,,,25350.0,,,,,
+B-dir,4,40,AE,Ridge (direction),C,,,,,,0.524235606193542,,,,25350.0,,,,,
+C-free,4,40,AE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),2937.0,0.013456613075411001,0.509030935483281
+C-free,4,40,AE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),2937.0,0.013456613075411001,0.44351811915479805
+C-free,4,40,AE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),2937.0,0.013456613075411001,0.42679835512256803
+C-free,4,40,AE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),6149.0,0.083267881808087,0.5328892803324871
+C-free,4,40,AE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),6149.0,0.083267881808087,0.472279058553535
+C-free,4,40,AE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),6149.0,0.083267881808087,0.488769120085955
+C-free,4,40,AE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),2202.0,0.08454273208938001,0.552350629530946
+C-free,4,40,AE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),2202.0,0.08454273208938001,0.5555168541020721
+C-free,4,40,AE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),2202.0,0.08454273208938001,0.5508062948828291
+C-free,4,40,AE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),2895.0,0.037057897364345005,0.5088464136187061
+C-free,4,40,AE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),2895.0,0.037057897364345005,0.47386482423235204
+C-free,4,40,AE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),2895.0,0.037057897364345005,0.45391655505136
+C-free,4,40,AE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),1207.0,0.012972357164352001,0.7086727106170481
+C-free,4,40,AE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),1207.0,0.012972357164352001,0.7828286263713561
+C-free,4,40,AE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),1207.0,0.012972357164352001,0.7825140899514711
+C-free,4,40,AE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),1249.0,0.313819095477386,0.738315295224095
+C-free,4,40,AE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),1249.0,0.313819095477386,0.6649543728721531
+C-free,4,40,AE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),1249.0,0.313819095477386,0.7417308434810821
+C-free,4,40,AE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),2002.0,0.055642023346303006,0.9314746851829661
+C-free,4,40,AE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),2002.0,0.055642023346303006,0.5854485293386931
+C-free,4,40,AE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),2002.0,0.055642023346303006,0.6096654684417351
+B,4,40,AE,last drift,B,230751.0,,,,,,0.431651899472663,0.42435718535854605,0.707325838312852,,,,,,
+B,4,40,AE,Ridge,B,230751.0,,,,,,0.462784618846163,0.438897787139985,0.7139125477217241,,,,,,
+B,4,40,AE,XGB,B,230751.0,,,,,,0.533003202786674,0.5021053901745061,0.764348123083835,,,,,,
+B,4,40,AE,XGB big-change classifier,B,230751.0,,,,,,0.46458082473258006,0.396136356971861,0.7671950816132951,,,,,,
+B-dir,4,40,AE,last direction,B,,,,,,-0.311311215162277,,,,12838.0,,,,,
+B-dir,4,40,AE,reversal,B,,,,,,0.311311215162277,,,,12838.0,,,,,
+B-dir,4,40,AE,Ridge (direction),B,,,,,,0.636484682559967,,,,12838.0,,,,,
+A,4,40,TE,persistence,C,461278.0,0.0,0.0,0.0,0.8988791704177851,,,,,,,,,,
+A,4,40,TE,mean of 2 years,C,461278.0,0.20999938249588002,0.27181094884872403,0.20464205741882302,0.9201144576072691,0.47830480337142905,,,,,,,,,
+A,4,40,TE,damped trend,C,461278.0,0.20530796051025302,0.248166561126708,0.18868142366409302,0.9196401238441461,0.46782925724983204,,,,,,,,,
+A,4,40,TE,Ridge,C,461278.0,0.17608660459518402,0.20944702625274603,0.18903082609176602,0.9166851639747621,0.5215045213699341,,,,,,,,,
+A,4,40,TE,MLP,C,461278.0,0.16654294729232702,0.19288998842239302,0.176358103752136,0.9157201051712031,0.5181948542594911,,,,,,,,,
+A,4,40,TE,mean of 3 years,C,461278.0,0.275800943374633,0.332016944885253,0.261391282081604,0.926768362522125,0.5533733963966371,,,,,,,,,
+A,4,40,TE,persistence,B,230751.0,0.0,0.0,0.0,0.8934028744697571,,,,,,,,,,
+A,4,40,TE,mean of 2 years,B,230751.0,0.10698431730270301,0.10880213975906301,0.07038295269012401,0.9048070311546321,0.391900897026062,,,,,,,,,
+A,4,40,TE,damped trend,B,230751.0,0.11653947830200101,0.11813318729400601,0.08361685276031401,0.9058255553245541,0.381985604763031,,,,,,,,,
+A,4,40,TE,Ridge,B,230751.0,0.34696704149246205,0.346658885478973,0.335264205932617,0.930388569831848,0.606639206409454,,,,,,,,,
+A,4,40,TE,MLP,B,230751.0,0.38131016492843606,0.382842421531677,0.35397350788116405,0.9340493679046631,0.6288244128227231,,,,,,,,,
+B,4,40,TE,last drift,C,461278.0,,,,,,0.484300391875272,0.6261150375130711,0.781402070469557,,,,,,
+B,4,40,TE,Ridge,C,461278.0,,,,,,0.42932740231069605,0.491676824607762,0.761128572322427,,,,,,
+B,4,40,TE,XGB,C,461278.0,,,,,,0.514132697314373,0.6016520621536741,0.7818075833108371,,,,,,
+B,4,40,TE,XGB big-change classifier,C,461278.0,,,,,,0.5020031888911031,0.5656196317495991,0.8078393529524991,,,,,,
+B-dir,4,40,TE,last direction,C,,,,,,-0.49996462464332503,,,,24763.0,,,,,
+B-dir,4,40,TE,reversal,C,,,,,,0.49996462464332503,,,,24763.0,,,,,
+B-dir,4,40,TE,Ridge (direction),C,,,,,,0.628958761692047,,,,24763.0,,,,,
+C-free,4,40,TE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),2937.0,0.013456613075411001,0.535750305932287
+C-free,4,40,TE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),2937.0,0.013456613075411001,0.45651655459427803
+C-free,4,40,TE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),2937.0,0.013456613075411001,0.46512860383237703
+C-free,4,40,TE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),6149.0,0.083267881808087,0.549614745016726
+C-free,4,40,TE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),6149.0,0.083267881808087,0.505230609939485
+C-free,4,40,TE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),6149.0,0.083267881808087,0.49288353673677304
+C-free,4,40,TE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),2202.0,0.08454273208938001,0.571507153826545
+C-free,4,40,TE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),2202.0,0.08454273208938001,0.5990617125911211
+C-free,4,40,TE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),2202.0,0.08454273208938001,0.533832422096945
+C-free,4,40,TE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),2895.0,0.037057897364345005,0.539067864448255
+C-free,4,40,TE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),2895.0,0.037057897364345005,0.489396956836158
+C-free,4,40,TE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),2895.0,0.037057897364345005,0.5365966306159441
+C-free,4,40,TE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),1207.0,0.012972357164352001,0.5758585604719371
+C-free,4,40,TE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),1207.0,0.012972357164352001,0.6071984874249341
+C-free,4,40,TE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),1207.0,0.012972357164352001,0.566280682682464
+C-free,4,40,TE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),1249.0,0.313819095477386,0.671121151773121
+C-free,4,40,TE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),1249.0,0.313819095477386,0.565149446543686
+C-free,4,40,TE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),1249.0,0.313819095477386,0.6667573531545851
+C-free,4,40,TE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),2002.0,0.055642023346303006,0.9172719313766461
+C-free,4,40,TE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),2002.0,0.055642023346303006,0.6651103987542271
+C-free,4,40,TE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),2002.0,0.055642023346303006,0.6542570385056701
+B,4,40,TE,last drift,B,230751.0,,,,,,0.5255332931480361,0.534769594732558,0.7457398849458241,,,,,,
+B,4,40,TE,Ridge,B,230751.0,,,,,,0.5335083153008751,0.5306529185436001,0.7465435471686881,,,,,,
+B,4,40,TE,XGB,B,230751.0,,,,,,0.563464120733668,0.58242332418732,0.770301499324751,,,,,,
+B,4,40,TE,XGB big-change classifier,B,230751.0,,,,,,0.47697926938685903,0.509413275040828,0.7816815851850251,,,,,,
+B-dir,4,40,TE,last direction,B,,,,,,-0.421723306179046,,,,12617.0,,,,,
+B-dir,4,40,TE,reversal,B,,,,,,0.421723306179046,,,,12617.0,,,,,
+B-dir,4,40,TE,Ridge (direction),B,,,,,,0.6515090465545651,,,,12617.0,,,,,
+A,8,80,AE,persistence,C,461228.0,0.0,0.0,0.0,0.9525991082191461,,,,,,,,,,
+A,8,80,AE,mean of 2 years,C,461228.0,0.142661929130554,0.159298181533813,0.16754871606826702,0.9593613147735591,0.45120808482170105,,,,,,,,,
+A,8,80,AE,damped trend,C,461228.0,0.14405620098114,0.17256945371627802,0.160162270069122,0.95942747592926,0.44516682624816806,,,,,,,,,
+A,8,80,AE,Ridge,C,461228.0,-0.025829792022705002,0.05147051811218201,0.11692267656326201,0.9513747692108151,0.323352485895156,,,,,,,,,
+A,8,80,AE,MLP,C,461228.0,-0.054490327835083,0.031054139137268004,0.06893968582153301,0.95001620054245,0.326831817626953,,,,,,,,,
+A,8,80,AE,mean of 3 years,C,461228.0,0.19476908445358201,0.06240653991699201,0.154212892055511,0.9618313312530511,0.5588831305503841,,,,,,,,,
+A,8,80,AE,persistence,B,230728.0,0.0,0.0,0.0,0.95646184682846,,,,,,,,,,
+A,8,80,AE,mean of 2 years,B,230728.0,-0.059872984886169,-0.05859601497650101,-0.09399604797363201,0.9538550376892091,0.33071911334991405,,,,,,,,,
+A,8,80,AE,damped trend,B,230728.0,0.008129477500915,0.0088751912117,-0.017579317092895,0.9568157792091371,0.324097633361816,,,,,,,,,
+A,8,80,AE,Ridge,B,230728.0,0.344813525676727,0.34699630737304604,0.313735723495483,0.9714744091033931,0.6490287184715271,,,,,,,,,
+A,8,80,AE,MLP,B,230728.0,0.43173336982727,0.435038805007934,0.383429646492004,0.9752587676048271,0.687965989112854,,,,,,,,,
+A,8,80,AE,mean of 3 years,B,230728.0,-0.20187544822692802,-0.20134818553924502,-0.24761414527893003,0.947672426700592,0.35209265351295405,,,,,,,,,
+B,8,80,AE,last drift,C,461228.0,,,,,,0.316079302832849,0.371305987125221,0.7879278181192001,,,,,,
+B,8,80,AE,Ridge,C,461228.0,,,,,,0.42840924195086205,0.396753475509164,0.7185856512376291,,,,,,
+B,8,80,AE,XGB,C,461228.0,,,,,,0.388456431506843,0.392640093331148,0.785760946388644,,,,,,
+B,8,80,AE,XGB big-change classifier,C,461228.0,,,,,,0.34906301323820305,0.302605218811339,0.787322354583259,,,,,,
+B-dir,8,80,AE,last direction,C,,,,,,-0.482976347208023,,,,25126.0,,,,,
+B-dir,8,80,AE,reversal,C,,,,,,0.482976347208023,,,,25126.0,,,,,
+B-dir,8,80,AE,Ridge (direction),C,,,,,,0.49898770451545704,,,,25126.0,,,,,
+C-free,8,80,AE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),608.0,0.002759484593634,0.5432513061601241
+C-free,8,80,AE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),608.0,0.002759484593634,0.47906761476830706
+C-free,8,80,AE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),608.0,0.002759484593634,0.41394509926613304
+C-free,8,80,AE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),4992.0,0.066174423691292,0.5322100142682691
+C-free,8,80,AE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),4992.0,0.066174423691292,0.46776152085369305
+C-free,8,80,AE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),4992.0,0.066174423691292,0.452450304190303
+C-free,8,80,AE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),1703.0,0.066373061033595,0.5637977745756161
+C-free,8,80,AE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),1703.0,0.066373061033595,0.576840065041702
+C-free,8,80,AE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),1703.0,0.066373061033595,0.556371220112873
+C-free,8,80,AE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),2439.0,0.03063031383827,0.5271343616814931
+C-free,8,80,AE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),2439.0,0.03063031383827,0.5046325502121161
+C-free,8,80,AE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),2439.0,0.03063031383827,0.46947132301037403
+C-free,8,80,AE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),868.0,0.009250378327685,0.6950229054058811
+C-free,8,80,AE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),868.0,0.009250378327685,0.7755621610735041
+C-free,8,80,AE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),868.0,0.009250378327685,0.766203498310814
+C-free,8,80,AE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),886.0,0.268078668683812,0.7368976042746611
+C-free,8,80,AE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),886.0,0.268078668683812,0.699641989628757
+C-free,8,80,AE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),886.0,0.268078668683812,0.7667450217755031
+C-free,8,80,AE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),1646.0,0.047850228204308,0.898119736668867
+C-free,8,80,AE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),1646.0,0.047850228204308,0.6089799626565331
+C-free,8,80,AE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),1646.0,0.047850228204308,0.6399157911536321
+B,8,80,AE,last drift,B,230728.0,,,,,,0.42913924760902106,0.406418406987869,0.7035169386513701,,,,,,
+B,8,80,AE,Ridge,B,230728.0,,,,,,0.44955819321720303,0.41945353319841305,0.7165998950450411,,,,,,
+B,8,80,AE,XGB,B,230728.0,,,,,,0.515957488770802,0.494738876258459,0.7634256121238221,,,,,,
+B,8,80,AE,XGB big-change classifier,B,230728.0,,,,,,0.462637235973394,0.38481522201091706,0.769705839260243,,,,,,
+B-dir,8,80,AE,last direction,B,,,,,,-0.313304603099823,,,,12905.0,,,,,
+B-dir,8,80,AE,reversal,B,,,,,,0.313304603099823,,,,12905.0,,,,,
+B-dir,8,80,AE,Ridge (direction),B,,,,,,0.643965363502502,,,,12905.0,,,,,
+A,8,80,TE,persistence,C,461228.0,0.0,0.0,0.0,0.9121904373168941,,,,,,,,,,
+A,8,80,TE,mean of 2 years,C,461228.0,0.22888827323913502,0.299857199192047,0.259850978851318,0.932289063930511,0.512914597988128,,,,,,,,,
+A,8,80,TE,damped trend,C,461228.0,0.22122895717620802,0.269698441028594,0.234188258647918,0.9316163659095761,0.504021942615509,,,,,,,,,
+A,8,80,TE,Ridge,C,461228.0,0.158568501472473,0.19846624135971003,0.181460916996002,0.9261142015457151,0.5141392946243281,,,,,,,,,
+A,8,80,TE,MLP,C,461228.0,0.146147012710571,0.18752634525299,0.174469530582427,0.925023436546325,0.5117554664611811,,,,,,,,,
+A,8,80,TE,mean of 3 years,C,461228.0,0.30379593372344904,0.368384599685668,0.32600420713424605,0.93886661529541,0.5826151371002191,,,,,,,,,
+A,8,80,TE,persistence,B,230728.0,0.0,0.0,0.0,0.9062671065330501,,,,,,,,,,
+A,8,80,TE,mean of 2 years,B,230728.0,0.107389569282531,0.108886301517486,0.078520357608795,0.9163330197334291,0.39840283989906305,,,,,,,,,
+A,8,80,TE,damped trend,B,230728.0,0.11573934555053701,0.11704444885253901,0.089663624763488,0.917115688323974,0.390085101127624,,,,,,,,,
+A,8,80,TE,Ridge,B,230728.0,0.377198338508605,0.37545359134674006,0.389086306095123,0.9416229724884031,0.632825016975402,,,,,,,,,
+A,8,80,TE,MLP,B,230728.0,0.42133265733718805,0.420845091342926,0.42551630735397306,0.9457598328590391,0.6619625687599181,,,,,,,,,
+B,8,80,TE,last drift,C,461228.0,,,,,,0.45774891510341303,0.6145803655394151,0.7790118842199251,,,,,,
+B,8,80,TE,Ridge,C,461228.0,,,,,,0.376855844183612,0.44546462702619205,0.759869895114422,,,,,,
+B,8,80,TE,XGB,C,461228.0,,,,,,0.467323130085506,0.568984454862124,0.780410469638664,,,,,,
+B,8,80,TE,XGB big-change classifier,C,461228.0,,,,,,0.48405181005004705,0.563325221565669,0.804327191564827,,,,,,
+B-dir,8,80,TE,last direction,C,,,,,,-0.5159280896186821,,,,24438.0,,,,,
+B-dir,8,80,TE,reversal,C,,,,,,0.5159280896186821,,,,24438.0,,,,,
+B-dir,8,80,TE,Ridge (direction),C,,,,,,0.6027153134346,,,,24438.0,,,,,
+C-free,8,80,TE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),608.0,0.002759484593634,0.5050628600975341
+C-free,8,80,TE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),608.0,0.002759484593634,0.45028394153931106
+C-free,8,80,TE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),608.0,0.002759484593634,0.43866474028783103
+C-free,8,80,TE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),4992.0,0.066174423691292,0.538317267596925
+C-free,8,80,TE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),4992.0,0.066174423691292,0.497943425358208
+C-free,8,80,TE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),4992.0,0.066174423691292,0.479731215341665
+C-free,8,80,TE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),1703.0,0.066373061033595,0.549332883772457
+C-free,8,80,TE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),1703.0,0.066373061033595,0.5697882835464271
+C-free,8,80,TE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),1703.0,0.066373061033595,0.5107593840623801
+C-free,8,80,TE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),2439.0,0.03063031383827,0.5586495572552761
+C-free,8,80,TE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),2439.0,0.03063031383827,0.5053469845342591
+C-free,8,80,TE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),2439.0,0.03063031383827,0.542590147943765
+C-free,8,80,TE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),868.0,0.009250378327685,0.587074125806461
+C-free,8,80,TE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),868.0,0.009250378327685,0.6196154190853781
+C-free,8,80,TE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),868.0,0.009250378327685,0.577778974197097
+C-free,8,80,TE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),886.0,0.268078668683812,0.6750247523135591
+C-free,8,80,TE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),886.0,0.268078668683812,0.576905041633344
+C-free,8,80,TE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),886.0,0.268078668683812,0.6918432611651361
+C-free,8,80,TE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),1646.0,0.047850228204308,0.8565650762274231
+C-free,8,80,TE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),1646.0,0.047850228204308,0.668427690613631
+C-free,8,80,TE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),1646.0,0.047850228204308,0.6751765460234981
+B,8,80,TE,last drift,B,230728.0,,,,,,0.516027988966635,0.509973967391375,0.7481685799881981,,,,,,
+B,8,80,TE,Ridge,B,230728.0,,,,,,0.520746668740746,0.501062640322397,0.7427740447376,,,,,,
+B,8,80,TE,XGB,B,230728.0,,,,,,0.5634536840859791,0.5608458399782661,0.7691179828830921,,,,,,
+B,8,80,TE,XGB big-change classifier,B,230728.0,,,,,,0.47994578429309204,0.511172887131066,0.776728885603673,,,,,,
+B-dir,8,80,TE,last direction,B,,,,,,-0.41835191845893804,,,,12541.0,,,,,
+B-dir,8,80,TE,reversal,B,,,,,,0.41835191845893804,,,,12541.0,,,,,
+B-dir,8,80,TE,Ridge (direction),B,,,,,,0.649637758731842,,,,12541.0,,,,,
+A,16,160,AE,persistence,C,196798.0,0.0,0.0,0.0,0.956089794635772,,,,,,,,,,
+A,16,160,AE,mean of 2 years,C,196798.0,0.14329683780670102,0.16455036401748602,0.180005013942718,0.962382137775421,0.46028569340705805,,,,,,,,,
+A,16,160,AE,damped trend,C,196798.0,0.14418679475784302,0.177967309951782,0.17474365234375,0.962421178817749,0.45497915148735,,,,,,,,,
+A,16,160,AE,Ridge,C,196798.0,-0.060174703598022,0.032236278057098,0.053886711597442,0.9534478187561031,0.273153930902481,,,,,,,,,
+A,16,160,AE,MLP,C,196798.0,-0.111156344413757,-0.007961273193359,-0.021822571754455,0.9512091875076291,0.24715791642665802,,,,,,,,,
+A,16,160,AE,mean of 3 years,C,196798.0,0.19970864057540802,0.055830895900726006,0.13785380125045701,0.964859247207641,0.576621174812316,,,,,,,,,
+A,16,160,AE,persistence,B,98443.0,0.0,0.0,0.0,0.9597365856170651,,,,,,,,,,
+A,16,160,AE,mean of 2 years,B,98443.0,-0.075282573699951,-0.07125377655029201,-0.12891006469726501,0.9567052721977231,0.32318150997161804,,,,,,,,,
+A,16,160,AE,damped trend,B,98443.0,-0.0023051500320430004,-4.2796134948730476e-05,-0.036130070686340006,0.959643602371215,0.31719616055488503,,,,,,,,,
+A,16,160,AE,Ridge,B,98443.0,0.35772204399108803,0.361646771430969,0.333297610282897,0.974139511585235,0.6580512523651121,,,,,,,,,
+A,16,160,AE,MLP,B,98443.0,0.439785599708557,0.443995714187622,0.40952318906784,0.977443814277648,0.6874704360961911,,,,,,,,,
+A,16,160,AE,mean of 3 years,B,98443.0,-0.23334717750549303,-0.22724533081054601,-0.33283352851867604,0.950341045856475,0.33489581942558205,,,,,,,,,
+B,16,160,AE,last drift,C,196798.0,,,,,,0.27015491067852204,0.316915509816992,0.7702004455303131,,,,,,
+B,16,160,AE,Ridge,C,196798.0,,,,,,0.4294461896751,0.37212846473729505,0.6989893399256281,,,,,,
+B,16,160,AE,XGB,C,196798.0,,,,,,0.337649828767123,0.352730554168233,0.7661921456673041,,,,,,
+B,16,160,AE,XGB big-change classifier,C,196798.0,,,,,,0.32501210574953304,0.284572217654152,0.764341532503766,,,,,,
+B-dir,16,160,AE,last direction,C,,,,,,-0.49018296599388106,,,,10967.0,,,,,
+B-dir,16,160,AE,reversal,C,,,,,,0.49018296599388106,,,,10967.0,,,,,
+B-dir,16,160,AE,Ridge (direction),C,,,,,,0.44427528977394104,,,,10967.0,,,,,
+C-free,16,160,AE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),131.0,0.0013817836611990002,0.5748650612539901
+C-free,16,160,AE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),131.0,0.0013817836611990002,0.521268363739804
+C-free,16,160,AE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),131.0,0.0013817836611990002,0.44295168297090803
+C-free,16,160,AE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),2292.0,0.06999541914796101,0.5335657001041111
+C-free,16,160,AE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),2292.0,0.06999541914796101,0.47107974414726206
+C-free,16,160,AE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),2292.0,0.06999541914796101,0.436761303388066
+C-free,16,160,AE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),689.0,0.063631326191355,0.5645297419569001
+C-free,16,160,AE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),689.0,0.063631326191355,0.5717040395398011
+C-free,16,160,AE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),689.0,0.063631326191355,0.518903067392275
+C-free,16,160,AE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),1097.0,0.031852497096399,0.5461643926360711
+C-free,16,160,AE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),1097.0,0.031852497096399,0.525134679949195
+C-free,16,160,AE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),1097.0,0.031852497096399,0.52241281204385
+C-free,16,160,AE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),390.0,0.009678139811896,0.6556919196105301
+C-free,16,160,AE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),390.0,0.009678139811896,0.7553939190669581
+C-free,16,160,AE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),390.0,0.009678139811896,0.7420023349158581
+C-free,16,160,AE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),311.0,0.251821862348178,0.740713868125443
+C-free,16,160,AE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),311.0,0.251821862348178,0.7165337342186211
+C-free,16,160,AE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),311.0,0.251821862348178,0.7785769964226551
+C-free,16,160,AE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),719.0,0.049229715850736,0.8577901978298551
+C-free,16,160,AE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),719.0,0.049229715850736,0.616414567498468
+C-free,16,160,AE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),719.0,0.049229715850736,0.6449141198838061
+B,16,160,AE,last drift,B,98443.0,,,,,,0.39006280041199304,0.37559627361547004,0.6756138194584641,,,,,,
+B,16,160,AE,Ridge,B,98443.0,,,,,,0.42972934309910704,0.39488603602058303,0.6937194587502831,,,,,,
+B,16,160,AE,XGB,B,98443.0,,,,,,0.48027294575417706,0.42992768679001203,0.740889476790742,,,,,,
+B,16,160,AE,XGB big-change classifier,B,98443.0,,,,,,0.41970631151293203,0.35043643384848,0.7386989679486821,,,,,,
+B-dir,16,160,AE,last direction,B,,,,,,-0.28620404005050604,,,,5674.0,,,,,
+B-dir,16,160,AE,reversal,B,,,,,,0.28620404005050604,,,,5674.0,,,,,
+B-dir,16,160,AE,Ridge (direction),B,,,,,,0.638737559318542,,,,5674.0,,,,,
+A,16,160,TE,persistence,C,196798.0,0.0,0.0,0.0,0.925031125545501,,,,,,,,,,
+A,16,160,TE,mean of 2 years,C,196798.0,0.24895209074020302,0.32946276664733803,0.320885181427001,0.9436948299407951,0.560147166252136,,,,,,,,,
+A,16,160,TE,damped trend,C,196798.0,0.23789441585540702,0.291493952274322,0.282829463481903,0.9428657293319701,0.552683651447296,,,,,,,,,
+A,16,160,TE,Ridge,C,196798.0,0.131160259246826,0.18193429708480802,0.17288976907730103,0.9348640441894531,0.5016964077949521,,,,,,,,,
+A,16,160,TE,MLP,C,196798.0,0.09895533323287901,0.149315357208251,0.139563560485839,0.932449698448181,0.49080228805541903,,,,,,,,,
+A,16,160,TE,mean of 3 years,C,196798.0,0.33325076103210405,0.40703523159027105,0.395590543746948,0.950014472007751,0.624355614185333,,,,,,,,,
+A,16,160,TE,persistence,B,98443.0,0.0,0.0,0.0,0.91853928565979,,,,,,,,,,
+A,16,160,TE,mean of 2 years,B,98443.0,0.103061974048614,0.10448217391967701,0.085108160972595,0.926934897899627,0.39231756329536405,,,,,,,,,
+A,16,160,TE,damped trend,B,98443.0,0.11109697818756101,0.112412810325622,0.09402406215667701,0.927589297294616,0.38550680875778204,,,,,,,,,
+A,16,160,TE,Ridge,B,98443.0,0.41150379180908203,0.40661251544952304,0.451891243457794,0.9520607590675351,0.6688270568847651,,,,,,,,,
+A,16,160,TE,MLP,B,98443.0,0.45817768573760903,0.45469963550567605,0.49274563789367604,0.9558628797531121,0.697284042835235,,,,,,,,,
+B,16,160,TE,last drift,C,196798.0,,,,,,0.416300875275234,0.5894416453426601,0.7601682229852991,,,,,,
+B,16,160,TE,Ridge,C,196798.0,,,,,,0.302111228413499,0.39830162897374005,0.744579634267271,,,,,,
+B,16,160,TE,XGB,C,196798.0,,,,,,0.42118433795820204,0.523233584905726,0.75992477443348,,,,,,
+B,16,160,TE,XGB big-change classifier,C,196798.0,,,,,,0.44011695191174205,0.5304140885844091,0.7798100190302131,,,,,,
+B-dir,16,160,TE,last direction,C,,,,,,-0.536286890506744,,,,10673.0,,,,,
+B-dir,16,160,TE,reversal,C,,,,,,0.536286890506744,,,,10673.0,,,,,
+B-dir,16,160,TE,Ridge (direction),C,,,,,,0.565155148506164,,,,10673.0,,,,,
+C-free,16,160,TE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),131.0,0.0013817836611990002,0.48930532528901505
+C-free,16,160,TE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),131.0,0.0013817836611990002,0.480482118872524
+C-free,16,160,TE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),131.0,0.0013817836611990002,0.47012722001268403
+C-free,16,160,TE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),2292.0,0.06999541914796101,0.5384529411586031
+C-free,16,160,TE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),2292.0,0.06999541914796101,0.500350123260924
+C-free,16,160,TE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),2292.0,0.06999541914796101,0.474330669714535
+C-free,16,160,TE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),689.0,0.063631326191355,0.523508643498334
+C-free,16,160,TE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),689.0,0.063631326191355,0.541687524540956
+C-free,16,160,TE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),689.0,0.063631326191355,0.49084825425854905
+C-free,16,160,TE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),1097.0,0.031852497096399,0.5756587882130401
+C-free,16,160,TE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),1097.0,0.031852497096399,0.5249212550602801
+C-free,16,160,TE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),1097.0,0.031852497096399,0.5740954676471081
+C-free,16,160,TE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),390.0,0.009678139811896,0.560302607408378
+C-free,16,160,TE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),390.0,0.009678139811896,0.584665147750571
+C-free,16,160,TE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),390.0,0.009678139811896,0.531969746326876
+C-free,16,160,TE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),311.0,0.251821862348178,0.6694958310713931
+C-free,16,160,TE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),311.0,0.251821862348178,0.57956111412703
+C-free,16,160,TE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),311.0,0.251821862348178,0.6812892359516151
+C-free,16,160,TE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),719.0,0.049229715850736,0.7897219200175001
+C-free,16,160,TE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),719.0,0.049229715850736,0.6633664809234421
+C-free,16,160,TE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),719.0,0.049229715850736,0.695435081651364
+B,16,160,TE,last drift,B,98443.0,,,,,,0.502056391622796,0.46665478513588804,0.728182592807555,,,,,,
+B,16,160,TE,Ridge,B,98443.0,,,,,,0.49876187342641304,0.46212633162624905,0.721276023187797,,,,,,
+B,16,160,TE,XGB,B,98443.0,,,,,,0.539301756694895,0.544811187859876,0.7494239624245841,,,,,,
+B,16,160,TE,XGB big-change classifier,B,98443.0,,,,,,0.46852683680476004,0.474035423830621,0.7494188440743861,,,,,,
+B-dir,16,160,TE,last direction,B,,,,,,-0.402806550264358,,,,5470.0,,,,,
+B-dir,16,160,TE,reversal,B,,,,,,0.402806550264358,,,,5470.0,,,,,
+B-dir,16,160,TE,Ridge (direction),B,,,,,,0.648689031600952,,,,5470.0,,,,,
+A,32,320,AE,persistence,C,49206.0,0.0,0.0,0.0,0.959496796131134,,,,,,,,,,
+A,32,320,AE,mean of 2 years,C,49206.0,0.142561197280883,0.16318333148956302,0.196145176887512,0.9652711749076841,0.467578798532485,,,,,,,,,
+A,32,320,AE,damped trend,C,49206.0,0.14303547143936102,0.179600536823272,0.19125533103942802,0.9652903676033021,0.46283262968063305,,,,,,,,,
+A,32,320,AE,Ridge,C,49206.0,-0.099020838737487,-0.00798213481903,0.00467962026596,0.9554864168167111,0.23484100401401503,,,,,,,,,
+A,32,320,AE,MLP,C,49206.0,-0.121646761894226,-0.019735813140869002,-0.06636404991149901,0.9545700550079341,0.22497448325157102,,,,,,,,,
+A,32,320,AE,mean of 3 years,C,49206.0,0.202855706214904,0.034840703010559006,0.12481796741485501,0.9677132368087761,0.5930685997009271,,,,,,,,,
+A,32,320,AE,persistence,B,24613.0,0.0,0.0,0.0,0.963011503219604,,,,,,,,,,
+A,32,320,AE,mean of 2 years,B,24613.0,-0.09575080871582001,-0.08544790744781401,-0.147011399269104,0.9594700932502741,0.312112569808959,,,,,,,,,
+A,32,320,AE,damped trend,B,24613.0,-0.015545487403869001,-0.009656429290771,-0.046127200126647006,0.9624367952346801,0.306748807430267,,,,,,,,,
+A,32,320,AE,Ridge,B,24613.0,0.367058336734771,0.371294379234313,0.361676156520843,0.9765884280204771,0.6656615734100341,,,,,,,,,
+A,32,320,AE,MLP,B,24613.0,0.458629012107849,0.46242916584014804,0.45159220695495605,0.9799754619598381,0.702799916267395,,,,,,,,,
+A,32,320,AE,mean of 3 years,B,24613.0,-0.272283554077148,-0.253744721412658,-0.382941365242004,0.95294052362442,0.31997168064117404,,,,,,,,,
+B,32,320,AE,last drift,C,49206.0,,,,,,0.182166727705548,0.24545546846069702,0.760618322982435,,,,,,
+B,32,320,AE,Ridge,C,49206.0,,,,,,0.399577687236769,0.331185070970399,0.661670796788925,,,,,,
+B,32,320,AE,XGB,C,49206.0,,,,,,0.29898370261856805,0.325652693276476,0.73294613518939,,,,,,
+B,32,320,AE,XGB big-change classifier,C,49206.0,,,,,,0.27976789965207804,0.24882616292145202,0.726917674352479,,,,,,
+B-dir,32,320,AE,last direction,C,,,,,,-0.5090591907501221,,,,2858.0,,,,,
+B-dir,32,320,AE,reversal,C,,,,,,0.5090591907501221,,,,2858.0,,,,,
+B-dir,32,320,AE,Ridge (direction),C,,,,,,0.36387228965759205,,,,2858.0,,,,,
+C-free,32,320,AE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),9.0,0.000376915989613,0.7019332374395421
+C-free,32,320,AE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),9.0,0.000376915989613,0.605829970068103
+C-free,32,320,AE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),9.0,0.000376915989613,0.6126635664111051
+C-free,32,320,AE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),742.0,0.08971103856849201,0.542859613089942
+C-free,32,320,AE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),742.0,0.08971103856849201,0.467393285048038
+C-free,32,320,AE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),742.0,0.08971103856849201,0.453534294528362
+C-free,32,320,AE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),208.0,0.07834274952919,0.5545978592310831
+C-free,32,320,AE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),208.0,0.07834274952919,0.559503787997862
+C-free,32,320,AE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),208.0,0.07834274952919,0.519778928672471
+C-free,32,320,AE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),316.0,0.036527569067159,0.5815861511242051
+C-free,32,320,AE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),316.0,0.036527569067159,0.5501547158922641
+C-free,32,320,AE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),316.0,0.036527569067159,0.542571359145892
+C-free,32,320,AE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),112.0,0.011081428712773001,0.6272984706639031
+C-free,32,320,AE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),112.0,0.011081428712773001,0.777882691345672
+C-free,32,320,AE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),112.0,0.011081428712773001,0.7611511112699201
+C-free,32,320,AE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),81.0,0.28222996515679405,0.6977705861201
+C-free,32,320,AE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),81.0,0.28222996515679405,0.716169243677334
+C-free,32,320,AE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),81.0,0.28222996515679405,0.7461344839985611
+C-free,32,320,AE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),235.0,0.065332221295524,0.8187128988570631
+C-free,32,320,AE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),235.0,0.065332221295524,0.605572923918133
+C-free,32,320,AE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),235.0,0.065332221295524,0.5875428759477
+B,32,320,AE,last drift,B,24613.0,,,,,,0.347802197802197,0.33821150924298304,0.643126686094431,,,,,,
+B,32,320,AE,Ridge,B,24613.0,,,,,,0.414880952380952,0.352224343633648,0.6552089381322751,,,,,,
+B,32,320,AE,XGB,B,24613.0,,,,,,0.422344322344322,0.35483013208316805,0.707294887752407,,,,,,
+B,32,320,AE,XGB big-change classifier,B,24613.0,,,,,,0.382921245421245,0.30852966803762305,0.7056558942120471,,,,,,
+B-dir,32,320,AE,last direction,B,,,,,,-0.25672119855880704,,,,1393.0,,,,,
+B-dir,32,320,AE,reversal,B,,,,,,0.25672119855880704,,,,1393.0,,,,,
+B-dir,32,320,AE,Ridge (direction),B,,,,,,0.649771749973297,,,,1393.0,,,,,
+A,32,320,TE,persistence,C,49206.0,0.0,0.0,0.0,0.9351835846900941,,,,,,,,,,
+A,32,320,TE,mean of 2 years,C,49206.0,0.268801510334014,0.353419661521911,0.373631596565246,0.9526063203811641,0.611116528511047,,,,,,,,,
+A,32,320,TE,damped trend,C,49206.0,0.25457662343978804,0.30949145555496205,0.32456475496292103,0.951684296131134,0.604812920093536,,,,,,,,,
+A,32,320,TE,Ridge,C,49206.0,0.106713593006134,0.15610384941101002,0.156713783740997,0.9421004056930541,0.48467594385147006,,,,,,,,,
+A,32,320,TE,MLP,C,49206.0,0.09237504005432101,0.15024572610855103,0.16671013832092202,0.9411709308624261,0.480801254510879,,,,,,,,,
+A,32,320,TE,mean of 3 years,C,49206.0,0.363186717033386,0.43901187181472706,0.45896202325820906,0.9587239623069761,0.669480144977569,,,,,,,,,
+A,32,320,TE,persistence,B,24613.0,0.0,0.0,0.0,0.9282612204551691,,,,,,,,,,
+A,32,320,TE,mean of 2 years,B,24613.0,0.09787899255752501,0.099158525466918,0.091916382312774,0.9352830052375791,0.385386824607849,,,,,,,,,
+A,32,320,TE,damped trend,B,24613.0,0.105660140514373,0.107353806495666,0.097370088100433,0.9358412027359001,0.37979421019554105,,,,,,,,,
+A,32,320,TE,Ridge,B,24613.0,0.44906324148178106,0.43476587533950806,0.504418313503265,0.9604765176773071,0.7092574238777161,,,,,,,,,
+A,32,320,TE,MLP,B,24613.0,0.490819454193115,0.47775167226791304,0.544291794300079,0.963472068309783,0.734845995903015,,,,,,,,,
+B,32,320,TE,last drift,C,49206.0,,,,,,0.352018861014466,0.5604232634214651,0.75758321417333,,,,,,
+B,32,320,TE,Ridge,C,49206.0,,,,,,0.194887612158945,0.342157850478616,0.733707398303699,,,,,,
+B,32,320,TE,XGB,C,49206.0,,,,,,0.37836530964678505,0.48361923291054404,0.7525466505085231,,,,,,
+B,32,320,TE,XGB big-change classifier,C,49206.0,,,,,,0.324597143380333,0.45126475336642,0.7515943680132191,,,,,,
+B-dir,32,320,TE,last direction,C,,,,,,-0.570680260658264,,,,2828.0,,,,,
+B-dir,32,320,TE,reversal,C,,,,,,0.570680260658264,,,,2828.0,,,,,
+B-dir,32,320,TE,Ridge (direction),C,,,,,,0.523592114448547,,,,2828.0,,,,,
+C-free,32,320,TE,new_buildings|actual drift (ceiling),C,,,,,,,,,,,new_buildings,actual drift (ceiling),9.0,0.000376915989613,0.5616629659111531
+C-free,32,320,TE,new_buildings|forecast drift (Ridge),C,,,,,,,,,,,new_buildings,forecast drift (Ridge),9.0,0.000376915989613,0.704421355454075
+C-free,32,320,TE,new_buildings|drift rank (XGB),C,,,,,,,,,,,new_buildings,drift rank (XGB),9.0,0.000376915989613,0.623644801951392
+C-free,32,320,TE,built_gain|actual drift (ceiling),C,,,,,,,,,,,built_gain,actual drift (ceiling),742.0,0.08971103856849201,0.5562719031783301
+C-free,32,320,TE,built_gain|forecast drift (Ridge),C,,,,,,,,,,,built_gain,forecast drift (Ridge),742.0,0.08971103856849201,0.51147834840951
+C-free,32,320,TE,built_gain|drift rank (XGB),C,,,,,,,,,,,built_gain,drift rank (XGB),742.0,0.08971103856849201,0.47568467514111606
+C-free,32,320,TE,crop_expansion|actual drift (ceiling),C,,,,,,,,,,,crop_expansion,actual drift (ceiling),208.0,0.07834274952919,0.460713275282135
+C-free,32,320,TE,crop_expansion|forecast drift (Ridge),C,,,,,,,,,,,crop_expansion,forecast drift (Ridge),208.0,0.07834274952919,0.5152757693879471
+C-free,32,320,TE,crop_expansion|drift rank (XGB),C,,,,,,,,,,,crop_expansion,drift rank (XGB),208.0,0.07834274952919,0.463169186759297
+C-free,32,320,TE,tree_gain|actual drift (ceiling),C,,,,,,,,,,,tree_gain,actual drift (ceiling),316.0,0.036527569067159,0.588305756570205
+C-free,32,320,TE,tree_gain|forecast drift (Ridge),C,,,,,,,,,,,tree_gain,forecast drift (Ridge),316.0,0.036527569067159,0.531042842064498
+C-free,32,320,TE,tree_gain|drift rank (XGB),C,,,,,,,,,,,tree_gain,drift rank (XGB),316.0,0.036527569067159,0.5855501051688391
+C-free,32,320,TE,water_gain|actual drift (ceiling),C,,,,,,,,,,,water_gain,actual drift (ceiling),112.0,0.011081428712773001,0.542829450439505
+C-free,32,320,TE,water_gain|forecast drift (Ridge),C,,,,,,,,,,,water_gain,forecast drift (Ridge),112.0,0.011081428712773001,0.575787447295076
+C-free,32,320,TE,water_gain|drift rank (XGB),C,,,,,,,,,,,water_gain,drift rank (XGB),112.0,0.011081428712773001,0.49359769170299406
+C-free,32,320,TE,water_loss|actual drift (ceiling),C,,,,,,,,,,,water_loss,actual drift (ceiling),81.0,0.28222996515679405,0.548244036917176
+C-free,32,320,TE,water_loss|forecast drift (Ridge),C,,,,,,,,,,,water_loss,forecast drift (Ridge),81.0,0.28222996515679405,0.5529186144072871
+C-free,32,320,TE,water_loss|drift rank (XGB),C,,,,,,,,,,,water_loss,drift rank (XGB),81.0,0.28222996515679405,0.589775860002397
+C-free,32,320,TE,deforestation|actual drift (ceiling),C,,,,,,,,,,,deforestation,actual drift (ceiling),235.0,0.065332221295524,0.7454491374182031
+C-free,32,320,TE,deforestation|forecast drift (Ridge),C,,,,,,,,,,,deforestation,forecast drift (Ridge),235.0,0.065332221295524,0.6597807789183231
+C-free,32,320,TE,deforestation|drift rank (XGB),C,,,,,,,,,,,deforestation,drift rank (XGB),235.0,0.065332221295524,0.6799739263609551
+B,32,320,TE,last drift,B,24613.0,,,,,,0.48923992673992606,0.421793802799232,0.7010096559370691,,,,,,
+B,32,320,TE,Ridge,B,24613.0,,,,,,0.48846153846153806,0.424227439963262,0.6984116230482721,,,,,,
+B,32,320,TE,XGB,B,24613.0,,,,,,0.510119047619047,0.542261517082824,0.714909191967778,,,,,,
+B,32,320,TE,XGB big-change classifier,B,24613.0,,,,,,0.418681318681318,0.48063755776509604,0.7076738836772181,,,,,,
+B-dir,32,320,TE,last direction,B,,,,,,-0.38431799411773604,,,,1494.0,,,,,
+B-dir,32,320,TE,reversal,B,,,,,,0.38431799411773604,,,,1494.0,,,,,
+B-dir,32,320,TE,Ridge (direction),B,,,,,,0.65428227186203,,,,1494.0,,,,,

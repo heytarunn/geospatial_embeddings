@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India land change: map of the data</title>
+<meta name="description" content="Places in India with nine years of satellite images, embeddings and land-cover maps.">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="name" href="index.html">India land change</a><nav aria-label="Pages"><a href="index.html" aria-current=page>Map</a><a href="places.html">Images</a><a href="experiments.html">Experiments</a></nav></header>
+<main>
+<div class="mapview">
+<div class="panel">
+<h1>Nine years of land change in India</h1>
+<p><span id="count">About 1,700</span> squares of 2.56 km, each with satellite images, five kinds of AI embedding and four sets of maps for 2017 to 2025. Pick a square to see it.</p>
+<div class="controls">
+<fieldset class="kinds"><legend>Show</legend>
+<button type="button" value="chips" aria-pressed="true">Chips</button><button type="button" value="tiles" aria-pressed="true">Tiles</button><button type="button" value="cities" aria-pressed="true">Cities</button><button type="button" value="regions" aria-pressed="true">Regions</button></fieldset>
+<label>Colour the squares by<select id="mode"><option value="kind">Group</option><option value="land">Main land cover</option><option value="built">Growth of built-up area</option></select></label>
+</div>
+<ul class="legend" id="legend"></ul>
+<div id="picked" aria-live="polite"></div>
+</div>
+<div id="map" role="region" aria-label="Map of the places in India"></div>
+</div>
+<div class="wrap home-more">
+<h2>What the groups are</h2>
+<div class="cols">
+<p><strong>Chips</strong> are spread across India. Many were chosen because the land there changed, so change is more common in them than in India as a whole.</p>
+<p><strong>Tiles</strong> are sets of 12 squares in regions kept apart from training. They test whether a method works somewhere new.</p>
+<p><strong>City squares</strong> are blocks of 5 by 5 squares over the centres of Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad, Kolkata, Mumbai and Pune.</p>
+<p><strong>Regions</strong> are four areas of 256 km, used for forecasts. They hold coarser data: AlphaEarth and Esri at 160 m, and forest loss at 40 m.</p>
+</div>
+<h2 style="margin-top:2em">What is stored for each square</h2>
+<div class="scroll"><table id="inventory"><caption>Number of squares with each dataset</caption><thead><tr><th>Dataset</th><th>Detail</th><th>Years</th><th class="num">Chips</th><th class="num">Tiles</th><th class="num">Cities</th><th class="num">Complete</th><th class="num">GB</th></tr></thead><tbody></tbody></table></div>
+<h2 style="margin-top:2em">What the experiments found</h2>
+<div class="cols">
+<p><strong>Finding change works.</strong> A small network trained on embeddings found 91% of new buildings and 96% of forest loss in eight regions it had never seen. <a href="experiments.html#detector">See the detector</a></p>
+<p><strong>Forecasting it does not need embeddings.</strong> The history of the land-cover map does the work. Embeddings were clearly better in 0 of 16 tests. <a href="experiments.html#forecasts">See the forecasts</a></p>
+<p><strong>Embeddings beat published maps with few examples.</strong> With 30 labelled points per class, AlphaEarth matched India's official land-use map better than Esri or Dynamic World. <a href="experiments.html#sisdp">See the comparison</a></p>
+</div>
+</div>
+</main>
+<footer><div class="wrap">
+<p>Contains modified Copernicus Sentinel data 2017 to 2025. The AlphaEarth Foundations Satellite Embedding dataset is produced by Google and Google DeepMind (CC BY 4.0). Esri land cover by Impact Observatory, Microsoft and Esri (CC BY 4.0). Dynamic World by Google and World Resources Institute (CC BY 4.0). Forest loss by Hansen, UMD, Google, USGS and NASA. Building data by Google Open Buildings. SIS-DP land use by NRSC/ISRO, through Bhuvan.</p>
+</div></footer>
+<script src="vendor/leaflet.js"></script><script src="js/common.js"></script><script src="js/map.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+product,track,type,algorithm,events,flag_auc
+AE,C (2023-24: unseen chips and years),deforestation,mean-K,3448,0.5689229824791029
+AE,C (2023-24: unseen chips and years),deforestation,trend,3448,0.6264172216468278
+AE,C (2023-24: unseen chips and years),deforestation,damped trend,3448,0.6264172622947888
+AE,C (2023-24: unseen chips and years),deforestation,Ridge,3448,0.5780842605810708
+AE,C (2023-24: unseen chips and years),deforestation,PCA-Ridge,3448,0.44751629271897464
+AE,C (2023-24: unseen chips and years),deforestation,kNN,3448,0.5179944306196212
+AE,C (2023-24: unseen chips and years),deforestation,MLP,3448,0.5862164847399425
+AE,C (2023-24: unseen chips and years),deforestation,GRU,3448,0.5413361157540115
+AE,C (2023-24: unseen chips and years),deforestation,transformer full,3448,0.4651224946629227
+AE,C (2023-24: unseen chips and years),deforestation,transformer time only,3448,0.44587119860268565
+AE,C (2023-24: unseen chips and years),deforestation,transformer space only,3448,0.5162188768724483
+AE,C (2023-24: unseen chips and years),deforestation,actual movement (ceiling),3448,0.9102399123955144
+AE,C (2023-24: unseen chips and years),new_buildings,mean-K,2677,0.5797957734129037
+AE,C (2023-24: unseen chips and years),new_buildings,trend,2677,0.5627053184203473
+AE,C (2023-24: unseen chips and years),new_buildings,damped trend,2677,0.5627048421090123
+AE,C (2023-24: unseen chips and years),new_buildings,Ridge,2677,0.5342362193882807
+AE,C (2023-24: unseen chips and years),new_buildings,PCA-Ridge,2677,0.4509069033291282
+AE,C (2023-24: unseen chips and years),new_buildings,kNN,2677,0.3934321953791777
+AE,C (2023-24: unseen chips and years),new_buildings,MLP,2677,0.49624042716517136
+AE,C (2023-24: unseen chips and years),new_buildings,GRU,2677,0.4773928236479052
+AE,C (2023-24: unseen chips and years),new_buildings,transformer full,2677,0.4352869278203696
+AE,C (2023-24: unseen chips and years),new_buildings,transformer time only,2677,0.46938871610918
+AE,C (2023-24: unseen chips and years),new_buildings,transformer space only,2677,0.5412701904037375
+AE,C (2023-24: unseen chips and years),new_buildings,actual movement (ceiling),2677,0.6426235349457187
+AE,C (2023-24: unseen chips and years),built_gain,mean-K,6650,0.5280456187344917
+AE,C (2023-24: unseen chips and years),built_gain,trend,6650,0.5218826194392955
+AE,C (2023-24: unseen chips and years),built_gain,damped trend,6650,0.521882691106991
+AE,C (2023-24: unseen chips and years),built_gain,Ridge,6650,0.48212352023590865
+AE,C (2023-24: unseen chips and years),built_gain,PCA-Ridge,6650,0.5504362316355541
+AE,C (2023-24: unseen chips and years),built_gain,kNN,6650,0.5121343046195819
+AE,C (2023-24: unseen chips and years),built_gain,MLP,6650,0.47768075100899027
+AE,C (2023-24: unseen chips and years),built_gain,GRU,6650,0.4699394857233137
+AE,C (2023-24: unseen chips and years),built_gain,transformer full,6650,0.4664117803293142
+AE,C (2023-24: unseen chips and years),built_gain,transformer time only,6650,0.4615641560118019
+AE,C (2023-24: unseen chips and years),built_gain,transformer space only,6650,0.5205222093374878
+AE,C (2023-24: unseen chips and years),built_gain,actual movement (ceiling),6650,0.5190499163359881
+AE,C (2023-24: unseen chips and years),water_gain,mean-K,2249,0.7468011203274647
+AE,C (2023-24: unseen chips and years),water_gain,trend,2249,0.7367264328553675
+AE,C (2023-24: unseen chips and years),water_gain,damped trend,2249,0.7367491094247789
+AE,C (2023-24: unseen chips and years),water_gain,Ridge,2249,0.7847294448751634
+AE,C (2023-24: unseen chips and years),water_gain,PCA-Ridge,2249,0.33430379069610494
+AE,C (2023-24: unseen chips and years),water_gain,kNN,2249,0.6870076767068718
+AE,C (2023-24: unseen chips and years),water_gain,MLP,2249,0.7855602561417819
+AE,C (2023-24: unseen chips and years),water_gain,GRU,2249,0.8017259058689259
+AE,C (2023-24: unseen chips and years),water_gain,transformer full,2249,0.884081148813741
+AE,C (2023-24: unseen chips and years),water_gain,transformer time only,2249,0.8643308567680958
+AE,C (2023-24: unseen chips and years),water_gain,transformer space only,2249,0.8097843702458181
+AE,C (2023-24: unseen chips and years),water_gain,actual movement (ceiling),2249,0.7686591658490283
+AE,C (2023-24: unseen chips and years),water_loss,mean-K,2860,0.6553753621468179
+AE,C (2023-24: unseen chips and years),water_loss,trend,2860,0.664357606295211
+AE,C (2023-24: unseen chips and years),water_loss,damped trend,2860,0.6643559345268645
+AE,C (2023-24: unseen chips and years),water_loss,Ridge,2860,0.6245245490822827
+AE,C (2023-24: unseen chips and years),water_loss,PCA-Ridge,2860,0.6258472104037488
+AE,C (2023-24: unseen chips and years),water_loss,kNN,2860,0.5945178118558467
+AE,C (2023-24: unseen chips and years),water_loss,MLP,2860,0.5912619594128081
+AE,C (2023-24: unseen chips and years),water_loss,GRU,2860,0.5839210574269145
+AE,C (2023-24: unseen chips and years),water_loss,transformer full,2860,0.5168615391302458
+AE,C (2023-24: unseen chips and years),water_loss,transformer time only,2860,0.57567405699727
+AE,C (2023-24: unseen chips and years),water_loss,transformer space only,2860,0.5519450188826236
+AE,C (2023-24: unseen chips and years),water_loss,actual movement (ceiling),2860,0.6838283160778977
+AE,C (2023-24: unseen chips and years),crop_expansion,mean-K,4551,0.607210711700015
+AE,C (2023-24: unseen chips and years),crop_expansion,trend,4551,0.5949503640769772
+AE,C (2023-24: unseen chips and years),crop_expansion,damped trend,4551,0.5949446296596634
+AE,C (2023-24: unseen chips and years),crop_expansion,Ridge,4551,0.5516615479866872
+AE,C (2023-24: unseen chips and years),crop_expansion,PCA-Ridge,4551,0.6476597599733278
+AE,C (2023-24: unseen chips and years),crop_expansion,kNN,4551,0.6415529893487055
+AE,C (2023-24: unseen chips and years),crop_expansion,MLP,4551,0.567435394758694
+AE,C (2023-24: unseen chips and years),crop_expansion,GRU,4551,0.5499316160284936
+AE,C (2023-24: unseen chips and years),crop_expansion,transformer full,4551,0.5806460063933168
+AE,C (2023-24: unseen chips and years),crop_expansion,transformer time only,4551,0.572393435050572
+AE,C (2023-24: unseen chips and years),crop_expansion,transformer space only,4551,0.5403857720753729
+AE,C (2023-24: unseen chips and years),crop_expansion,actual movement (ceiling),4551,0.5833904969996304
+AE,C (2023-24: unseen chips and years),bare_gain,mean-K,105,0.6263260987750162
+AE,C (2023-24: unseen chips and years),bare_gain,trend,105,0.7880958473089869
+AE,C (2023-24: unseen chips and years),bare_gain,damped trend,105,0.7880970657364843
+AE,C (2023-24: unseen chips and years),bare_gain,Ridge,105,0.9402983870920951
+AE,C (2023-24: unseen chips and years),bare_gain,PCA-Ridge,105,0.48339219498553265
+AE,C (2023-24: unseen chips and years),bare_gain,kNN,105,0.63793736470378
+AE,C (2023-24: unseen chips and years),bare_gain,MLP,105,0.9255539058434042
+AE,C (2023-24: unseen chips and years),bare_gain,GRU,105,0.934476334366676
+AE,C (2023-24: unseen chips and years),bare_gain,transformer full,105,0.9316850910310391
+AE,C (2023-24: unseen chips and years),bare_gain,transformer time only,105,0.9239296839689173
+AE,C (2023-24: unseen chips and years),bare_gain,transformer space only,105,0.9530362923135212
+AE,C (2023-24: unseen chips and years),bare_gain,actual movement (ceiling),105,0.7220749472159802
+AE,C (2023-24: unseen chips and years),tree_gain,mean-K,3859,0.43030879984907155
+AE,C (2023-24: unseen chips and years),tree_gain,trend,3859,0.4369875337772383
+AE,C (2023-24: unseen chips and years),tree_gain,damped trend,3859,0.436987500534812
+AE,C (2023-24: unseen chips and years),tree_gain,Ridge,3859,0.48381217810087507
+AE,C (2023-24: unseen chips and years),tree_gain,PCA-Ridge,3859,0.3316053385615979
+AE,C (2023-24: unseen chips and years),tree_gain,kNN,3859,0.42781104214850263
+AE,C (2023-24: unseen chips and years),tree_gain,MLP,3859,0.49068598640877537
+AE,C (2023-24: unseen chips and years),tree_gain,GRU,3859,0.5035297082089316
+AE,C (2023-24: unseen chips and years),tree_gain,transformer full,3859,0.46911193718323385
+AE,C (2023-24: unseen chips and years),tree_gain,transformer time only,3859,0.4256057591369547
+AE,C (2023-24: unseen chips and years),tree_gain,transformer space only,3859,0.4831017581176245
+AE,C (2023-24: unseen chips and years),tree_gain,actual movement (ceiling),3859,0.43595440805133134
+TE,C (2023-24: unseen chips and years),deforestation,mean-K,3448,0.6307147070013673
+TE,C (2023-24: unseen chips and years),deforestation,trend,3448,0.6657882015634832
+TE,C (2023-24: unseen chips and years),deforestation,damped trend,3448,0.665789197438528
+TE,C (2023-24: unseen chips and years),deforestation,Ridge,3448,0.6636338596295832
+TE,C (2023-24: unseen chips and years),deforestation,PCA-Ridge,3448,0.45803644740072547
+TE,C (2023-24: unseen chips and years),deforestation,kNN,3448,0.5982699364022002
+TE,C (2023-24: unseen chips and years),deforestation,MLP,3448,0.6758567929653012
+TE,C (2023-24: unseen chips and years),deforestation,GRU,3448,0.6599552445625223
+TE,C (2023-24: unseen chips and years),deforestation,actual movement (ceiling),3448,0.8994422896508665
+TE,C (2023-24: unseen chips and years),new_buildings,mean-K,2677,0.657632551961229
+TE,C (2023-24: unseen chips and years),new_buildings,trend,2677,0.6324351962060607
+TE,C (2023-24: unseen chips and years),new_buildings,damped trend,2677,0.6324299911543584
+TE,C (2023-24: unseen chips and years),new_buildings,Ridge,2677,0.5777148166576189
+TE,C (2023-24: unseen chips and years),new_buildings,PCA-Ridge,2677,0.5157465613840749
+TE,C (2023-24: unseen chips and years),new_buildings,kNN,2677,0.42140562781320356
+TE,C (2023-24: unseen chips and years),new_buildings,MLP,2677,0.5483311131114368
+TE,C (2023-24: unseen chips and years),new_buildings,GRU,2677,0.5496396565621773
+TE,C (2023-24: unseen chips and years),new_buildings,actual movement (ceiling),2677,0.7297402528614116
+TE,C (2023-24: unseen chips and years),built_gain,mean-K,6650,0.5623242700083637
+TE,C (2023-24: unseen chips and years),built_gain,trend,6650,0.5429424488081395
+TE,C (2023-24: unseen chips and years),built_gain,damped trend,6650,0.5429452042705817
+TE,C (2023-24: unseen chips and years),built_gain,Ridge,6650,0.5071552524451788
+TE,C (2023-24: unseen chips and years),built_gain,PCA-Ridge,6650,0.5597847851193903
+TE,C (2023-24: unseen chips and years),built_gain,kNN,6650,0.4744086778668656
+TE,C (2023-24: unseen chips and years),built_gain,MLP,6650,0.5073455312464199
+TE,C (2023-24: unseen chips and years),built_gain,GRU,6650,0.49806083795795
+TE,C (2023-24: unseen chips and years),built_gain,actual movement (ceiling),6650,0.5654405728794678
+TE,C (2023-24: unseen chips and years),water_gain,mean-K,2249,0.5591682185992503
+TE,C (2023-24: unseen chips and years),water_gain,trend,2249,0.5448099615029591
+TE,C (2023-24: unseen chips and years),water_gain,damped trend,2249,0.5448075551220016
+TE,C (2023-24: unseen chips and years),water_gain,Ridge,2249,0.5993745041234492
+TE,C (2023-24: unseen chips and years),water_gain,PCA-Ridge,2249,0.19733121858230668
+TE,C (2023-24: unseen chips and years),water_gain,kNN,2249,0.5179115642691502
+TE,C (2023-24: unseen chips and years),water_gain,MLP,2249,0.6462316557678853
+TE,C (2023-24: unseen chips and years),water_gain,GRU,2249,0.6241397325427336
+TE,C (2023-24: unseen chips and years),water_gain,actual movement (ceiling),2249,0.6045588623527457
+TE,C (2023-24: unseen chips and years),water_loss,mean-K,2860,0.6570498471167847
+TE,C (2023-24: unseen chips and years),water_loss,trend,2860,0.666476907027947
+TE,C (2023-24: unseen chips and years),water_loss,damped trend,2860,0.6665022761126037
+TE,C (2023-24: unseen chips and years),water_loss,Ridge,2860,0.6519978049681612
+TE,C (2023-24: unseen chips and years),water_loss,PCA-Ridge,2860,0.6477988244124988
+TE,C (2023-24: unseen chips and years),water_loss,kNN,2860,0.6184295324565466
+TE,C (2023-24: unseen chips and years),water_loss,MLP,2860,0.6415052435014186
+TE,C (2023-24: unseen chips and years),water_loss,GRU,2860,0.6437461653813554
+TE,C (2023-24: unseen chips and years),water_loss,actual movement (ceiling),2860,0.7067749248122186
+TE,C (2023-24: unseen chips and years),crop_expansion,mean-K,4551,0.6275865442707164
+TE,C (2023-24: unseen chips and years),crop_expansion,trend,4551,0.6152193023967714
+TE,C (2023-24: unseen chips and years),crop_expansion,damped trend,4551,0.6152194126009476
+TE,C (2023-24: unseen chips and years),crop_expansion,Ridge,4551,0.6007597810329659
+TE,C (2023-24: unseen chips and years),crop_expansion,PCA-Ridge,4551,0.515904263914347
+TE,C (2023-24: unseen chips and years),crop_expansion,kNN,4551,0.5297756939916098
+TE,C (2023-24: unseen chips and years),crop_expansion,MLP,4551,0.5880111111042708
+TE,C (2023-24: unseen chips and years),crop_expansion,GRU,4551,0.5786836196259229
+TE,C (2023-24: unseen chips and years),crop_expansion,actual movement (ceiling),4551,0.6141040095311867
+TE,C (2023-24: unseen chips and years),bare_gain,mean-K,105,0.46282862004963066
+TE,C (2023-24: unseen chips and years),bare_gain,trend,105,0.41817296216550537
+TE,C (2023-24: unseen chips and years),bare_gain,damped trend,105,0.41817145363622277
+TE,C (2023-24: unseen chips and years),bare_gain,Ridge,105,0.6101210130586419
+TE,C (2023-24: unseen chips and years),bare_gain,PCA-Ridge,105,0.120034081157715
+TE,C (2023-24: unseen chips and years),bare_gain,kNN,105,0.5246125835710718
+TE,C (2023-24: unseen chips and years),bare_gain,MLP,105,0.5772275320518958
+TE,C (2023-24: unseen chips and years),bare_gain,GRU,105,0.6076946597483193
+TE,C (2023-24: unseen chips and years),bare_gain,actual movement (ceiling),105,0.4670474542698051
+TE,C (2023-24: unseen chips and years),tree_gain,mean-K,3859,0.46412592716060325
+TE,C (2023-24: unseen chips and years),tree_gain,trend,3859,0.4613335437904829
+TE,C (2023-24: unseen chips and years),tree_gain,damped trend,3859,0.4613295664319386
+TE,C (2023-24: unseen chips and years),tree_gain,Ridge,3859,0.45029991317078233
+TE,C (2023-24: unseen chips and years),tree_gain,PCA-Ridge,3859,0.6118713906057842
+TE,C (2023-24: unseen chips and years),tree_gain,kNN,3859,0.44482829582818495
+TE,C (2023-24: unseen chips and years),tree_gain,MLP,3859,0.4379896052105978
+TE,C (2023-24: unseen chips and years),tree_gain,GRU,3859,0.4600481334690459
+TE,C (2023-24: unseen chips and years),tree_gain,actual movement (ceiling),3859,0.4306169278100429

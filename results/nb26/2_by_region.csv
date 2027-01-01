@@ -1,0 +1,67 @@
+embedding,region,score
+"AlphaEarth, 10 m, parts of India",North,0.813888888888889
+"AlphaEarth, 10 m, parts of India",West,0.6855389718076287
+"AlphaEarth, 10 m, parts of India",Central,0.7394444444444446
+"AlphaEarth, 10 m, parts of India",East,0.6915476190476191
+"AlphaEarth, 10 m, parts of India",Northeast,0.8097222222222222
+"AlphaEarth, 10 m, parts of India",South,0.7528571428571429
+"TESSERA, 10 m, parts of India",North,0.7736507936507936
+"TESSERA, 10 m, parts of India",West,0.6923659480375898
+"TESSERA, 10 m, parts of India",Central,0.8177777777777778
+"TESSERA, 10 m, parts of India",East,0.7436904761904763
+"TESSERA, 10 m, parts of India",Northeast,0.8194444444444445
+"TESSERA, 10 m, parts of India",South,0.7416666666666668
+"AlphaEarth, 10 m, named regions",Hyderabad,0.7846666666666667
+"AlphaEarth, 10 m, named regions",Delhi,0.8391180124223603
+"AlphaEarth, 10 m, named regions",Ahmedabad,0.7053333333333333
+"AlphaEarth, 10 m, named regions",Assam-Meghalaya,0.6180555555555556
+"AlphaEarth, 10 m, named regions",Bengaluru,0.6956666666666667
+"AlphaEarth, 10 m, named regions",Pune,0.7721929824561403
+"AlphaEarth, 10 m, named regions",Kolkata,0.6271240875912408
+"AlphaEarth, 10 m, named regions",Lucknow,0.7594736842105263
+"AlphaEarth, 10 m, named regions",Vijayawada-Amaravati,0.8556666666666667
+"AlphaEarth, 10 m, named regions",Kochi,0.8725
+"AlphaEarth, 10 m, named regions",Odisha-Chhattisgarh,0.7049420289855073
+"AlphaEarth, 10 m, named regions",Nagaland-Manipur,0.46041666666666664
+"TESSERA, 10 m, named regions",Hyderabad,0.7456666666666667
+"TESSERA, 10 m, named regions",Delhi,0.803198757763975
+"TESSERA, 10 m, named regions",Ahmedabad,0.6183333333333334
+"TESSERA, 10 m, named regions",Assam-Meghalaya,0.6429166666666667
+"TESSERA, 10 m, named regions",Bengaluru,0.678
+"TESSERA, 10 m, named regions",Pune,0.7577719298245614
+"TESSERA, 10 m, named regions",Kolkata,0.6671435523114355
+"TESSERA, 10 m, named regions",Lucknow,0.7710526315789474
+"TESSERA, 10 m, named regions",Vijayawada-Amaravati,0.7546666666666667
+"TESSERA, 10 m, named regions",Kochi,0.7604166666666666
+"TESSERA, 10 m, named regions",Odisha-Chhattisgarh,0.7210144927536232
+"TESSERA, 10 m, named regions",Nagaland-Manipur,0.52125
+"AlphaEarth, 160 m",North,0.7051862602805999
+"AlphaEarth, 160 m",West,0.8838564356435643
+"AlphaEarth, 160 m",Central,0.9165867921047777
+"AlphaEarth, 160 m",East,0.7408759842519684
+"AlphaEarth, 160 m",Northeast,0.8614814814814815
+"AlphaEarth, 160 m",South,0.8455833333333335
+"TESSERA, 160 m",North,0.7202362097794074
+"TESSERA, 160 m",West,0.8076303630363035
+"TESSERA, 160 m",Central,0.9137251331599158
+"TESSERA, 160 m",East,0.7805092592592592
+"TESSERA, 160 m",Northeast,0.8184848484848486
+"TESSERA, 160 m",South,0.8659583333333334
+"Presto, 160 m",North,0.7524490107707585
+"Presto, 160 m",West,0.6661386324025661
+"Presto, 160 m",Central,0.812687438455033
+"Presto, 160 m",East,0.6802192434279047
+"Presto, 160 m",Northeast,0.655993265993266
+"Presto, 160 m",South,0.7208410194174757
+"Prithvi, 160 m",North,0.7514543494682521
+"Prithvi, 160 m",West,0.7791168465161123
+"Prithvi, 160 m",Central,0.8418053837866163
+"Prithvi, 160 m",East,0.7290646481689788
+"Prithvi, 160 m",Northeast,0.7453030303030302
+"Prithvi, 160 m",South,0.7089166666666665
+"OlmoEarth, 160 m",North,0.5885659358847045
+"OlmoEarth, 160 m",West,0.6249564653094523
+"OlmoEarth, 160 m",Central,0.6131541669674294
+"OlmoEarth, 160 m",East,0.5637683310419531
+"OlmoEarth, 160 m",Northeast,0.4845959595959596
+"OlmoEarth, 160 m",South,0.603457928802589

@@ -1,0 +1,5 @@
+A,B,A minus B,low,high,result
+TESSERA,AlphaEarth,-0.013,-0.044,0.01,not clear
+TESSERA,Esri,0.067,0.002,0.105,A better
+TESSERA,Dynamic World,0.06,-0.01,0.099,not clear
+TESSERA,"Dynamic World, retrained",0.073,0.013,0.106,A better

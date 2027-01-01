@@ -1,0 +1,65 @@
+from_class,to_class,a,k,threshold,n_stable
+water,water,0,0,0.603713,16084
+water,trees,0,1,0.09143392,16084
+water,grass,0,2,0.14681284,16084
+water,flooded veg.,0,3,0.18351895,16084
+water,crops,0,4,0.16400705,16084
+water,built,0,5,0.16049469,16084
+water,bare,0,6,0.32431948,16084
+water,snow,0,7,0.09050794,16084
+trees,water,1,0,0.13854146,84185
+trees,trees,1,1,0.48603344,84185
+trees,grass,1,2,0.19976969,84185
+trees,flooded veg.,1,3,0.1518513,84185
+trees,crops,1,4,0.20778514,84185
+trees,built,1,5,0.17571737,84185
+trees,bare,1,6,0.16441396,84185
+trees,snow,1,7,0.1003301,84185
+grass,water,2,0,0.15748955,13490
+grass,trees,2,1,0.19091104,13490
+grass,grass,2,2,0.5315014,13490
+grass,flooded veg.,2,3,0.13475043,13490
+grass,crops,2,4,0.26290488,13490
+grass,built,2,5,0.19929066,13490
+grass,bare,2,6,0.18312559,13490
+grass,snow,2,7,0.09953117,13490
+flooded veg.,water,3,0,0.15346496,28
+flooded veg.,trees,3,1,0.17152381,28
+flooded veg.,grass,3,2,0.23768157,28
+flooded veg.,flooded veg.,3,3,0.16036364,28
+flooded veg.,crops,3,4,0.2056662,28
+flooded veg.,built,3,5,0.20659989,28
+flooded veg.,bare,3,6,0.1832802,28
+flooded veg.,snow,3,7,0.10775541,28
+crops,water,4,0,0.16518535,57389
+crops,trees,4,1,0.19105673,57389
+crops,grass,4,2,0.3224701,57389
+crops,flooded veg.,4,3,0.18791294,57389
+crops,crops,4,4,0.507168,57389
+crops,built,4,5,0.26895484,57389
+crops,bare,4,6,0.19762047,57389
+crops,snow,4,7,0.1319576,57389
+built,water,5,0,0.13842823,30900
+built,trees,5,1,0.18020396,30900
+built,grass,5,2,0.24408892,30900
+built,flooded veg.,5,3,0.15243088,30900
+built,crops,5,4,0.21930902,30900
+built,built,5,5,0.44910198,30900
+built,bare,5,6,0.17035264,30900
+built,snow,5,7,0.09637207,30900
+bare,water,6,0,0.24011686,14846
+bare,trees,6,1,0.10533631,14846
+bare,grass,6,2,0.17177382,14846
+bare,flooded veg.,6,3,0.1026234,14846
+bare,crops,6,4,0.146343,14846
+bare,built,6,5,0.18050835,14846
+bare,bare,6,6,0.48727894,14846
+bare,snow,6,7,0.09086546,14846
+snow,water,7,0,0.09782099,1495
+snow,trees,7,1,0.090760306,1495
+snow,grass,7,2,0.10077494,1495
+snow,flooded veg.,7,3,0.118344724,1495
+snow,crops,7,4,0.10801719,1495
+snow,built,7,5,0.11727672,1495
+snow,bare,7,6,0.14173736,1495
+snow,snow,7,7,0.60325855,1495

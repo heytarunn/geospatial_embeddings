@@ -1,0 +1,36 @@
+type,part,events,share
+deforestation,lag (S2),1101,0.1947983014861996
+deforestation,recurrence,0,0.0
+deforestation,contagion,1996,0.35314932767162066
+deforestation,precursor (S2),111,0.019639065817409766
+deforestation,onset,2444,0.43241330502477
+new_buildings,lag (S2),165,0.05865623889086385
+new_buildings,recurrence,18,0.006398862424457874
+new_buildings,contagion,2226,0.7913259864912905
+new_buildings,precursor (S2),21,0.007465339495200853
+new_buildings,onset,383,0.13615357269818698
+built_gain,lag (S2),13114,0.5653560958785998
+built_gain,recurrence,1659,0.07152095188825659
+built_gain,contagion,7483,0.3225987239179169
+built_gain,precursor (S2),164,0.007070184514571478
+built_gain,onset,776,0.03345404380065529
+crop_expansion,lag (S2),2858,0.5272090020291459
+crop_expansion,recurrence,1300,0.23980815347721823
+crop_expansion,contagion,1137,0.2097399003873824
+crop_expansion,precursor (S2),18,0.003320420586607637
+crop_expansion,onset,108,0.01992252351964582
+tree_gain,lag (S2),6069,0.5877966101694915
+tree_gain,recurrence,1187,0.1149636803874092
+tree_gain,contagion,2625,0.2542372881355932
+tree_gain,precursor (S2),69,0.006682808716707022
+tree_gain,onset,375,0.03631961259079903
+water_gain,lag (S2),1937,0.5783816064496865
+water_gain,recurrence,572,0.1707972529113168
+water_gain,contagion,760,0.22693341295909228
+water_gain,precursor (S2),18,0.005374738727978501
+water_gain,onset,62,0.01851298895192595
+water_loss,lag (S2),872,0.2011534025374856
+water_loss,recurrence,3463,0.7988465974625144
+water_loss,contagion,0,0.0
+water_loss,precursor (S2),0,0.0
+water_loss,onset,0,0.0

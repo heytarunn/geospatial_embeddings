@@ -1,0 +1,17 @@
+target,where,comparison,gain in skill,low,high
+AlphaEarth,"same chips, future",yearly + monthly − yearly,0.0019418823151375953,-0.002651368016991574,0.005761862057754155
+AlphaEarth,"same chips, future",yearly + placebo monthly − yearly,-0.0028364933458329337,-0.010406574206932898,0.005632273199296515
+AlphaEarth,"same chips, future",nowcast: + first 3 months − yearly,0.015887865013543473,0.009112422472058793,0.02142098266536337
+AlphaEarth,"same chips, future",nowcast: + first 6 months − yearly,0.020539716433589036,0.014170048052776996,0.026546155315411817
+AlphaEarth,"new chips, future",yearly + monthly − yearly,0.0014094067782418297,-0.002606270750703248,0.005057160871688634
+AlphaEarth,"new chips, future",yearly + placebo monthly − yearly,0.0026374540029361028,-0.0051347745520554655,0.00999623003231528
+AlphaEarth,"new chips, future",nowcast: + first 3 months − yearly,0.014197702949359,0.009393407595468264,0.018516092895087318
+AlphaEarth,"new chips, future",nowcast: + first 6 months − yearly,0.01834169458517378,0.012043612448772154,0.023928953262588808
+TESSERA,"same chips, future",yearly + monthly − yearly,-1.4342735183797679e-05,-8.367539175420609e-05,5.1725631337024086e-05
+TESSERA,"same chips, future",yearly + placebo monthly − yearly,-8.43175410397023e-07,-2.5721172072116225e-06,9.29773249867655e-07
+TESSERA,"same chips, future",nowcast: + first 3 months − yearly,6.85224602481758e-05,-1.6671689850459834e-05,0.00015022267745533113
+TESSERA,"same chips, future",nowcast: + first 6 months − yearly,0.00015999517273583382,6.720994477820135e-05,0.00025451511981382284
+TESSERA,"new chips, future",yearly + monthly − yearly,2.5325806375238584e-05,3.033666649964281e-06,4.958011179797917e-05
+TESSERA,"new chips, future",yearly + placebo monthly − yearly,-8.648288823397445e-08,-6.754701105078113e-07,4.6306184710817653e-07
+TESSERA,"new chips, future",nowcast: + first 3 months − yearly,8.367574199515866e-05,5.567885781882741e-05,0.00011413437083953619
+TESSERA,"new chips, future",nowcast: + first 6 months − yearly,0.00016216800030383773,0.00012557930093552713,0.0002030528565337076

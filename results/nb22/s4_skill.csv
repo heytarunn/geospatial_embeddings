@@ -1,0 +1,253 @@
+level,target,inputs,model,where,score,value,low,high,test years
+district,embedding,average past change,baseline,"same districts, future",skill,-0.5226389898616242,-0.5527580325784454,-0.49284171142713185,2024–2025
+district,embedding,average past change,baseline,"same districts, future",anomaly skill,-9.18786824399831e-09,-2.5747647880436373e-08,6.3341853706599775e-09,2024–2025
+district,embedding,average past change,baseline,"new districts, future",skill,-0.5103549822390046,-0.5687938568285559,-0.4432242744074399,2024–2025
+district,embedding,average past change,baseline,"new districts, future",anomaly skill,0.0,-1.1348953643519621e-08,1.0527533214621518e-08,2024–2025
+district,embedding,repeat last change,baseline,"same districts, future",skill,-1.1044427347329213,-1.205901743700937,-1.0109442360161767,2024–2025
+district,embedding,repeat last change,baseline,"same districts, future",anomaly skill,-2.0451896425655796,-2.322804809570116,-1.79365045122387,2024–2025
+district,embedding,repeat last change,baseline,"new districts, future",skill,-1.1765895255468783,-1.3855691355214415,-1.0060504200006428,2024–2025
+district,embedding,repeat last change,baseline,"new districts, future",anomaly skill,-1.9755478973070861,-2.455206118920959,-1.6668895354766502,2024–2025
+district,embedding,E,ridge,"same districts, future",skill,-0.5169288529161391,-0.5478514889289348,-0.4871978636764581,2024–2025
+district,embedding,E,ridge,"same districts, future",anomaly skill,0.025554616712434308,-0.04382618327436138,0.09448643426024532,2024–2025
+district,embedding,E,ridge,"new districts, future",skill,-0.49355883015351454,-0.56663531010063,-0.4170674112316773,2024–2025
+district,embedding,E,ridge,"new districts, future",anomaly skill,0.024831413819111914,-0.03439695345899236,0.1139493739811024,2024–2025
+district,embedding,L,ridge,"same districts, future",skill,-0.5226391945721582,-0.5527579785625254,-0.4928415574889317,2024–2025
+district,embedding,L,ridge,"same districts, future",anomaly skill,-2.77736133513784e-06,-4.193732907920023e-06,-1.4700917516541347e-06,2024–2025
+district,embedding,L,ridge,"new districts, future",skill,-0.5103555785059088,-0.5687944034216036,-0.4432247531362434,2024–2025
+district,embedding,L,ridge,"new districts, future",anomaly skill,-3.4799068386881515e-06,-5.2387272773568585e-06,-1.0022526627795356e-06,2024–2025
+district,embedding,X,ridge,"same districts, future",skill,-0.5230291366457267,-0.5524610670037151,-0.4936172908141537,2024–2025
+district,embedding,X,ridge,"same districts, future",anomaly skill,-0.004165700739143796,-0.010250964397161205,-0.00018391902655394201,2024–2025
+district,embedding,X,ridge,"new districts, future",skill,-0.5087242825990461,-0.5659840111943417,-0.44400678457116627,2024–2025
+district,embedding,X,ridge,"new districts, future",anomaly skill,0.0011020866238646843,-0.0015218737196514842,0.004081525854282746,2024–2025
+district,embedding,E+L,ridge,"same districts, future",skill,-0.5139433201295349,-0.5450745015227645,-0.48396777078338915,2024–2025
+district,embedding,E+L,ridge,"same districts, future",anomaly skill,0.030915322230361197,-0.01467659888578568,0.07254215938208831,2024–2025
+district,embedding,E+L,ridge,"new districts, future",skill,-0.4995851122931958,-0.5669542586592734,-0.4292592252707973,2024–2025
+district,embedding,E+L,ridge,"new districts, future",anomaly skill,0.015441919453187403,-0.030945661697322956,0.0866787883805867,2024–2025
+district,embedding,E+X,ridge,"same districts, future",skill,-0.5185249143839528,-0.5504148211462357,-0.488939418125458,2024–2025
+district,embedding,E+X,ridge,"same districts, future",anomaly skill,0.00905941578696956,-0.07116702140413719,0.08593085348108132,2024–2025
+district,embedding,E+X,ridge,"new districts, future",skill,-0.49379442785551375,-0.5625989670370867,-0.4240564344890932,2024–2025
+district,embedding,E+X,ridge,"new districts, future",anomaly skill,0.02751220238234453,-0.030828437773435195,0.11100103050211424,2024–2025
+district,embedding,L+X,ridge,"same districts, future",skill,-0.522639337726378,-0.55275690246699,-0.4928418346923436,2024–2025
+district,embedding,L+X,ridge,"same districts, future",anomaly skill,-4.177854976417095e-06,-6.871446771289369e-06,-1.9747309924100792e-06,2024–2025
+district,embedding,L+X,ridge,"new districts, future",skill,-0.5103550138592192,-0.5687934094430676,-0.44322503885228826,2024–2025
+district,embedding,L+X,ridge,"new districts, future",anomaly skill,-3.055965298814911e-06,-4.946737138744606e-06,-3.634856255707621e-07,2024–2025
+district,embedding,E+L+X,ridge,"same districts, future",skill,-0.5146938576616407,-0.545345306759611,-0.48494204822742937,2024–2025
+district,embedding,E+L+X,ridge,"same districts, future",anomaly skill,0.022638529503657634,-0.030327844073752063,0.06902045264604756,2024–2025
+district,embedding,E+L+X,ridge,"new districts, future",skill,-0.4988864613924644,-0.563974358311032,-0.43167898768592533,2024–2025
+district,embedding,E+L+X,ridge,"new districts, future",anomaly skill,0.017834982351505824,-0.028504127408829367,0.08659849335676463,2024–2025
+district,embedding,E+L+placebo X,ridge,"same districts, future",skill,-0.5149586199593663,-0.5465915971887422,-0.48585648187213865,2024–2025
+district,embedding,E+L+placebo X,ridge,"same districts, future",anomaly skill,0.025791402516892936,-0.02794927047019647,0.0708393266360686,2024–2025
+district,embedding,E+L+placebo X,ridge,"new districts, future",skill,-0.49966828023342025,-0.5636029530539763,-0.42991976848870483,2024–2025
+district,embedding,E+L+placebo X,ridge,"new districts, future",anomaly skill,0.016584687814598875,-0.02528089434176632,0.08537310136297827,2024–2025
+district,land class,average past change,baseline,"same districts, future",skill,-0.17591196265455022,-0.27556438421649326,-0.11788017674225935,2024–2025
+district,land class,average past change,baseline,"same districts, future",anomaly skill,2.4541748633311045e-09,-2.4941397441802236e-08,4.153801900219631e-08,2024–2025
+district,land class,average past change,baseline,"new districts, future",skill,-0.1409265847600525,-0.4005484381445951,-0.06595413316289553,2024–2025
+district,land class,average past change,baseline,"new districts, future",anomaly skill,-1.5652619200778872e-09,-8.035753967794435e-09,0.0,2024–2025
+district,land class,repeat last change,baseline,"same districts, future",skill,-2.685328414287016,-3.195090082714073,-2.180257905807011,2024–2025
+district,land class,repeat last change,baseline,"same districts, future",anomaly skill,-2.348164663522446,-2.8185809456309485,-1.7939414449199902,2024–2025
+district,land class,repeat last change,baseline,"new districts, future",skill,-2.907588714740473,-3.0278287511007567,-2.295715127977416,2024–2025
+district,land class,repeat last change,baseline,"new districts, future",anomaly skill,-2.354172345420974,-2.6787194219934176,-1.502416010839026,2024–2025
+district,land class,E,ridge,"same districts, future",skill,-0.26052540362920196,-0.4465408216655109,-0.1048093166977197,2024–2025
+district,land class,E,ridge,"same districts, future",anomaly skill,-0.11118338893865487,-0.30785638517570135,0.11223790065834079,2024–2025
+district,land class,E,ridge,"new districts, future",skill,-0.058946327590169156,-0.5457894317086247,0.09676917088266676,2024–2025
+district,land class,E,ridge,"new districts, future",anomaly skill,0.0324486439780971,-0.2653070476609783,0.1454789656496888,2024–2025
+district,land class,L,ridge,"same districts, future",skill,-0.09811631254021869,-0.3695555541958452,0.05152476000002952,2024–2025
+district,land class,L,ridge,"same districts, future",anomaly skill,0.15367346843964225,-0.080680455154206,0.2951089926217216,2024–2025
+district,land class,L,ridge,"new districts, future",skill,-0.10807108711991553,-0.6806550544574057,0.1362305501608531,2024–2025
+district,land class,L,ridge,"new districts, future",anomaly skill,0.11607443445449439,-0.319671946182261,0.27166924811787896,2024–2025
+district,land class,X,ridge,"same districts, future",skill,-0.17019240890610665,-0.2747902500990489,-0.10995105209216752,2024–2025
+district,land class,X,ridge,"same districts, future",anomaly skill,-0.01049679298372097,-0.03270592902897301,0.01200695361901142,2024–2025
+district,land class,X,ridge,"new districts, future",skill,-0.15596154898518133,-0.3768503084200222,-0.08195801369666673,2024–2025
+district,land class,X,ridge,"new districts, future",anomaly skill,-0.016533278102541127,-0.04706176997983925,-0.004669341353651725,2024–2025
+district,land class,E+L,ridge,"same districts, future",skill,-0.19198783688155863,-0.3902654404221864,-0.05766469757111966,2024–2025
+district,land class,E+L,ridge,"same districts, future",anomaly skill,0.033416333042257884,-0.13883870803721726,0.16855650087869853,2024–2025
+district,land class,E+L,ridge,"new districts, future",skill,-0.015332715095909943,-0.5333106157272908,0.17821204185887574,2024–2025
+district,land class,E+L,ridge,"new districts, future",anomaly skill,0.10465460636714385,-0.27234015887588336,0.24637169996847966,2024–2025
+district,land class,E+X,ridge,"same districts, future",skill,-0.2504060688828189,-0.4260210875016188,-0.0957202082149913,2024–2025
+district,land class,E+X,ridge,"same districts, future",anomaly skill,-0.1301137167624984,-0.3144221646474331,0.07706002046587355,2024–2025
+district,land class,E+X,ridge,"new districts, future",skill,-0.08780024813939336,-0.5275749220276817,0.06873970253625675,2024–2025
+district,land class,E+X,ridge,"new districts, future",anomaly skill,0.012098443132087855,-0.3214264150703977,0.13880366457149368,2024–2025
+district,land class,L+X,ridge,"same districts, future",skill,-0.0834619610415459,-0.3246522083956422,0.05655488148140333,2024–2025
+district,land class,L+X,ridge,"same districts, future",anomaly skill,0.12218929905435172,-0.09050724828978154,0.2636083835931827,2024–2025
+district,land class,L+X,ridge,"new districts, future",skill,-0.17192933160559454,-0.7016533716769449,0.06721886355008715,2024–2025
+district,land class,L+X,ridge,"new districts, future",anomaly skill,0.0569010741371917,-0.40772622808217573,0.2204428010534652,2024–2025
+district,land class,E+L+X,ridge,"same districts, future",skill,-0.18287923645675863,-0.376392385568441,-0.04809514290049051,2024–2025
+district,land class,E+L+X,ridge,"same districts, future",anomaly skill,0.01940448309508558,-0.14024955384271798,0.1437932970547974,2024–2025
+district,land class,E+L+X,ridge,"new districts, future",skill,-0.04339485897950124,-0.5674754244085636,0.15724391882197072,2024–2025
+district,land class,E+L+X,ridge,"new districts, future",anomaly skill,0.08702463956036421,-0.3189997347978213,0.2392763830683897,2024–2025
+district,land class,E+L+placebo X,ridge,"same districts, future",skill,-0.18989876490198565,-0.38666148698783714,-0.04692815580244611,2024–2025
+district,land class,E+L+placebo X,ridge,"same districts, future",anomaly skill,0.03817921879569652,-0.13064728190098976,0.17588726513555303,2024–2025
+district,land class,E+L+placebo X,ridge,"new districts, future",skill,-0.02139162631646707,-0.5424329332058558,0.17384320704279663,2024–2025
+district,land class,E+L+placebo X,ridge,"new districts, future",anomaly skill,0.10457466060942089,-0.2753295911418571,0.24696779132968724,2024–2025
+district,land class,"forecast embedding, then decode",ridge,"same districts, future",skill,-0.5881499282210361,-0.8909984725101955,-0.3539806997842443,2024–2025
+district,land class,"forecast embedding, then decode",ridge,"same districts, future",anomaly skill,-0.24287721949726437,-0.4630558315126968,-0.04528099883779976,2024–2025
+district,land class,"forecast embedding, then decode",ridge,"new districts, future",skill,-0.4894000038951145,-1.6776975878556852,-0.19907375026385823,2024–2025
+district,land class,"forecast embedding, then decode",ridge,"new districts, future",anomaly skill,-0.1277608055329853,-0.5779375304977975,0.02756151078954111,2024–2025
+subdistrict,embedding,average past change,baseline,"same districts, future",skill,-0.45870725577262594,-0.48802667991865867,-0.42985005197567816,2024–2025
+subdistrict,embedding,average past change,baseline,"same districts, future",anomaly skill,1.6880995490353712e-09,-6.8832593907997e-08,8.388144158155697e-08,2024–2025
+subdistrict,embedding,average past change,baseline,"new districts, future",skill,-0.43832404758020593,-0.5087625079343903,-0.37050764577952466,2024–2025
+subdistrict,embedding,average past change,baseline,"new districts, future",anomaly skill,-7.191493622826783e-09,-1.1452236476916511e-07,6.588276024732663e-08,2024–2025
+subdistrict,embedding,repeat last change,baseline,"same districts, future",skill,-1.1687107375136883,-1.2687082743175555,-1.0819871531687775,2024–2025
+subdistrict,embedding,repeat last change,baseline,"same districts, future",anomaly skill,-1.9937877492444542,-2.2043071857491854,-1.8523393016819028,2024–2025
+subdistrict,embedding,repeat last change,baseline,"new districts, future",skill,-1.2429107020194023,-1.3906296833020062,-1.0974501619401227,2024–2025
+subdistrict,embedding,repeat last change,baseline,"new districts, future",anomaly skill,-1.8793735202761552,-2.1726348472158503,-1.7534109615655202,2024–2025
+subdistrict,embedding,E,ridge,"same districts, future",skill,-0.433687856231628,-0.47178175687951285,-0.40103113414969543,2024–2025
+subdistrict,embedding,E,ridge,"same districts, future",anomaly skill,0.08766131251992715,0.02972581886670384,0.1370386976897133,2024–2025
+subdistrict,embedding,E,ridge,"new districts, future",skill,-0.4042649910139817,-0.5076515922832232,-0.3171621481276618,2024–2025
+subdistrict,embedding,E,ridge,"new districts, future",anomaly skill,0.08066913658105834,-0.0015930537516916125,0.13181458471672206,2024–2025
+subdistrict,embedding,L,ridge,"same districts, future",skill,-0.45871002260998583,-0.48802785413335814,-0.4298513981527868,2024–2025
+subdistrict,embedding,L,ridge,"same districts, future",anomaly skill,-1.238536697445447e-05,-1.93489942402314e-05,-6.807449933932121e-06,2024–2025
+subdistrict,embedding,L,ridge,"new districts, future",skill,-0.4383266918777402,-0.5087665464410203,-0.37051013488985685,2024–2025
+subdistrict,embedding,L,ridge,"new districts, future",anomaly skill,-1.5462577270364264e-05,-2.3267604047583212e-05,-5.6728266406735955e-06,2024–2025
+subdistrict,embedding,X,ridge,"same districts, future",skill,-0.4587083797919087,-0.4880189741050307,-0.42985179506234555,2024–2025
+subdistrict,embedding,X,ridge,"same districts, future",anomaly skill,-1.1308612673843754e-05,-3.564256914445618e-05,2.6519468576874303e-06,2024–2025
+subdistrict,embedding,X,ridge,"new districts, future",skill,-0.4383130809738509,-0.5087501367191755,-0.370512031414169,2024–2025
+subdistrict,embedding,X,ridge,"new districts, future",anomaly skill,7.417404412901618e-07,-1.4445464096701776e-05,7.455306923004333e-06,2024–2025
+subdistrict,embedding,E+L,ridge,"same districts, future",skill,-0.4359573284901739,-0.4739556260171174,-0.40343758332665564,2024–2025
+subdistrict,embedding,E+L,ridge,"same districts, future",anomaly skill,0.07461654970307818,0.011248322168599247,0.12436844627674466,2024–2025
+subdistrict,embedding,E+L,ridge,"new districts, future",skill,-0.40844252622759436,-0.5069351671702235,-0.3223801265526057,2024–2025
+subdistrict,embedding,E+L,ridge,"new districts, future",anomaly skill,0.06390910726970811,-0.017954971439701012,0.12002543671809043,2024–2025
+subdistrict,embedding,E+X,ridge,"same districts, future",skill,-0.4357046260835977,-0.47240200657614917,-0.40321282680633685,2024–2025
+subdistrict,embedding,E+X,ridge,"same districts, future",anomaly skill,0.07203098049553402,0.006684768343448755,0.12450377320911474,2024–2025
+subdistrict,embedding,E+X,ridge,"new districts, future",skill,-0.4017307224266726,-0.49812369606380846,-0.32082724377121,2024–2025
+subdistrict,embedding,E+X,ridge,"new districts, future",anomaly skill,0.07709614083390792,-0.00919272894570326,0.1303725033429781,2024–2025
+subdistrict,embedding,L+X,ridge,"same districts, future",skill,-0.4587111532298598,-0.4880201531014537,-0.42985314600135477,2024–2025
+subdistrict,embedding,L+X,ridge,"same districts, future",anomaly skill,-2.3688527086784816e-05,-5.5871801120060956e-05,-6.331457949715354e-06,2024–2025
+subdistrict,embedding,L+X,ridge,"new districts, future",skill,-0.4383157301138667,-0.5087541993222191,-0.37051452256379336,2024–2025
+subdistrict,embedding,L+X,ridge,"new districts, future",anomaly skill,-1.4712101611857875e-05,-3.365306305653237e-05,-2.673970002531334e-06,2024–2025
+subdistrict,embedding,E+L+X,ridge,"same districts, future",skill,-0.43744646331341874,-0.4741069555086345,-0.40573142550847535,2024–2025
+subdistrict,embedding,E+L+X,ridge,"same districts, future",anomaly skill,0.06241985790203164,-0.006930769972508344,0.11522744567701954,2024–2025
+subdistrict,embedding,E+L+X,ridge,"new districts, future",skill,-0.4060851277624742,-0.5015212174610196,-0.3256364166706603,2024–2025
+subdistrict,embedding,E+L+X,ridge,"new districts, future",anomaly skill,0.0635909165094739,-0.02344266173603065,0.12031267701885366,2024–2025
+subdistrict,embedding,E+L+placebo X,ridge,"same districts, future",skill,-0.43620976092489405,-0.47420036026002393,-0.4037569929504361,2024–2025
+subdistrict,embedding,E+L+placebo X,ridge,"same districts, future",anomaly skill,0.07374398934264181,0.010353747361449476,0.12366554889234142,2024–2025
+subdistrict,embedding,E+L+placebo X,ridge,"new districts, future",skill,-0.4083702021527724,-0.506363607802585,-0.3228515357363146,2024–2025
+subdistrict,embedding,E+L+placebo X,ridge,"new districts, future",anomaly skill,0.06304383387376267,-0.019111969913970604,0.11917167466307857,2024–2025
+subdistrict,land class,average past change,baseline,"same districts, future",skill,-0.07268753390974103,-0.11195755827397835,-0.042285281220487456,2024–2025
+subdistrict,land class,average past change,baseline,"same districts, future",anomaly skill,-1.7308574573604574e-09,-1.1945151113801343e-07,1.072474312829862e-07,2024–2025
+subdistrict,land class,average past change,baseline,"new districts, future",skill,-0.06378131954147315,-0.1307421671655669,-0.03628478720583649,2024–2025
+subdistrict,land class,average past change,baseline,"new districts, future",anomaly skill,2.607528193365738e-09,-3.020881818582843e-08,4.080968931952089e-08,2024–2025
+subdistrict,land class,repeat last change,baseline,"same districts, future",skill,-2.3123069988027773,-2.7008807725275847,-2.0040415144310195,2024–2025
+subdistrict,land class,repeat last change,baseline,"same districts, future",anomaly skill,-2.139228091697046,-2.465877976647139,-1.851445693449522,2024–2025
+subdistrict,land class,repeat last change,baseline,"new districts, future",skill,-2.648907881002044,-2.815139755299444,-2.1385003315454183,2024–2025
+subdistrict,land class,repeat last change,baseline,"new districts, future",anomaly skill,-2.307880726404081,-2.577695738901416,-1.8986124882896216,2024–2025
+subdistrict,land class,E,ridge,"same districts, future",skill,-0.08583511548228961,-0.14123695942578557,-0.03864839568139302,2024–2025
+subdistrict,land class,E,ridge,"same districts, future",anomaly skill,-0.0023610525871944343,-0.030565788525520735,0.02504827148976095,2024–2025
+subdistrict,land class,E,ridge,"new districts, future",skill,-0.057695476482566344,-0.14272540853786178,-0.013540908389979778,2024–2025
+subdistrict,land class,E,ridge,"new districts, future",anomaly skill,-0.024320550093423154,-0.05128781979693658,-0.00103782835499761,2024–2025
+subdistrict,land class,L,ridge,"same districts, future",skill,0.03520239631020328,-0.017620684149251907,0.0761825167640698,2024–2025
+subdistrict,land class,L,ridge,"same districts, future",anomaly skill,0.1396208910188732,0.1083850711192999,0.16629156963793007,2024–2025
+subdistrict,land class,L,ridge,"new districts, future",skill,0.06414722031955666,-0.03766318368263176,0.11394953573809513,2024–2025
+subdistrict,land class,L,ridge,"new districts, future",anomaly skill,0.1498030231988865,0.10711723643454871,0.17282218290730525,2024–2025
+subdistrict,land class,X,ridge,"same districts, future",skill,-0.07243848038210854,-0.11287817009506303,-0.04100819005115459,2024–2025
+subdistrict,land class,X,ridge,"same districts, future",anomaly skill,-0.001935049538470457,-0.004635999543901648,0.00034961368152107067,2024–2025
+subdistrict,land class,X,ridge,"new districts, future",skill,-0.06665942757109078,-0.1265811517796181,-0.04165660563880944,2024–2025
+subdistrict,land class,X,ridge,"new districts, future",anomaly skill,-0.0044629517136614005,-0.009180147953697555,-0.0024720019953402244,2024–2025
+subdistrict,land class,E+L,ridge,"same districts, future",skill,0.0260870484324377,-0.043665098968130145,0.07420718305165032,2024–2025
+subdistrict,land class,E+L,ridge,"same districts, future",anomaly skill,0.15018041518098413,0.10994055590718807,0.18549821874996664,2024–2025
+subdistrict,land class,E+L,ridge,"new districts, future",skill,0.085957560875917,-0.037750017490986505,0.1504562246561181,2024–2025
+subdistrict,land class,E+L,ridge,"new districts, future",anomaly skill,0.1313039390780607,0.0608709160548965,0.17964379885137866,2024–2025
+subdistrict,land class,E+X,ridge,"same districts, future",skill,-0.08613057196233953,-0.14367068462379873,-0.03784812547426531,2024–2025
+subdistrict,land class,E+X,ridge,"same districts, future",anomaly skill,-0.008710577373865824,-0.035509382272101334,0.01778834244478729,2024–2025
+subdistrict,land class,E+X,ridge,"new districts, future",skill,-0.06593352876070835,-0.14940179074443827,-0.022415117427231505,2024–2025
+subdistrict,land class,E+X,ridge,"new districts, future",anomaly skill,-0.03231710106502894,-0.06321935473485353,-0.006456070584359891,2024–2025
+subdistrict,land class,L+X,ridge,"same districts, future",skill,0.03432007397242487,-0.024402274502443377,0.07534671106370966,2024–2025
+subdistrict,land class,L+X,ridge,"same districts, future",anomaly skill,0.12844566467052965,0.09915058193401285,0.15338719861192138,2024–2025
+subdistrict,land class,L+X,ridge,"new districts, future",skill,0.03964008117044715,-0.0457472648020513,0.0822690135097256,2024–2025
+subdistrict,land class,L+X,ridge,"new districts, future",anomaly skill,0.12797201839203287,0.08805755493913692,0.14998155997544171,2024–2025
+subdistrict,land class,E+L+X,ridge,"same districts, future",skill,0.026648636923154445,-0.04277899411055318,0.07506703413584015,2024–2025
+subdistrict,land class,E+L+X,ridge,"same districts, future",anomaly skill,0.14140970140717846,0.10219968124752722,0.17350415053621762,2024–2025
+subdistrict,land class,E+L+X,ridge,"new districts, future",skill,0.06981828594133421,-0.0576081813908605,0.13417670115248204,2024–2025
+subdistrict,land class,E+L+X,ridge,"new districts, future",anomaly skill,0.12172844238980018,0.049710954388972904,0.17007512465153857,2024–2025
+subdistrict,land class,E+L+placebo X,ridge,"same districts, future",skill,0.025671851130596557,-0.04409983756296969,0.07372651757884523,2024–2025
+subdistrict,land class,E+L+placebo X,ridge,"same districts, future",anomaly skill,0.1495855232971457,0.10903550618352478,0.18499996657406317,2024–2025
+subdistrict,land class,E+L+placebo X,ridge,"new districts, future",skill,0.08477802624725483,-0.0423076391068344,0.15056004236685885,2024–2025
+subdistrict,land class,E+L+placebo X,ridge,"new districts, future",anomaly skill,0.13030795443842513,0.05863216367389335,0.17894619960217345,2024–2025
+subdistrict,land class,"forecast embedding, then decode",ridge,"same districts, future",skill,-0.22819409336204788,-0.3303887257828891,-0.13054866974197787,2024–2025
+subdistrict,land class,"forecast embedding, then decode",ridge,"same districts, future",anomaly skill,-0.14029375168104163,-0.2110767653542733,-0.08312320732722034,2024–2025
+subdistrict,land class,"forecast embedding, then decode",ridge,"new districts, future",skill,-0.15972170448839518,-0.5089864714861179,-0.024989072804600408,2024–2025
+subdistrict,land class,"forecast embedding, then decode",ridge,"new districts, future",anomaly skill,-0.09466014991649851,-0.24154523044965875,-0.00960773564983904,2024–2025
+cell,embedding,average past change,baseline,"same districts, future",skill,-0.336820615573187,-0.3691881792150661,-0.30901912139953136,2024–2025
+cell,embedding,average past change,baseline,"same districts, future",anomaly skill,-1.3565051304453846e-09,-6.512921136514471e-07,6.33419135301349e-07,2024–2025
+cell,embedding,average past change,baseline,"new districts, future",skill,-0.28993319915916715,-0.3665883080158752,-0.24640114163273769,2024–2025
+cell,embedding,average past change,baseline,"new districts, future",anomaly skill,1.7694994358663507e-09,-1.373974674201417e-07,3.6188744421683494e-07,2024–2025
+cell,embedding,repeat last change,baseline,"same districts, future",skill,-1.372827361278294,-1.4734152765249442,-1.2846586804156508,2024–2025
+cell,embedding,repeat last change,baseline,"same districts, future",anomaly skill,-1.9656354711673232,-2.0861389895169267,-1.8670725323170978,2024–2025
+cell,embedding,repeat last change,baseline,"new districts, future",skill,-1.4843268453828462,-1.6330884287606917,-1.3328394067276914,2024–2025
+cell,embedding,repeat last change,baseline,"new districts, future",anomaly skill,-1.9456532853705757,-2.145897484109481,-1.8266265471808953,2024–2025
+cell,embedding,E,trees,"same districts, future",skill,-0.2876778868413188,-0.33605180058570244,-0.2458680375793607,2024–2025
+cell,embedding,E,trees,"same districts, future",anomaly skill,0.10556653528651783,0.07040394210632593,0.12986380399147063,2024–2025
+cell,embedding,E,trees,"new districts, future",skill,-0.22632858728980154,-0.3373843189799594,-0.15322062007489118,2024–2025
+cell,embedding,E,trees,"new districts, future",anomaly skill,0.11984059410849446,0.06857770544830755,0.15602163080204487,2024–2025
+cell,embedding,L,ridge,"same districts, future",skill,-0.3368373716365278,-0.3692158953116957,-0.30904495169684104,2024–2025
+cell,embedding,L,ridge,"same districts, future",anomaly skill,-3.370890393528114e-05,-5.528755780870864e-05,-1.6075702839885024e-05,2024–2025
+cell,embedding,L,ridge,"new districts, future",skill,-0.28993335959720623,-0.3665611721662264,-0.24640918807414786,2024–2025
+cell,embedding,L,ridge,"new districts, future",anomaly skill,-2.0212452884749155e-05,-5.337754337203515e-05,1.4034128308390566e-05,2024–2025
+cell,embedding,X,ridge,"same districts, future",skill,-0.336803056966249,-0.36917483097348347,-0.30904623532007314,2024–2025
+cell,embedding,X,ridge,"same districts, future",anomaly skill,-4.081763392216331e-05,-8.692864477506946e-05,2.717195816523356e-06,2024–2025
+cell,embedding,X,ridge,"new districts, future",skill,-0.2898622403518356,-0.36649467925577206,-0.2464005355201292,2024–2025
+cell,embedding,X,ridge,"new districts, future",anomaly skill,3.91318355593695e-05,8.305917243725537e-06,5.934299322633839e-05,2024–2025
+cell,embedding,E+L,ridge,"same districts, future",skill,-0.28353560061078364,-0.33558947768538244,-0.24014690558075932,2024–2025
+cell,embedding,E+L,ridge,"same districts, future",anomaly skill,0.11161818688520508,0.07618398481097281,0.14034036914957362,2024–2025
+cell,embedding,E+L,ridge,"new districts, future",skill,-0.21776406650401348,-0.32702698244358136,-0.1369129519500333,2024–2025
+cell,embedding,E+L,ridge,"new districts, future",anomaly skill,0.13146157899926225,0.066466554716647,0.18391599696163902,2024–2025
+cell,embedding,E+X,ridge,"same districts, future",skill,-0.28164037292116695,-0.33268136333245707,-0.23490762360820586,2024–2025
+cell,embedding,E+X,ridge,"same districts, future",anomaly skill,0.10735725889421599,0.07238314957753737,0.1353111673328559,2024–2025
+cell,embedding,E+X,ridge,"new districts, future",skill,-0.21479653731550497,-0.32203199151920886,-0.134154573438659,2024–2025
+cell,embedding,E+X,ridge,"new districts, future",anomaly skill,0.13450778508559413,0.07334597247911184,0.18022258517864526,2024–2025
+cell,embedding,L+X,ridge,"same districts, future",skill,-0.3368198983294757,-0.36920262823040845,-0.30906976619133486,2024–2025
+cell,embedding,L+X,ridge,"same districts, future",anomaly skill,-7.452921232364851e-05,-0.00013237973604968145,-2.5229112848074244e-05,2024–2025
+cell,embedding,L+X,ridge,"new districts, future",skill,-0.2898626002170175,-0.3664679846775663,-0.24641794338292133,2024–2025
+cell,embedding,L+X,ridge,"new districts, future",anomaly skill,1.893177160772197e-05,-9.246775256238626e-06,3.737464657083134e-05,2024–2025
+cell,embedding,E+L+X,ridge,"same districts, future",skill,-0.28321255528187983,-0.3347059916042802,-0.23603654246066785,2024–2025
+cell,embedding,E+L+X,ridge,"same districts, future",anomaly skill,0.104152522052534,0.06926082129164148,0.13266548791187474,2024–2025
+cell,embedding,E+L+X,ridge,"new districts, future",skill,-0.21479891440103516,-0.32045271949223275,-0.1327274910742018,2024–2025
+cell,embedding,E+L+X,ridge,"new districts, future",anomaly skill,0.1342362227854249,0.07026670679266465,0.1841887357685544,2024–2025
+cell,embedding,E+L+placebo X,ridge,"same districts, future",skill,-0.2835528778465546,-0.33561311247445325,-0.24017026854909512,2024–2025
+cell,embedding,E+L+placebo X,ridge,"same districts, future",anomaly skill,0.11158106328222428,0.07613631098421206,0.1402923360404976,2024–2025
+cell,embedding,E+L+placebo X,ridge,"new districts, future",skill,-0.21777610139593317,-0.32697032027678186,-0.13691447087221045,2024–2025
+cell,embedding,E+L+placebo X,ridge,"new districts, future",anomaly skill,0.13143397761413889,0.06653212520557009,0.18386369275729705,2024–2025
+cell,land class,average past change,baseline,"same districts, future",skill,-0.01079986923719023,-0.01524624369947587,-0.007415280778771339,2024–2025
+cell,land class,average past change,baseline,"same districts, future",anomaly skill,5.613551512517745e-09,-2.4677750175561287e-07,1.7390973843789393e-07,2024–2025
+cell,land class,average past change,baseline,"new districts, future",skill,-0.009564712961203092,-0.014443676009701272,-0.005931897567547193,2024–2025
+cell,land class,average past change,baseline,"new districts, future",anomaly skill,-7.333813556442692e-09,-8.310812510958776e-08,4.4643955499079616e-08,2024–2025
+cell,land class,repeat last change,baseline,"same districts, future",skill,-2.136933768164188,-2.281904630492166,-1.9474343971816104,2024–2025
+cell,land class,repeat last change,baseline,"same districts, future",anomaly skill,-2.111385745913558,-2.2553934542652043,-1.9321866801173948,2024–2025
+cell,land class,repeat last change,baseline,"new districts, future",skill,-2.0078149588439413,-2.1647532841727135,-1.7416810501389983,2024–2025
+cell,land class,repeat last change,baseline,"new districts, future",anomaly skill,-1.942909051260692,-2.094269244863245,-1.7019298951979405,2024–2025
+cell,land class,E,ridge,"same districts, future",skill,0.013276518110894697,-0.005155018122020232,0.03060439029061193,2024–2025
+cell,land class,E,ridge,"same districts, future",anomaly skill,0.027260421860202833,0.013831352406970402,0.04141966887567301,2024–2025
+cell,land class,E,ridge,"new districts, future",skill,0.02083482275309545,-0.030767807020311573,0.06439054399421232,2024–2025
+cell,land class,E,ridge,"new districts, future",anomaly skill,0.027054757313605182,-0.007108417333026624,0.07072186812401353,2024–2025
+cell,land class,L,trees,"same districts, future",skill,0.20388154751573273,0.12309848003467645,0.2826967290399889,2024–2025
+cell,land class,L,trees,"same districts, future",anomaly skill,0.21579849775770177,0.14119695385100992,0.29224721274694987,2024–2025
+cell,land class,L,trees,"new districts, future",skill,0.17645480044248385,0.09855989449482207,0.22386807068568879,2024–2025
+cell,land class,L,trees,"new districts, future",anomaly skill,0.18364289119973487,0.12128884554454483,0.22233729346778663,2024–2025
+cell,land class,X,ridge,"same districts, future",skill,-0.010791151027234713,-0.015260405505993179,-0.007402319658121221,2024–2025
+cell,land class,X,ridge,"same districts, future",anomaly skill,-7.559228154097042e-06,-2.7225272623621067e-05,1.3924908836632172e-05,2024–2025
+cell,land class,X,ridge,"new districts, future",skill,-0.009571654024051801,-0.014465014531990183,-0.005978374210999413,2024–2025
+cell,land class,X,ridge,"new districts, future",anomaly skill,-2.31748421297695e-06,-3.5210271787805556e-05,1.570796443964016e-05,2024–2025
+cell,land class,E+L,trees,"same districts, future",skill,0.22577260453870984,0.1395403020600085,0.30871575048277666,2024–2025
+cell,land class,E+L,trees,"same districts, future",anomaly skill,0.23219019748407754,0.15074718250019492,0.31481523689295926,2024–2025
+cell,land class,E+L,trees,"new districts, future",skill,0.21048805509021773,0.13187923523096692,0.2612689259623495,2024–2025
+cell,land class,E+L,trees,"new districts, future",anomaly skill,0.21233469630272572,0.14906734129407143,0.25679473578181133,2024–2025
+cell,land class,E+X,ridge,"same districts, future",skill,0.006372233770206681,-0.0046318043088379056,0.017274585256031115,2024–2025
+cell,land class,E+X,ridge,"same districts, future",anomaly skill,0.01788572273001998,0.011211757121874657,0.02701923256296611,2024–2025
+cell,land class,E+X,ridge,"new districts, future",skill,0.010273334483840046,-0.018077669334907124,0.04128326067667482,2024–2025
+cell,land class,E+X,ridge,"new districts, future",anomaly skill,0.019166013642652135,-0.0006651184044863643,0.04872604891885043,2024–2025
+cell,land class,L+X,trees,"same districts, future",skill,0.20934722220509383,0.1323354079185145,0.28338865570856053,2024–2025
+cell,land class,L+X,trees,"same districts, future",anomaly skill,0.2146475178479209,0.1430305722747114,0.2864681356530593,2024–2025
+cell,land class,L+X,trees,"new districts, future",skill,0.1760677616281443,0.09826758216239462,0.2235219243777571,2024–2025
+cell,land class,L+X,trees,"new districts, future",anomaly skill,0.17873293831253367,0.11397911202239912,0.21986026942588932,2024–2025
+cell,land class,E+L+X,trees,"same districts, future",skill,0.22751470307124388,0.14557781538862974,0.3056514347106306,2024–2025
+cell,land class,E+L+X,trees,"same districts, future",anomaly skill,0.23262767354564595,0.15426870239691395,0.3118963138720636,2024–2025
+cell,land class,E+L+X,trees,"new districts, future",skill,0.20502469050985128,0.12754018088385996,0.2580296567242207,2024–2025
+cell,land class,E+L+X,trees,"new districts, future",anomaly skill,0.20795626012039448,0.1442289112466366,0.2524935179587281,2024–2025
+cell,land class,E+L+placebo X,trees,"same districts, future",skill,0.22130007477846014,0.13669129697416973,0.30032004587917455,2024–2025
+cell,land class,E+L+placebo X,trees,"same districts, future",anomaly skill,0.22758530272481414,0.1477404269084033,0.3061566786657901,2024–2025
+cell,land class,E+L+placebo X,trees,"new districts, future",skill,0.21021373780806263,0.13991878514722395,0.2580057572277629,2024–2025
+cell,land class,E+L+placebo X,trees,"new districts, future",anomaly skill,0.21114934085577952,0.15511844789695234,0.251517481410685,2024–2025
+cell,land class,"forecast embedding, then decode",ridge,"same districts, future",skill,-0.03944518996588142,-0.0698556609376744,-0.017833227795555014,2024–2025
+cell,land class,"forecast embedding, then decode",ridge,"same districts, future",anomaly skill,0.009995301987949179,-0.006333673391147981,0.02279157784751214,2024–2025
+cell,land class,"forecast embedding, then decode",ridge,"new districts, future",skill,-0.050761172785939834,-0.10200681152497729,-0.0032535335450840893,2024–2025
+cell,land class,"forecast embedding, then decode",ridge,"new districts, future",anomaly skill,0.0018994509075900279,-0.03351821423967855,0.042713469087029325,2024–2025

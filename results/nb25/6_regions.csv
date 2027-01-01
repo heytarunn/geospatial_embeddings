@@ -1,0 +1,43 @@
+change,detector,place,events,found,false alarms (%),AUC
+new buildings,Embeddings + images,all current places,3084,0.9439040207522698,1.0003161666549567,0.9955187354942201
+new buildings,Embeddings + images,Hyderabad,835,0.9640718562874252,3.8526624548736463,0.9923527718930371
+new buildings,Embeddings + images,Delhi,657,0.9558599695585996,3.0444444444444443,0.9952244207677997
+new buildings,Embeddings + images,Ahmedabad,556,0.9766187050359713,1.7611111111111113,0.9977452038369304
+new buildings,Embeddings + images,Assam-Meghalaya,25,0.84,0.08333333333333334,0.9994844444444444
+new buildings,Embeddings + images,all new regions,2508,0.9094896331738437,1.0140829374973883,0.9950832564588814
+new buildings,Embeddings + images,Bengaluru,787,0.9390088945362135,2.2666666666666666,0.9910861922914019
+new buildings,Embeddings + images,Pune,643,0.9020217729393468,1.6111111111111112,0.9932045965094176
+new buildings,Embeddings + images,Kolkata,183,0.8633879781420765,1.0611111111111111,0.9937574377656345
+new buildings,Embeddings + images,Lucknow,364,0.9368131868131868,1.5398550724637683,0.9959704160196687
+new buildings,Embeddings + images,Vijayawada-Amaravati,123,0.9349593495934959,0.5111111111111112,0.9987285456187895
+new buildings,Embeddings + images,Kochi,345,0.8869565217391304,1.0494585240593948,0.9945993175121717
+new buildings,Embeddings + images,Odisha-Chhattisgarh,37,0.6756756756756757,0.022222222222222223,0.9967132132132133
+new buildings,Embeddings + images,Nagaland-Manipur,26,0.6538461538461539,0.08333333333333334,0.9944294871794872
+forest loss,Embeddings + images,all current places,4258,0.9215594175669328,1.0019061788088706,0.9957589601530253
+forest loss,Embeddings + images,Hyderabad,0,,0.0,
+forest loss,Embeddings + images,Delhi,0,,,
+forest loss,Embeddings + images,Ahmedabad,0,,,
+forest loss,Embeddings + images,Assam-Meghalaya,1027,0.9318403115871471,0.6920146178368711,0.9960598859182449
+forest loss,Embeddings + images,all new regions,1416,0.8559322033898306,0.2900502408452893,0.9974220072986614
+forest loss,Embeddings + images,Bengaluru,0,,0.0,
+forest loss,Embeddings + images,Pune,26,0.9615384615384616,0.09852216748768472,0.9998484274346343
+forest loss,Embeddings + images,Kolkata,5,,0.09904258831297458,
+forest loss,Embeddings + images,Lucknow,0,,0.0,
+forest loss,Embeddings + images,Vijayawada-Amaravati,0,,0.09633911368015415,
+forest loss,Embeddings + images,Kochi,490,0.753061224489796,0.36167599290296165,0.9955722892405222
+forest loss,Embeddings + images,Odisha-Chhattisgarh,0,,0.0,
+forest loss,Embeddings + images,Nagaland-Manipur,895,0.9083798882681564,0.391024484148469,0.9983573274829215
+land-cover change,Embeddings + images,all current places,20839,0.20715965257449973,0.9980698121254491,0.8222099765508948
+land-cover change,Embeddings + images,Hyderabad,1063,0.0761994355597366,0.5722222222222222,0.826806731472771
+land-cover change,Embeddings + images,Delhi,436,0.07110091743119266,0.07777777777777778,0.928453363914373
+land-cover change,Embeddings + images,Ahmedabad,846,0.2293144208037825,0.33888888888888885,0.9460038744418177
+land-cover change,Embeddings + images,Assam-Meghalaya,962,0.1340956340956341,0.2,0.791568376068376
+land-cover change,Embeddings + images,all new regions,6459,0.08437838674717449,0.19722222222222224,0.8566747066969431
+land-cover change,Embeddings + images,Bengaluru,1172,0.07849829351535836,0.26666666666666666,0.8713385475919606
+land-cover change,Embeddings + images,Pune,1642,0.11144945188794153,0.31666666666666665,0.854674753011233
+land-cover change,Embeddings + images,Kolkata,501,0.0,0.0,0.8831427145708582
+land-cover change,Embeddings + images,Lucknow,611,0.06546644844517185,0.027777777777777776,0.9510711038370613
+land-cover change,Embeddings + images,Vijayawada-Amaravati,521,0.1362763915547025,0.26111111111111107,0.9323252292599702
+land-cover change,Embeddings + images,Kochi,446,0.07623318385650224,0.5722222222222222,0.8750447184853014
+land-cover change,Embeddings + images,Odisha-Chhattisgarh,815,0.0036809815950920245,0.0,0.6935934560327198
+land-cover change,Embeddings + images,Nagaland-Manipur,751,0.16245006657789615,0.3111111111111111,0.9081935197514425

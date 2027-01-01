@@ -1,0 +1,17 @@
+,0
+tau95 (8-d movement),4.5790850954889395
+tau99,6.059261540044759
+stable null pixels,245770.0
+"Esri change rate, raw",0.07953160055647882
+"Esri change rate, verified",0.013071999028171386
+Esri: share of change not verified,0.8356376718598992
+Esri: Storey pi0 (share like no change),0.6492208323699047
+"DW change rate, raw",0.13663529290116586
+"DW change rate, verified",0.02082765106559454
+DW: share of change not verified,0.8475675601569496
+DW: Storey pi0,0.5937919798036342
+confirmed change: share verified,0.4774607276384805
+confirmed change: Storey pi0,0.29902658428455425
+Esri flicker A-B-A: share rejected,0.9031887744173791
+Esri flicker: Storey pi0,0.7346825095306284
+stable null: share 'verified' (false-positive check),0.04635244215358656

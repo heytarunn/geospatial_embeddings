@@ -1,0 +1,181 @@
+type,label,regime,model,events,auc,ap,within_chip_auc
+built_gain,raw,zero history (onset),history,2302,0.9081827456966005,0.28009641509236716,0.8027199002894387
+built_gain,raw,zero history (onset),history + embeddings,2302,0.917869257591383,0.3054851191875817,0.8292048947106595
+built_gain,raw,zero history (onset),A+C full,2302,0.8838928577731809,0.23105904169226646,0.7915572655457503
+built_gain,raw,zero history (onset),A+C nucleation part,2302,0.8361169061661708,0.1996560081365803,0.7975226534214338
+built_gain,raw,zero history (onset),A+C contagion part (neighbours on onset cells),2302,0.8554670675299605,0.19757216887322615,0.715661120666599
+built_gain,raw,"onset, isolated",history,116,0.8155319213558224,0.2154384293430407,0.7492532223281426
+built_gain,raw,"onset, isolated",history + embeddings,116,0.8567040668596999,0.2509336564435703,0.8046790245462755
+built_gain,raw,"onset, isolated",A+C full,116,0.8558697126774253,0.08750144118700974,0.8450023681916792
+built_gain,raw,"onset, isolated",A+C nucleation part,116,0.8558697126774253,0.08750144118700974,0.8450023681916792
+built_gain,raw,"onset, isolated",A+C contagion part (neighbours on onset cells),116,0.5,0.03498679282107369,0.5
+built_gain,raw,"onset, frontier",history,2186,0.8557315357728428,0.2861149295325649,0.8000456130465401
+built_gain,raw,"onset, frontier",history + embeddings,2186,0.8722966971249471,0.31263176838892043,0.8278998961485826
+built_gain,raw,"onset, frontier",A+C full,2186,0.8185729620537534,0.24496611375652078,0.7831784930554975
+built_gain,raw,"onset, frontier",A+C nucleation part,2186,0.7756010150747136,0.21834150957490833,0.7926316302265168
+built_gain,raw,"onset, frontier",A+C contagion part (neighbours on onset cells),2186,0.7797782856314647,0.2056753609642145,0.7136324021684088
+built_gain,verified,zero history (onset),history,391,0.8418986333571812,0.026627640361857042,0.698782737573291
+built_gain,verified,zero history (onset),history + embeddings,391,0.852229255212314,0.0277200421391537,0.723643401489769
+built_gain,verified,zero history (onset),A+C full,391,0.8422633616661475,0.027049758907295513,0.7318302567431388
+built_gain,verified,zero history (onset),A+C nucleation part,391,0.7716415115537401,0.02146294786671883,0.7256011008121719
+built_gain,verified,zero history (onset),A+C contagion part (neighbours on onset cells),391,0.8241175635058828,0.031628627234351676,0.695658375776999
+built_gain,verified,"onset, isolated",history,33,0.7924722135687781,0.05141558928272515,0.7002238132419907
+built_gain,verified,"onset, isolated",history + embeddings,33,0.8525967876640049,0.03285493088525138,0.6880716236890567
+built_gain,verified,"onset, isolated",A+C full,33,0.8113957428604648,0.011018414087235787,0.7647382642033083
+built_gain,verified,"onset, isolated",A+C nucleation part,33,0.8113957428604648,0.011018414087235787,0.7647382642033083
+built_gain,verified,"onset, isolated",A+C contagion part (neighbours on onset cells),33,0.5,0.005055794658288725,0.5
+built_gain,verified,"onset, frontier",history,358,0.7600660239085348,0.027201736497718967,0.69280693039674
+built_gain,verified,"onset, frontier",history + embeddings,358,0.7769659986938873,0.028686149904333533,0.7232387335722289
+built_gain,verified,"onset, frontier",A+C full,358,0.768252707569293,0.029142129814690127,0.7400390810852047
+built_gain,verified,"onset, frontier",A+C nucleation part,358,0.6954844067390128,0.023993663422842766,0.7325051521846971
+built_gain,verified,"onset, frontier",A+C contagion part (neighbours on onset cells),358,0.765997101066859,0.033836734801164,0.7048160003346128
+crop_expansion,raw,zero history (onset),history,998,0.8568993630411011,0.19006219426374796,0.6832098389084598
+crop_expansion,raw,zero history (onset),history + embeddings,998,0.8784537541013973,0.18231580083356913,0.7044997310371289
+crop_expansion,raw,zero history (onset),A+C full,998,0.8480209957361429,0.13303344161947891,0.6643054059222135
+crop_expansion,raw,zero history (onset),A+C nucleation part,998,0.8166936801766996,0.11324814205487291,0.6399432950513221
+crop_expansion,raw,zero history (onset),A+C contagion part (neighbours on onset cells),998,0.741892178694127,0.14592997876216862,0.6215798739652231
+crop_expansion,raw,"onset, isolated",history,277,0.8677657751548836,0.10356245261956865,0.575289796496214
+crop_expansion,raw,"onset, isolated",history + embeddings,277,0.9211990927043842,0.14477802841572293,0.6180648294327673
+crop_expansion,raw,"onset, isolated",A+C full,277,0.9042024298476801,0.09635433345111344,0.5852987603315836
+crop_expansion,raw,"onset, isolated",A+C nucleation part,277,0.9042024298476801,0.09635433345111344,0.5852987603315836
+crop_expansion,raw,"onset, isolated",A+C contagion part (neighbours on onset cells),277,0.5,0.022248401814184294,0.5
+crop_expansion,raw,"onset, frontier",history,721,0.7527585663688998,0.2339517884677705,0.7125032037058491
+crop_expansion,raw,"onset, frontier",history + embeddings,721,0.7562826396044837,0.19598858252153115,0.7199202863370012
+crop_expansion,raw,"onset, frontier",A+C full,721,0.6942214294975374,0.14722602946727675,0.6767869066976094
+crop_expansion,raw,"onset, frontier",A+C nucleation part,721,0.6600120705903971,0.1294606262639495,0.6473098378187376
+crop_expansion,raw,"onset, frontier",A+C contagion part (neighbours on onset cells),721,0.6491092942262343,0.17877740073434495,0.6531414806356444
+crop_expansion,verified,zero history (onset),history,116,0.8062261913053728,0.034410525124926955,0.6474516301084721
+crop_expansion,verified,zero history (onset),history + embeddings,116,0.8825749153468635,0.024343823855003048,0.7026734383484065
+crop_expansion,verified,zero history (onset),A+C full,116,0.8819256177535844,0.030890087081717966,0.6958387100249613
+crop_expansion,verified,zero history (onset),A+C nucleation part,116,0.8706498065836565,0.02456793194111624,0.678863898815745
+crop_expansion,verified,zero history (onset),A+C contagion part (neighbours on onset cells),116,0.7574019590771737,0.04903797608411928,0.6530238763587655
+crop_expansion,verified,"onset, isolated",history,27,0.7686214050394345,0.007549213118865369,0.5523533235554567
+crop_expansion,verified,"onset, isolated",history + embeddings,27,0.8939160825878018,0.021667310997134474,0.7229189316162308
+crop_expansion,verified,"onset, isolated",A+C full,27,0.9099009545758648,0.01888913582406693,0.6037814964420762
+crop_expansion,verified,"onset, isolated",A+C nucleation part,27,0.9099009545758648,0.01888913582406693,0.6037814964420762
+crop_expansion,verified,"onset, isolated",A+C contagion part (neighbours on onset cells),27,0.5,0.0023209106949543226,0.5
+crop_expansion,verified,"onset, frontier",history,89,0.6923322661803922,0.05039697909363948,0.6472076482115041
+crop_expansion,verified,"onset, frontier",history + embeddings,89,0.7805471958099965,0.026182599162393357,0.666139651623129
+crop_expansion,verified,"onset, frontier",A+C full,89,0.781539853706357,0.03656955718315385,0.7107535805089327
+crop_expansion,verified,"onset, frontier",A+C nucleation part,89,0.7722892144428982,0.03128986183452663,0.7074070910581254
+crop_expansion,verified,"onset, frontier",A+C contagion part (neighbours on onset cells),89,0.634889731337963,0.061694822273327926,0.6425331153598977
+tree_gain,raw,zero history (onset),history,1438,0.9271752414847763,0.25777727732670724,0.7907092502313027
+tree_gain,raw,zero history (onset),history + embeddings,1438,0.9490726200726043,0.31538520131302716,0.8431323835153087
+tree_gain,raw,zero history (onset),A+C full,1438,0.9201599490946429,0.2299209550461978,0.8045911648686608
+tree_gain,raw,zero history (onset),A+C nucleation part,1438,0.8918820475038292,0.21107542733842696,0.7891233833909161
+tree_gain,raw,zero history (onset),A+C contagion part (neighbours on onset cells),1438,0.8869010685982653,0.17716343184143107,0.7117139454604967
+tree_gain,raw,"onset, isolated",history,130,0.8233777361838667,0.10071314263294769,0.650361993761398
+tree_gain,raw,"onset, isolated",history + embeddings,130,0.9437376180463556,0.2255756025086397,0.8645349348696545
+tree_gain,raw,"onset, isolated",A+C full,130,0.9175230555859407,0.14617637563035052,0.8414562283612075
+tree_gain,raw,"onset, isolated",A+C nucleation part,130,0.9175230555859407,0.14617637563035052,0.8414562283612075
+tree_gain,raw,"onset, isolated",A+C contagion part (neighbours on onset cells),130,0.5,0.0018785855736358742,0.5
+tree_gain,raw,"onset, frontier",history,1308,0.8541689418249667,0.294428439608729,0.7866797974183164
+tree_gain,raw,"onset, frontier",history + embeddings,1308,0.8738572516903153,0.3276498812043321,0.8281754449980282
+tree_gain,raw,"onset, frontier",A+C full,1308,0.8295307065556885,0.2651471446406712,0.7828207707059135
+tree_gain,raw,"onset, frontier",A+C nucleation part,1308,0.8120868494539766,0.25243148406172244,0.7708095609870321
+tree_gain,raw,"onset, frontier",A+C contagion part (neighbours on onset cells),1308,0.7725975274817282,0.19206292553247015,0.703703517934464
+tree_gain,verified,zero history (onset),history,240,0.9414893118665336,0.11309366750608134,0.7321532693234941
+tree_gain,verified,zero history (onset),history + embeddings,240,0.9618366893630281,0.2276693423203174,0.8061373451645003
+tree_gain,verified,zero history (onset),A+C full,240,0.9483511977699456,0.1471633930537268,0.801065085941949
+tree_gain,verified,zero history (onset),A+C nucleation part,240,0.9319418653124645,0.14135624532920377,0.7822351491033548
+tree_gain,verified,zero history (onset),A+C contagion part (neighbours on onset cells),240,0.8825051161556827,0.04606941481351554,0.6944714413147013
+tree_gain,verified,"onset, isolated",history,26,0.885437321812508,0.17672904512270537,0.4883552951743895
+tree_gain,verified,"onset, isolated",history + embeddings,26,0.9727261085536736,0.5865236611663425,0.7287572488110932
+tree_gain,verified,"onset, isolated",A+C full,26,0.9670989222816087,0.34887973311326625,0.7513868451681096
+tree_gain,verified,"onset, isolated",A+C nucleation part,26,0.9670989222816087,0.34887973311326625,0.7513868451681096
+tree_gain,verified,"onset, isolated",A+C contagion part (neighbours on onset cells),26,0.5,0.00041861336725056923,0.5
+tree_gain,verified,"onset, frontier",history,214,0.8699823878132465,0.10789166516522429,0.7219792803496793
+tree_gain,verified,"onset, frontier",history + embeddings,214,0.8951945884399087,0.18988398410456003,0.7966935423589295
+tree_gain,verified,"onset, frontier",A+C full,214,0.8789388445999445,0.1276996469905056,0.7825247971673298
+tree_gain,verified,"onset, frontier",A+C nucleation part,214,0.8639881536472961,0.12263408705069682,0.7627758065743049
+tree_gain,verified,"onset, frontier",A+C contagion part (neighbours on onset cells),214,0.8063035894347181,0.05112148703331236,0.7245811003626171
+water_gain,raw,zero history (onset),history,676,0.8040590344329825,0.12876090622351294,0.7863993515392353
+water_gain,raw,zero history (onset),history + embeddings,676,0.9083898804221917,0.1501007898892517,0.8862263802314047
+water_gain,raw,zero history (onset),A+C full,676,0.899603237151321,0.16803862019884094,0.8646575700296989
+water_gain,raw,zero history (onset),A+C nucleation part,676,0.8683884523886877,0.1456588475605608,0.8456534763823774
+water_gain,raw,zero history (onset),A+C contagion part (neighbours on onset cells),676,0.8123837714810694,0.09135239818233415,0.7445700782307382
+water_gain,raw,"onset, isolated",history,141,0.7050580882222739,0.19355787710070418,0.6882867459072602
+water_gain,raw,"onset, isolated",history + embeddings,141,0.8449412438649101,0.19533847239121635,0.8899814042985922
+water_gain,raw,"onset, isolated",A+C full,141,0.8761961981988307,0.27724058795192286,0.9071832791405275
+water_gain,raw,"onset, isolated",A+C nucleation part,141,0.8761961981988307,0.27724058795192286,0.9071832791405275
+water_gain,raw,"onset, isolated",A+C contagion part (neighbours on onset cells),141,0.5,0.001588036913045333,0.5
+water_gain,raw,"onset, frontier",history,535,0.7917582790474317,0.11755933683145392,0.8032837045693219
+water_gain,raw,"onset, frontier",history + embeddings,535,0.8460482469440824,0.14838122431701373,0.8551714778558639
+water_gain,raw,"onset, frontier",A+C full,535,0.8109167709717685,0.1534460436596354,0.8209274669001756
+water_gain,raw,"onset, frontier",A+C nucleation part,535,0.8112749161764972,0.136982581611249,0.8127617552828527
+water_gain,raw,"onset, frontier",A+C contagion part (neighbours on onset cells),535,0.6950701127869607,0.11271100634496495,0.7317622838375673
+water_gain,verified,zero history (onset),history,340,0.8310623146402617,0.12591263728510305,0.8001741000003956
+water_gain,verified,zero history (onset),history + embeddings,340,0.9220094700278133,0.13826648718722412,0.9102496671846386
+water_gain,verified,zero history (onset),A+C full,340,0.9219910436382363,0.17718409120135856,0.9007985818513456
+water_gain,verified,zero history (onset),A+C nucleation part,340,0.8956417935841746,0.1605757181027582,0.8686736568227212
+water_gain,verified,zero history (onset),A+C contagion part (neighbours on onset cells),340,0.7809580066640215,0.06571873402812026,0.7379127431336951
+water_gain,verified,"onset, isolated",history,95,0.7292816194568277,0.24503118936365575,0.7314982479842994
+water_gain,verified,"onset, isolated",history + embeddings,95,0.8476418119055573,0.2121842440115837,0.9040869838908406
+water_gain,verified,"onset, isolated",A+C full,95,0.8669609458094788,0.3008967372615461,0.9167216625928631
+water_gain,verified,"onset, isolated",A+C nucleation part,95,0.8669609458094788,0.3008967372615461,0.9167216625928631
+water_gain,verified,"onset, isolated",A+C contagion part (neighbours on onset cells),95,0.5,0.0011493158321420475,0.5
+water_gain,verified,"onset, frontier",history,245,0.8346712923195403,0.08111953632317899,0.814012259659972
+water_gain,verified,"onset, frontier",history + embeddings,245,0.9029918026717219,0.127375925010657,0.877244231496288
+water_gain,verified,"onset, frontier",A+C full,245,0.8907106202422914,0.1483918911275468,0.8666647828834053
+water_gain,verified,"onset, frontier",A+C nucleation part,245,0.8661482553834305,0.13112446241433265,0.8322832007301219
+water_gain,verified,"onset, frontier",A+C contagion part (neighbours on onset cells),245,0.7415414605610023,0.08921026406435278,0.7599123614196257
+water_loss,raw,zero history (onset),history,1390,0.6882258309447429,0.4479752556265779,0.5637107162935925
+water_loss,raw,zero history (onset),history + embeddings,1390,0.7762487898862968,0.5426774992730857,0.6617470368318408
+water_loss,raw,zero history (onset),A+C full,1390,0.7846091332738558,0.5603208694390844,0.6701194337424438
+water_loss,raw,zero history (onset),A+C nucleation part,1390,0.7938173867238663,0.5765885472231083,0.67130206521856
+water_loss,raw,zero history (onset),A+C contagion part (neighbours on onset cells),1390,0.602938440804085,0.4025604290599128,0.5087247467178252
+water_loss,raw,"onset, isolated",history,467,0.7826581205179426,0.45236589534643135,0.6063114244757843
+water_loss,raw,"onset, isolated",history + embeddings,467,0.8475949585387236,0.5352251371377265,0.6372014497961531
+water_loss,raw,"onset, isolated",A+C full,467,0.858145667763678,0.550378113731491,0.6965750181898834
+water_loss,raw,"onset, isolated",A+C nucleation part,467,0.858145667763678,0.550378113731491,0.6965750181898834
+water_loss,raw,"onset, isolated",A+C contagion part (neighbours on onset cells),467,0.5,0.29176481672551463,0.5
+water_loss,raw,"onset, frontier",history,923,0.5957790040652977,0.4524437754899403,0.5522449208739512
+water_loss,raw,"onset, frontier",history + embeddings,923,0.7139733542429876,0.5543261780583946,0.6639850929319591
+water_loss,raw,"onset, frontier",A+C full,923,0.7217955041432873,0.5753957048155139,0.6553886691804548
+water_loss,raw,"onset, frontier",A+C nucleation part,923,0.7341849661272032,0.5952889058173599,0.659861768699116
+water_loss,raw,"onset, frontier",A+C contagion part (neighbours on onset cells),923,0.5746550539393198,0.431991582670501,0.5425736195712083
+water_loss,verified,zero history (onset),history,413,0.6421779808989097,0.17411227477355684,0.5620210019949983
+water_loss,verified,zero history (onset),history + embeddings,413,0.7801327159170317,0.3102156326054806,0.6819308820832758
+water_loss,verified,zero history (onset),A+C full,413,0.8052843571697337,0.36326096255684354,0.68939055823478
+water_loss,verified,zero history (onset),A+C nucleation part,413,0.8018091255933231,0.3623857713851234,0.6838682232061366
+water_loss,verified,zero history (onset),A+C contagion part (neighbours on onset cells),413,0.6176635258320111,0.15756126080594948,0.5259212904379523
+water_loss,verified,"onset, isolated",history,138,0.6694911203002127,0.11474502552613504,0.5738517870000156
+water_loss,verified,"onset, isolated",history + embeddings,138,0.8174104261777853,0.2587350333633402,0.6626614075086016
+water_loss,verified,"onset, isolated",A+C full,138,0.8412410067643473,0.2837489036243866,0.6733233066384323
+water_loss,verified,"onset, isolated",A+C nucleation part,138,0.8412410067643473,0.2837489036243866,0.6733233066384323
+water_loss,verified,"onset, isolated",A+C contagion part (neighbours on onset cells),138,0.5,0.11378783359888228,0.5
+water_loss,verified,"onset, frontier",history,275,0.6160124533001246,0.20051376660986706,0.5491462194568023
+water_loss,verified,"onset, frontier",history + embeddings,275,0.7616272312162723,0.3486437684801772,0.6904769888534958
+water_loss,verified,"onset, frontier",A+C full,275,0.7841062681610627,0.40817047696254977,0.6870874381148732
+water_loss,verified,"onset, frontier",A+C nucleation part,275,0.7691623080116231,0.4106678929286037,0.6816080919993234
+water_loss,verified,"onset, frontier",A+C contagion part (neighbours on onset cells),275,0.6590950601909507,0.18213761570759707,0.5462938757774802
+deforestation,raw,zero history (onset),history,456,0.7020922052641687,0.08442775135846808,0.623373800982213
+deforestation,raw,zero history (onset),history + embeddings,456,0.7556380533810451,0.09843990871946212,0.6686259486878401
+deforestation,raw,zero history (onset),A+C full,456,0.707374298368359,0.07282521349911929,0.6540863181074923
+deforestation,raw,zero history (onset),A+C nucleation part,456,0.6446325089206678,0.060215460430235415,0.6327164258967914
+deforestation,raw,zero history (onset),A+C contagion part (neighbours on onset cells),456,0.6939054799109883,0.07734205194262214,0.6082968059012555
+deforestation,raw,"onset, isolated",history,134,0.5291641513030907,0.02141954030536564,0.5736430199965631
+deforestation,raw,"onset, isolated",history + embeddings,134,0.7507848927263628,0.04843587467049587,0.6681980256175167
+deforestation,raw,"onset, isolated",A+C full,134,0.7225223006839141,0.04082876539670532,0.6512779770859768
+deforestation,raw,"onset, isolated",A+C nucleation part,134,0.7225223006839141,0.04082876539670532,0.6512779770859768
+deforestation,raw,"onset, isolated",A+C contagion part (neighbours on onset cells),134,0.5,0.01471605789435277,0.5
+deforestation,raw,"onset, frontier",history,322,0.6294289682576922,0.09963103325936187,0.609230145003258
+deforestation,raw,"onset, frontier",history + embeddings,322,0.6449183751992524,0.11641272749981739,0.642255519302186
+deforestation,raw,"onset, frontier",A+C full,322,0.5989753496721467,0.09157440100643717,0.6321698867215262
+deforestation,raw,"onset, frontier",A+C nucleation part,322,0.559355112459496,0.08265671117319587,0.6136939643744465
+deforestation,raw,"onset, frontier",A+C contagion part (neighbours on onset cells),322,0.617011300245471,0.09148310161976467,0.6146894092846752
+new_buildings,raw,zero history (onset),history,2095,0.8987865331149242,0.15733847748979832,0.761942757888531
+new_buildings,raw,zero history (onset),history + embeddings,2095,0.9024868880822111,0.17148438560136967,0.7718787560576267
+new_buildings,raw,zero history (onset),A+C full,2095,0.8822915757525672,0.1493457476900059,0.7537331855976439
+new_buildings,raw,zero history (onset),A+C nucleation part,2095,0.8608586889478872,0.13344716492347936,0.7554494513908276
+new_buildings,raw,zero history (onset),A+C contagion part (neighbours on onset cells),2095,0.8576265771301832,0.13393018945479343,0.6936358771804417
+new_buildings,raw,"onset, isolated",history,97,0.866549631026127,0.033098750410295134,0.764167703106492
+new_buildings,raw,"onset, isolated",history + embeddings,97,0.8669567321203712,0.035604406102301464,0.7839701430343194
+new_buildings,raw,"onset, isolated",A+C full,97,0.817271797088303,0.016461796128374624,0.7859871197906858
+new_buildings,raw,"onset, isolated",A+C nucleation part,97,0.817271797088303,0.016461796128374624,0.7859871197906858
+new_buildings,raw,"onset, isolated",A+C contagion part (neighbours on onset cells),97,0.5,0.0020928232067014426,0.5
+new_buildings,raw,"onset, frontier",history,1998,0.8269206997966309,0.16189936080432604,0.7498587326469539
+new_buildings,raw,"onset, frontier",history + embeddings,1998,0.8343849203020525,0.17658232705317076,0.7596296881214301
+new_buildings,raw,"onset, frontier",A+C full,1998,0.8087325104434043,0.1576069884056203,0.7408257389091146
+new_buildings,raw,"onset, frontier",A+C nucleation part,1998,0.7890160528312298,0.14467600336953684,0.743657563605654
+new_buildings,raw,"onset, frontier",A+C contagion part (neighbours on onset cells),1998,0.7726631018821428,0.13893208451792066,0.6810116338974176

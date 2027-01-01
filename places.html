@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India land change: images and embeddings</title>
+<meta name="description" content="Compare Sentinel images, embeddings and land-cover maps of the same place, year by year.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="name" href="index.html">India land change</a><nav aria-label="Pages"><a href="index.html">Map</a><a href="places.html" aria-current=page>Images</a><a href="experiments.html">Experiments</a></nav></header>
+<main>
+<div class="wrap">
+<h1>See a place the way each dataset does</h1>
+<p>Choose two layers and drag across the picture to compare them. Every picture is 2.56 km wide and made from the stored files.</p>
+<div id="places">
+<div class="viewer" style="margin-top:28px">
+<div>
+<div class="swipe" id="swipe" role="slider" tabindex="0" aria-label="Divider between the two layers" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><img id="ia" alt=""><img id="ib" alt=""><div class="bar" id="bar"></div><span class="tag l" id="ta"></span><span class="tag r" id="tb"></span></div>
+<div class="years"><output id="yout" for="year"></output><input type="range" id="year" step="1" aria-label="Year"><button type="button" id="play">Play years</button></div>
+</div>
+<div>
+<h2 id="pname"></h2><p id="pwhy"></p>
+<div class="two"><label>Left<select id="a"></select></label><label>Right<select id="b"></select></label></div>
+<div id="about" style="margin-top:18px;font-size:1rem"></div>
+<div id="pshare"></div>
+<p style="margin-top:1em"><a id="pmap" target="_blank" rel="noopener">Open this place in Google Maps</a></p>
+</div>
+</div>
+<h3 id="striph"></h3><ul class="strip" id="strip"></ul>
+<div id="monthly"><h3>Sentinel-2, month by month in <span id="myear"></span></h3><ul class="strip" id="months"></ul></div>
+<h2 style="margin-top:2.2em">Choose another place</h2>
+<ul class="mosaic" id="mosaic"></ul>
+</div>
+<h2 style="margin-top:2.2em">How to read the embedding pictures</h2>
+<p>An embedding describes each pixel with 64 to 768 numbers. A picture can show only three, so the numbers are squeezed into the three directions that differ most (PCA) and shown as red, green and blue.</p>
+<p>The colours have no fixed meaning. Within one kind of embedding, the same colour means similar land in every place and year on this page. Colours cannot be compared between two kinds of embedding.</p>
+</div>
+</main>
+<footer><div class="wrap">
+<p>Contains modified Copernicus Sentinel data 2017 to 2025. The AlphaEarth Foundations Satellite Embedding dataset is produced by Google and Google DeepMind (CC BY 4.0). Esri land cover by Impact Observatory, Microsoft and Esri (CC BY 4.0). Dynamic World by Google and World Resources Institute (CC BY 4.0). Forest loss by Hansen, UMD, Google, USGS and NASA. Building data by Google Open Buildings. SIS-DP land use by NRSC/ISRO, through Bhuvan.</p>
+</div></footer>
+<script src="js/common.js"></script><script src="js/places.js"></script>
+</body>
+</html>

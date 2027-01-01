@@ -1,0 +1,253 @@
+target,block,test,question,difference,low,high
+"built-up onset, next year",160 m,new places,map model against the best simple rule,0.04091771971323166,0.006479618848712807,0.0790365555567256
+"built-up onset, next year",160 m,new places,embeddings against images,0.01989912401193239,-0.04614778930931556,0.07019832337601302
+"built-up onset, next year",160 m,new places,embeddings against the image network,0.31863940952133324,0.19032028769624573,0.41023216212623825
+"built-up onset, next year",160 m,new places,monthly added to yearly embeddings,0.015335409130724065,-0.024482287471832915,0.04914776298433234
+"built-up onset, next year",160 m,new places,yearly added to monthly embeddings,0.04214316766368087,0.011769476904276596,0.0749700594453001
+"built-up onset, next year",160 m,new places,images added to map history,0.010647099344729627,0.00179091644131133,0.023507583213834553
+"built-up onset, next year",160 m,new places,embeddings added to map history,0.005640213682026607,-0.004120237427021967,0.01652197730763594
+"built-up onset, next year",160 m,new places,scrambled embeddings added to map history,-0.00855275194142735,-0.016306954999984066,-0.003423687489849849
+"built-up onset, next year",160 m,new places,embeddings added to history and images,0.0005590005112038332,-0.007294095801536391,0.007081598961053835
+"built-up onset, next year",160 m,"new places, later year",map model against the best simple rule,0.03183932082774121,0.012085973746709625,0.051559756465152054
+"built-up onset, next year",160 m,"new places, later year",embeddings against images,0.04276211977763211,-0.01476556210660046,0.10736014177795059
+"built-up onset, next year",160 m,"new places, later year",embeddings against the image network,0.27980898280220984,0.19987358889997303,0.37584078324606035
+"built-up onset, next year",160 m,"new places, later year",monthly added to yearly embeddings,0.045197346289764906,0.018473053753746964,0.07580758670452614
+"built-up onset, next year",160 m,"new places, later year",yearly added to monthly embeddings,0.03530107403823812,-0.00025211356106845937,0.07136604959724292
+"built-up onset, next year",160 m,"new places, later year",images added to map history,0.001218306855186868,-0.008220095921875179,0.010495858506174054
+"built-up onset, next year",160 m,"new places, later year",embeddings added to map history,-0.004371408457054082,-0.024254024729692007,0.016387944968432575
+"built-up onset, next year",160 m,"new places, later year",scrambled embeddings added to map history,-0.005203033802553159,-0.011153712136962137,-0.00048291706611605596
+"built-up onset, next year",160 m,"new places, later year",embeddings added to history and images,-0.003200613141622566,-0.018078703603190215,0.013141545128930144
+"built-up onset, within 2 years",160 m,new places,map model against the best simple rule,0.04389256990297996,0.009649903229797297,0.08376985948608666
+"built-up onset, within 2 years",160 m,new places,embeddings against images,0.031466208113895666,-0.018380652516371956,0.07692271989143276
+"built-up onset, within 2 years",160 m,new places,embeddings against the image network,0.2950151039427557,0.19781956796555328,0.3803517628098266
+"built-up onset, within 2 years",160 m,new places,monthly added to yearly embeddings,0.024370705348398136,-0.009044365408287203,0.056726097739622096
+"built-up onset, within 2 years",160 m,new places,yearly added to monthly embeddings,0.029031908742005896,-0.005913124383839305,0.06298880372581868
+"built-up onset, within 2 years",160 m,new places,images added to map history,0.0034843428819886224,-0.0025790308022944574,0.009840989222524498
+"built-up onset, within 2 years",160 m,new places,embeddings added to map history,0.001985200537984344,-0.006363470118060993,0.011103958795491474
+"built-up onset, within 2 years",160 m,new places,scrambled embeddings added to map history,-0.002582010563307091,-0.005106031845741796,-0.0007422968729360434
+"built-up onset, within 2 years",160 m,new places,embeddings added to history and images,-0.0003380313803588164,-0.006576425492006585,0.005504644889453573
+building onset (Open Buildings),160 m,new places,map model against the best simple rule,-0.053516650166492874,-0.13808861769580005,0.04691900117470714
+building onset (Open Buildings),160 m,new places,embeddings against images,-0.021697086825672618,-0.10664374872526898,0.06523326846524918
+building onset (Open Buildings),160 m,new places,embeddings against the image network,0.35468955480733705,0.157092628724287,0.5208465101038149
+building onset (Open Buildings),160 m,new places,monthly added to yearly embeddings,0.06453592248808804,0.002829431939915189,0.1258038072378523
+building onset (Open Buildings),160 m,new places,yearly added to monthly embeddings,0.01988354886253474,-0.021650547054382088,0.0646984552734203
+building onset (Open Buildings),160 m,new places,images added to map history,0.0026700460918681612,-0.030247765633559735,0.02761582515378481
+building onset (Open Buildings),160 m,new places,embeddings added to map history,0.037794581425840246,-0.01513595961484156,0.09982609921081301
+building onset (Open Buildings),160 m,new places,scrambled embeddings added to map history,-0.046050000562842475,-0.11154489613611861,-0.003073313096778782
+building onset (Open Buildings),160 m,new places,embeddings added to history and images,0.059007623653053676,-0.003613554961716661,0.11912270722064398
+building onset (Open Buildings),160 m,"new places, later year",map model against the best simple rule,-0.06246150636533909,-0.13368230582054888,0.004458595819951976
+building onset (Open Buildings),160 m,"new places, later year",embeddings against images,0.024280356114308566,-0.09541997409162527,0.1316706220405794
+building onset (Open Buildings),160 m,"new places, later year",embeddings against the image network,0.3269475851622062,0.23666529004341388,0.46111580069656133
+building onset (Open Buildings),160 m,"new places, later year",monthly added to yearly embeddings,0.05681229619349548,-0.035348473811942796,0.1354948179209949
+building onset (Open Buildings),160 m,"new places, later year",yearly added to monthly embeddings,0.03140989881673173,-0.011221193604055055,0.0812865782104298
+building onset (Open Buildings),160 m,"new places, later year",images added to map history,0.024875391739345276,-0.008935174228242323,0.07908420447510249
+building onset (Open Buildings),160 m,"new places, later year",embeddings added to map history,0.04820877042600369,-0.014026800784988929,0.11679190974540582
+building onset (Open Buildings),160 m,"new places, later year",scrambled embeddings added to map history,-0.003712623190969322,-0.01980934997122645,0.021037688770168556
+building onset (Open Buildings),160 m,"new places, later year",embeddings added to history and images,0.026444616787079767,-0.017894812834869326,0.0730060713826126
+forest loss onset (Hansen),160 m,new places,map model against the best simple rule,0.00042310831572889285,-0.13578289921566158,0.09402894386201079
+forest loss onset (Hansen),160 m,new places,embeddings against images,0.027321994430574148,-0.021296404282986823,0.08135549071845588
+forest loss onset (Hansen),160 m,new places,embeddings against the image network,0.3137213126560399,0.17804830411291814,0.42101914766856363
+forest loss onset (Hansen),160 m,new places,monthly added to yearly embeddings,0.024114173228346414,-0.009956462062071575,0.07293291306576577
+forest loss onset (Hansen),160 m,new places,yearly added to monthly embeddings,0.07658110476281921,-0.006851013641130913,0.13222478019108536
+forest loss onset (Hansen),160 m,new places,images added to map history,0.011270885346648662,-0.048212155669867716,0.09553591958706603
+forest loss onset (Hansen),160 m,new places,embeddings added to map history,0.054439936623775664,-0.03855204374310971,0.15638795918404388
+forest loss onset (Hansen),160 m,new places,scrambled embeddings added to map history,-0.10629021029383523,-0.17481501497286783,-0.040669583498880404
+forest loss onset (Hansen),160 m,new places,embeddings added to history and images,0.041154035433070946,-0.009760331673770333,0.1008690125539992
+forest loss onset (Hansen),160 m,"new places, later year",map model against the best simple rule,-0.024519829795237036,-0.1081762112651608,0.13654293639899615
+forest loss onset (Hansen),160 m,"new places, later year",embeddings against images,0.06852857512283428,-0.004149928245884301,0.1742409280804147
+forest loss onset (Hansen),160 m,"new places, later year",embeddings against the image network,0.22354655946587682,0.050474661007022324,0.33970770244372445
+forest loss onset (Hansen),160 m,"new places, later year",monthly added to yearly embeddings,0.018219432494063992,-0.029532733661526984,0.07866533410774096
+forest loss onset (Hansen),160 m,"new places, later year",yearly added to monthly embeddings,0.06944542398382592,-0.06908971355708628,0.2225937334596174
+forest loss onset (Hansen),160 m,"new places, later year",images added to map history,-0.018078378823142227,-0.06093519694077808,0.03437563102291243
+forest loss onset (Hansen),160 m,"new places, later year",embeddings added to map history,-0.008698309706843488,-0.09260392799902084,0.07779424965129006
+forest loss onset (Hansen),160 m,"new places, later year",scrambled embeddings added to map history,-0.07163175588311355,-0.12445702556327454,-0.014710158908449917
+forest loss onset (Hansen),160 m,"new places, later year",embeddings added to history and images,0.012624303547499882,-0.05195114733928241,0.11004313681285582
+permanent change,160 m,new places,map model against the best simple rule,0.07925836228167893,0.06360653588959231,0.09578243597490238
+permanent change,160 m,new places,embeddings against images,0.020440485611855852,0.005866193960172075,0.037495126771871445
+permanent change,160 m,new places,embeddings against the image network,0.18560113281956625,0.15663093553137183,0.21863074257185044
+permanent change,160 m,new places,monthly added to yearly embeddings,0.0019086979743656585,-0.007278932415826131,0.010112571477539887
+permanent change,160 m,new places,yearly added to monthly embeddings,0.026254005008611747,0.015342742338579515,0.03992012856154249
+permanent change,160 m,new places,images added to map history,-0.0032611007918978974,-0.00787600823264678,0.0008573509621141543
+permanent change,160 m,new places,embeddings added to map history,-0.0008504613531475913,-0.005832417854377892,0.005874842104216038
+permanent change,160 m,new places,scrambled embeddings added to map history,-0.0030747514122055897,-0.004200959126769213,-0.001692595178841255
+permanent change,160 m,new places,embeddings added to history and images,0.0015148926307432253,-0.0036723486828375397,0.007530199265655509
+permanent change,160 m,"new places, later year",map model against the best simple rule,0.07073805319796689,0.04893654124517898,0.0950188539545808
+permanent change,160 m,"new places, later year",embeddings against images,0.024560071341489742,-0.001455781081010479,0.045038249599604445
+permanent change,160 m,"new places, later year",embeddings against the image network,0.20826270454444962,0.16715748299335426,0.2481769806467158
+permanent change,160 m,"new places, later year",monthly added to yearly embeddings,0.0027346069667809614,-0.007816054446040518,0.016163406372180267
+permanent change,160 m,"new places, later year",yearly added to monthly embeddings,0.027876758510320676,0.01317191366355332,0.043649062235627076
+permanent change,160 m,"new places, later year",images added to map history,-0.007312250022589506,-0.016286115203884146,-0.00038214249878959424
+permanent change,160 m,"new places, later year",embeddings added to map history,-0.009566043472278407,-0.020452408281576216,0.002377331349786706
+permanent change,160 m,"new places, later year",scrambled embeddings added to map history,-0.003976172997070426,-0.007707178894268399,-0.0009039245073870267
+permanent change,160 m,"new places, later year",embeddings added to history and images,-0.0033085906677663424,-0.01196676536809814,0.005819474040997802
+temporary change,160 m,new places,map model against the best simple rule,0.042849507771911766,0.033261707173142814,0.054251092954838806
+temporary change,160 m,new places,embeddings against images,0.008928470611372363,-0.004977638715846638,0.025607484691822575
+temporary change,160 m,new places,embeddings against the image network,0.18515765599640777,0.13896811135449458,0.24237472986267775
+temporary change,160 m,new places,monthly added to yearly embeddings,-0.0002810687880729912,-0.01360127976972218,0.00987050658390312
+temporary change,160 m,new places,yearly added to monthly embeddings,0.01479146141729204,0.002174990642942043,0.02983165295047207
+temporary change,160 m,new places,images added to map history,0.006640962275323625,-0.0002360751984454262,0.014580950389769353
+temporary change,160 m,new places,embeddings added to map history,0.0038281569759438527,-0.004701605134501477,0.012688493302779323
+temporary change,160 m,new places,scrambled embeddings added to map history,-0.002873499141357261,-0.004591960702922696,-0.0013957721881358016
+temporary change,160 m,new places,embeddings added to history and images,-0.002140259857388749,-0.006118544385961483,0.0021363282616546075
+temporary change,160 m,"new places, later year",map model against the best simple rule,0.027745075150256815,0.006393404180103638,0.05097249942753537
+temporary change,160 m,"new places, later year",embeddings against images,-0.02634008818832234,-0.05989826113048519,0.009971640246003194
+temporary change,160 m,"new places, later year",embeddings against the image network,0.19798490289125015,0.13534778999221275,0.27196249870129424
+temporary change,160 m,"new places, later year",monthly added to yearly embeddings,-0.008699037221787553,-0.029644939807794233,0.010677091675240773
+temporary change,160 m,"new places, later year",yearly added to monthly embeddings,0.0061449018326852345,-0.01292226190967902,0.02706348383079656
+temporary change,160 m,"new places, later year",images added to map history,-0.008495566250350195,-0.020080740630392595,0.004870584606283021
+temporary change,160 m,"new places, later year",embeddings added to map history,-0.0317933344950635,-0.05610750017117757,-0.006735317214102436
+temporary change,160 m,"new places, later year",scrambled embeddings added to map history,-0.0037880699289752906,-0.006796593067292814,-0.0011799889763115465
+temporary change,160 m,"new places, later year",embeddings added to history and images,-0.019991771452254503,-0.03367960482528992,-0.0042381282537388935
+will it last?,160 m,new places,map model against the best simple rule,0.10181013810522255,0.0754777727957604,0.13852993900352426
+will it last?,160 m,new places,embeddings against images,-0.01438075301582098,-0.03778338090612775,0.008518321625744063
+will it last?,160 m,new places,embeddings against the image network,0.013593861516971728,-0.010168248513139005,0.039483466424832296
+will it last?,160 m,new places,monthly added to yearly embeddings,-0.0006985329675170959,-0.017916702281890514,0.014666185357597344
+will it last?,160 m,new places,yearly added to monthly embeddings,-0.007916050108641826,-0.028450483101668714,0.007838449899924202
+will it last?,160 m,new places,images added to map history,-0.0006556277770592978,-0.013817645992187882,0.015338604251550024
+will it last?,160 m,new places,embeddings added to map history,-0.016740425239871515,-0.031542755665689745,0.00011028616767784499
+will it last?,160 m,new places,scrambled embeddings added to map history,-0.008462215006363571,-0.01151108556369743,-0.004975554608403493
+will it last?,160 m,new places,embeddings added to history and images,-0.01469091954707702,-0.02503578747657332,-0.005800743429525063
+will it last?,160 m,"new places, later year",map model against the best simple rule,0.06847588965109364,0.032444543483398286,0.11828460220397594
+will it last?,160 m,"new places, later year",embeddings against images,-0.014008802667800357,-0.03654991769518552,0.012718241120653492
+will it last?,160 m,"new places, later year",embeddings against the image network,0.013154417866503176,-0.0248799411715045,0.044293309750018904
+will it last?,160 m,"new places, later year",monthly added to yearly embeddings,0.0083115810115717,-0.010271101426698376,0.028446722766407296
+will it last?,160 m,"new places, later year",yearly added to monthly embeddings,-0.009415002994874744,-0.038019854381149354,0.013669005277421832
+will it last?,160 m,"new places, later year",images added to map history,-0.0026424773581599226,-0.018828687710072487,0.018267251772555733
+will it last?,160 m,"new places, later year",embeddings added to map history,-0.005159905069597626,-0.03244392269596494,0.024973925253600263
+will it last?,160 m,"new places, later year",scrambled embeddings added to map history,-0.01082196524715473,-0.01798394130982765,-0.001595984633680383
+will it last?,160 m,"new places, later year",embeddings added to history and images,0.000664993561648175,-0.013815061007750717,0.023371455623016468
+"built-up onset, next year",320 m,new places,map model against the best simple rule,0.013221109453796509,-0.05858837415064923,0.06434693904543161
+"built-up onset, next year",320 m,new places,embeddings against images,0.04579160451736619,-0.026226886344269822,0.11653860385860836
+"built-up onset, next year",320 m,new places,embeddings against the image network,0.26357553803537176,0.11697866219183331,0.39785923115062666
+"built-up onset, next year",320 m,new places,monthly added to yearly embeddings,0.05643227501953263,0.006936190245701352,0.10376753059706419
+"built-up onset, next year",320 m,new places,yearly added to monthly embeddings,-0.02137367710774918,-0.05343020999545733,0.013313970987383883
+"built-up onset, next year",320 m,new places,images added to map history,0.012232402869521986,-0.0016951401785066488,0.03614805386050247
+"built-up onset, next year",320 m,new places,embeddings added to map history,0.009978691668442341,-0.006943808976323598,0.0252259970277172
+"built-up onset, next year",320 m,new places,scrambled embeddings added to map history,-0.0013267987783224244,-0.013151951852027726,0.01566358096370517
+"built-up onset, next year",320 m,new places,embeddings added to history and images,0.004478301015697128,-0.012265986177079524,0.017880498677024736
+"built-up onset, within 2 years",320 m,new places,map model against the best simple rule,0.03360195702021007,-0.01608449383171063,0.0711464329344606
+"built-up onset, within 2 years",320 m,new places,embeddings against images,0.030397136458166663,-0.02665238729646193,0.08100418804135621
+"built-up onset, within 2 years",320 m,new places,embeddings against the image network,0.28244280915053593,0.1519970292414378,0.40829303475752754
+"built-up onset, within 2 years",320 m,new places,monthly added to yearly embeddings,0.06361848770863332,0.030767247545877126,0.09680576705643516
+"built-up onset, within 2 years",320 m,new places,yearly added to monthly embeddings,-0.020700021329920548,-0.05431713958698837,0.013003876495028027
+"built-up onset, within 2 years",320 m,new places,images added to map history,0.0007578787394016961,-0.006550288983882571,0.00824610774307296
+"built-up onset, within 2 years",320 m,new places,embeddings added to map history,0.0010251693062444112,-0.013932538363232525,0.015325747209570669
+"built-up onset, within 2 years",320 m,new places,scrambled embeddings added to map history,-0.017981789580333807,-0.02891680308686137,-0.00859306930291397
+"built-up onset, within 2 years",320 m,new places,embeddings added to history and images,-3.399456087016528e-05,-0.012736006570259062,0.010374802218093082
+permanent change,320 m,new places,map model against the best simple rule,0.05863083813838199,0.04087306864909793,0.07395611629786349
+permanent change,320 m,new places,embeddings against images,0.024061759153776285,0.00504517446867474,0.04501055699007303
+permanent change,320 m,new places,embeddings against the image network,0.19153754009638568,0.15310651491920926,0.2275875741156488
+permanent change,320 m,new places,monthly added to yearly embeddings,0.0032279155573804452,-0.007556806013673309,0.015126681484850768
+permanent change,320 m,new places,yearly added to monthly embeddings,0.025352973401487233,0.009329714654109625,0.042009769947102746
+permanent change,320 m,new places,images added to map history,-0.00756947381673001,-0.014886486657624657,-0.0016292911546398274
+permanent change,320 m,new places,embeddings added to map history,-0.005886411840435701,-0.014418217318519787,0.003508973597980265
+permanent change,320 m,new places,scrambled embeddings added to map history,-0.0051527135875421015,-0.0076232433014115,-0.0029714462221621706
+permanent change,320 m,new places,embeddings added to history and images,0.0006206514009680086,-0.007489340859785065,0.010116668144097448
+permanent change,320 m,"new places, later year",map model against the best simple rule,0.04816656114169482,0.02351017053694326,0.07618062093509398
+permanent change,320 m,"new places, later year",embeddings against images,0.03631078123325482,0.006366367431040881,0.0621243642622727
+permanent change,320 m,"new places, later year",embeddings against the image network,0.24148255682075942,0.18939611424277367,0.28802797768491795
+permanent change,320 m,"new places, later year",monthly added to yearly embeddings,0.011866628270041368,-0.0036236246026982747,0.028474162427953018
+permanent change,320 m,"new places, later year",yearly added to monthly embeddings,0.035273940854732566,0.01717486906174757,0.05275458596673515
+permanent change,320 m,"new places, later year",images added to map history,-0.010620710377016729,-0.026747663013099575,0.0013636286453033552
+permanent change,320 m,"new places, later year",embeddings added to map history,-0.008608010561701906,-0.026859104368218197,0.010092113471807503
+permanent change,320 m,"new places, later year",scrambled embeddings added to map history,-0.009079914291368674,-0.014040732112714786,-0.004773704991681002
+permanent change,320 m,"new places, later year",embeddings added to history and images,0.0005928793984353309,-0.013666375236717956,0.01705322655219847
+temporary change,320 m,new places,map model against the best simple rule,0.039229159779018974,0.02771604354204217,0.05210146852657355
+temporary change,320 m,new places,embeddings against images,0.0061291134855301355,-0.014327340201826456,0.028392630900680154
+temporary change,320 m,new places,embeddings against the image network,0.18960674536170363,0.1302996814397402,0.25945432554428055
+temporary change,320 m,new places,monthly added to yearly embeddings,-0.017117184761147763,-0.04583941598517775,-0.0013096287876248592
+temporary change,320 m,new places,yearly added to monthly embeddings,0.020939036710980963,0.006048112815456569,0.03748632731780638
+temporary change,320 m,new places,images added to map history,0.003870896072657559,-0.005841818988452924,0.015356604548554717
+temporary change,320 m,new places,embeddings added to map history,0.0008855554650477604,-0.010532770788727544,0.016047660461245925
+temporary change,320 m,new places,scrambled embeddings added to map history,-0.0027252941824302823,-0.005041820380611492,-0.0008326625973793409
+temporary change,320 m,new places,embeddings added to history and images,-0.0022269939999007837,-0.009595324830629151,0.0047383735215354265
+temporary change,320 m,"new places, later year",map model against the best simple rule,0.017448198668084003,-0.006446456433830528,0.038456938394945704
+temporary change,320 m,"new places, later year",embeddings against images,-0.05068963575972529,-0.08812712486631,-0.01761296782806024
+temporary change,320 m,"new places, later year",embeddings against the image network,0.17765580138490117,0.1134561905103445,0.2649109570297454
+temporary change,320 m,"new places, later year",monthly added to yearly embeddings,-0.023616340641982148,-0.053295471798042,0.002082019394043224
+temporary change,320 m,"new places, later year",yearly added to monthly embeddings,-0.012167724715287265,-0.0399728865807875,0.01891881370862487
+temporary change,320 m,"new places, later year",images added to map history,-0.005220037685738088,-0.01814627805580345,0.013633510881846491
+temporary change,320 m,"new places, later year",embeddings added to map history,-0.05479400339767726,-0.09360763537258242,-0.018054559836839956
+temporary change,320 m,"new places, later year",scrambled embeddings added to map history,-0.009671624096353582,-0.016891746198694248,-0.0036268849007964686
+temporary change,320 m,"new places, later year",embeddings added to history and images,-0.043310947077699447,-0.06995366759741305,-0.0190240529764668
+will it last?,320 m,new places,map model against the best simple rule,0.10092574095952134,0.061815524137674806,0.13608852173074168
+will it last?,320 m,new places,embeddings against images,-0.014757934755297186,-0.03997074944035903,0.00957583120845994
+will it last?,320 m,new places,embeddings against the image network,-0.008766323790974306,-0.04219285921862016,0.02180318451777505
+will it last?,320 m,new places,monthly added to yearly embeddings,-0.004660177987390934,-0.021394011070274756,0.012155622014625268
+will it last?,320 m,new places,yearly added to monthly embeddings,-0.014089974826650309,-0.03808708171046429,0.013391408124830728
+will it last?,320 m,new places,images added to map history,-0.0074266973803381875,-0.028725044485229417,0.01486240506815309
+will it last?,320 m,new places,embeddings added to map history,-0.022301030916036302,-0.0423866129290828,-0.0032781067457384985
+will it last?,320 m,new places,scrambled embeddings added to map history,-0.015013556881417922,-0.024074839112982464,-0.00714001253696946
+will it last?,320 m,new places,embeddings added to history and images,-0.019527553607165626,-0.03394092693689353,-0.006511254903231505
+will it last?,320 m,"new places, later year",map model against the best simple rule,0.06824315145435267,0.009590744996871643,0.12379420614463119
+will it last?,320 m,"new places, later year",embeddings against images,0.0012141375508775143,-0.031008206356281896,0.03533663450017372
+will it last?,320 m,"new places, later year",embeddings against the image network,-0.002575878698580447,-0.03464146655947929,0.04516477213539803
+will it last?,320 m,"new places, later year",monthly added to yearly embeddings,0.024744502092574838,-0.003760906901761737,0.06112745664772331
+will it last?,320 m,"new places, later year",yearly added to monthly embeddings,-0.01145430035895112,-0.039109085874415556,0.014844010957733359
+will it last?,320 m,"new places, later year",images added to map history,-0.0329267050174773,-0.056575448621385915,-0.0036957973323375635
+will it last?,320 m,"new places, later year",embeddings added to map history,-0.019507839971576568,-0.0458781394083933,0.015612636639285688
+will it last?,320 m,"new places, later year",scrambled embeddings added to map history,-0.031033982789159364,-0.04699595183530002,-0.01791816373418668
+will it last?,320 m,"new places, later year",embeddings added to history and images,-0.0020925748859664806,-0.0226068070387605,0.026045742379970403
+"built-up onset, within 2 years",640 m,new places,map model against the best simple rule,-0.005384957721406236,-0.09634687743807246,0.05492762992467967
+"built-up onset, within 2 years",640 m,new places,embeddings against images,0.15784008307372793,-0.08200825996314232,0.30413211714311517
+"built-up onset, within 2 years",640 m,new places,embeddings against the image network,0.14423676012461062,-0.11310686018943517,0.3217162404224999
+"built-up onset, within 2 years",640 m,new places,monthly added to yearly embeddings,0.058611481975967994,-0.09968577268174092,0.18792293243063493
+"built-up onset, within 2 years",640 m,new places,yearly added to monthly embeddings,0.019730010384216068,-0.08714866338094006,0.10813657434683945
+"built-up onset, within 2 years",640 m,new places,images added to map history,-0.02696929238985324,-0.059421203437956024,-0.001764177855299716
+"built-up onset, within 2 years",640 m,new places,embeddings added to map history,-0.04336151906245367,-0.1394205363304743,0.008928941292699128
+"built-up onset, within 2 years",640 m,new places,scrambled embeddings added to map history,-0.05472481827622022,-0.0940010656981646,-0.009467012044425368
+"built-up onset, within 2 years",640 m,new places,embeddings added to history and images,-0.029016466399643948,-0.12636678059287795,0.01263103810945295
+permanent change,640 m,new places,map model against the best simple rule,0.04782422109690154,0.0324324256169375,0.06408586002909492
+permanent change,640 m,new places,embeddings against images,0.025803793665779673,0.0056857616792358266,0.05200801590427789
+permanent change,640 m,new places,embeddings against the image network,0.21041257600866214,0.16019765407089442,0.2580318601853252
+permanent change,640 m,new places,monthly added to yearly embeddings,-0.000845883152981286,-0.018103923361177145,0.013796746154282755
+permanent change,640 m,new places,yearly added to monthly embeddings,0.027927876775185934,0.008596777827058736,0.04837542637397944
+permanent change,640 m,new places,images added to map history,-0.012426005030931608,-0.022648925432920162,-0.002896148438546431
+permanent change,640 m,new places,embeddings added to map history,-0.0032451489802789446,-0.014908660838781168,0.011868640566551826
+permanent change,640 m,new places,scrambled embeddings added to map history,-0.009769514666948309,-0.0163366978096769,-0.0031259558462348592
+permanent change,640 m,new places,embeddings added to history and images,0.0060925770650257505,-0.004785190019155619,0.019543699423404635
+permanent change,640 m,"new places, later year",map model against the best simple rule,0.0055305258715915295,-0.030185477227569986,0.03860408994435599
+permanent change,640 m,"new places, later year",embeddings against images,0.049171538146479454,0.010330439970356885,0.08480758896353867
+permanent change,640 m,"new places, later year",embeddings against the image network,0.2778245274354296,0.20247496062698997,0.33626497699549246
+permanent change,640 m,"new places, later year",monthly added to yearly embeddings,0.005210311402365608,-0.016120643366237315,0.026684562063958646
+permanent change,640 m,"new places, later year",yearly added to monthly embeddings,0.04179171165804074,0.016521787700742786,0.06852573316838613
+permanent change,640 m,"new places, later year",images added to map history,-0.0037805165630313553,-0.02205155458334964,0.012504562418339905
+permanent change,640 m,"new places, later year",embeddings added to map history,0.00995643593848905,-0.011921754742208265,0.032394694826304256
+permanent change,640 m,"new places, later year",scrambled embeddings added to map history,-0.008360328157773877,-0.022469768804336505,0.005001519234237425
+permanent change,640 m,"new places, later year",embeddings added to history and images,0.01342666716312313,-0.0034418021707463414,0.030173234150088487
+temporary change,640 m,new places,map model against the best simple rule,0.030276968857588016,0.014894469257103549,0.04989615416420673
+temporary change,640 m,new places,embeddings against images,-0.0038147863841471175,-0.03444166319481698,0.02317897451712045
+temporary change,640 m,new places,embeddings against the image network,0.20596868023486437,0.13118010378565417,0.2995381238181202
+temporary change,640 m,new places,monthly added to yearly embeddings,-0.014579855653438334,-0.052884449663864116,0.00924363493048622
+temporary change,640 m,new places,yearly added to monthly embeddings,0.030551121725227004,0.005552138496629034,0.056184142782689635
+temporary change,640 m,new places,images added to map history,0.007389604394027471,-0.005848747257868853,0.022156980577567955
+temporary change,640 m,new places,embeddings added to map history,0.0008590123186021925,-0.014434078477049108,0.01889883885457462
+temporary change,640 m,new places,scrambled embeddings added to map history,-0.009202059463418455,-0.015712319973028542,-0.0015584141210211546
+temporary change,640 m,new places,embeddings added to history and images,-0.004972997634839271,-0.014050236065972024,0.0031466151520577637
+temporary change,640 m,"new places, later year",map model against the best simple rule,0.02500481974166191,-0.0010989041396780167,0.05491425253443764
+temporary change,640 m,"new places, later year",embeddings against images,-0.020539329091960656,-0.061800298418587786,0.029227345658579526
+temporary change,640 m,"new places, later year",embeddings against the image network,0.18851214574898784,0.08987001029844414,0.3032937768775132
+temporary change,640 m,"new places, later year",monthly added to yearly embeddings,-0.02829429342587242,-0.06358606768067676,0.00047843319566725833
+temporary change,640 m,"new places, later year",yearly added to monthly embeddings,0.010335935993830647,-0.028603306007588897,0.04651944067914432
+temporary change,640 m,"new places, later year",images added to map history,-0.01061548101021792,-0.029282504750331662,0.010080519637854451
+temporary change,640 m,"new places, later year",embeddings added to map history,-0.04597310584152692,-0.072857046005945,-0.017550677069311897
+temporary change,640 m,"new places, later year",scrambled embeddings added to map history,-0.04035810680547525,-0.05686472858639162,-0.027524395511608162
+temporary change,640 m,"new places, later year",embeddings added to history and images,-0.03411654135338338,-0.052155388937519316,-0.015995225835343144
+will it last?,640 m,new places,map model against the best simple rule,0.05911382589794534,0.025040871154036266,0.10338935200922494
+will it last?,640 m,new places,embeddings against images,-0.00851701222588297,-0.04102573522521609,0.026036849144309336
+will it last?,640 m,new places,embeddings against the image network,-0.01205227296790623,-0.04998248728770174,0.02605973422390523
+will it last?,640 m,new places,monthly added to yearly embeddings,-0.01088527101849135,-0.03985853660468003,0.017464583282527285
+will it last?,640 m,new places,yearly added to monthly embeddings,-0.011385859579848168,-0.03377871747058,0.013423547936930572
+will it last?,640 m,new places,images added to map history,-0.01764671993821665,-0.03830512856503513,0.003046715764380552
+will it last?,640 m,new places,embeddings added to map history,-0.04069403528876869,-0.06724700348074183,-0.011181299233918647
+will it last?,640 m,new places,scrambled embeddings added to map history,-0.025990122134266658,-0.04090951573193,-0.009802794815949529
+will it last?,640 m,new places,embeddings added to history and images,-0.03456785894457559,-0.05613250561996795,-0.01036570670875963
+will it last?,640 m,"new places, later year",map model against the best simple rule,0.05736562277118584,-0.033925950430731294,0.12941489581607282
+will it last?,640 m,"new places, later year",embeddings against images,0.015212669389872313,-0.039478028818498774,0.07821646550606794
+will it last?,640 m,"new places, later year",embeddings against the image network,0.029776956493548612,-0.052714329834150156,0.10222673199353195
+will it last?,640 m,"new places, later year",monthly added to yearly embeddings,0.027702133177721633,-0.02572539510135472,0.08183334194775695
+will it last?,640 m,"new places, later year",yearly added to monthly embeddings,0.014231991182000914,-0.017814388795895274,0.04897325739517137
+will it last?,640 m,"new places, later year",images added to map history,-0.02843966802826947,-0.07595099362044001,0.01646703905850254
+will it last?,640 m,"new places, later year",embeddings added to map history,-0.030076833300914263,-0.10016468432090421,0.024921032785466878
+will it last?,640 m,"new places, later year",scrambled embeddings added to map history,-0.050719704337677474,-0.07709759027287438,-0.015522164868746705
+will it last?,640 m,"new places, later year",embeddings added to history and images,0.005624716332749746,-0.03827584431994266,0.055493783187557176

@@ -1,0 +1,65 @@
+from_class,to_class,a,k,threshold,n_stable
+water,water,0,0,0.74355906,6759
+water,trees,0,1,0.09674366,6759
+water,grass,0,2,0.13005725,6759
+water,flooded veg.,0,3,0.0,6759
+water,crops,0,4,0.17469576,6759
+water,built,0,5,0.12876168,6759
+water,bare,0,6,0.4164805,6759
+water,snow,0,7,0.0,6759
+trees,water,1,0,0.12732297,46336
+trees,trees,1,1,0.48628038,46336
+trees,grass,1,2,0.20039394,46336
+trees,flooded veg.,1,3,0.0,46336
+trees,crops,1,4,0.20095143,46336
+trees,built,1,5,0.15985803,46336
+trees,bare,1,6,0.16801612,46336
+trees,snow,1,7,0.0,46336
+grass,water,2,0,0.1289595,8235
+grass,trees,2,1,0.16967759,8235
+grass,grass,2,2,0.5076551,8235
+grass,flooded veg.,2,3,0.0,8235
+grass,crops,2,4,0.2334802,8235
+grass,built,2,5,0.19144541,8235
+grass,bare,2,6,0.17989944,8235
+grass,snow,2,7,0.0,8235
+flooded veg.,water,3,0,0.14568982,0
+flooded veg.,trees,3,1,0.15577233,0
+flooded veg.,grass,3,2,0.22288643,0
+flooded veg.,flooded veg.,3,3,0.0,0
+flooded veg.,crops,3,4,0.2063341,0
+flooded veg.,built,3,5,0.17899424,0
+flooded veg.,bare,3,6,0.18451168,0
+flooded veg.,snow,3,7,0.0,0
+crops,water,4,0,0.17536223,10801
+crops,trees,4,1,0.20400396,10801
+crops,grass,4,2,0.39056486,10801
+crops,flooded veg.,4,3,0.0,10801
+crops,crops,4,4,0.7057648,10801
+crops,built,4,5,0.271618,10801
+crops,bare,4,6,0.18288161,10801
+crops,snow,4,7,0.0,10801
+built,water,5,0,0.13067646,12604
+built,trees,5,1,0.15733105,12604
+built,grass,5,2,0.261346,12604
+built,flooded veg.,5,3,0.0,12604
+built,crops,5,4,0.2578426,12604
+built,built,5,5,0.48054808,12604
+built,bare,5,6,0.1788953,12604
+built,snow,5,7,0.0,12604
+bare,water,6,0,0.21801247,10665
+bare,trees,6,1,0.0902576,10665
+bare,grass,6,2,0.16759658,10665
+bare,flooded veg.,6,3,0.0,10665
+bare,crops,6,4,0.1666329,10665
+bare,built,6,5,0.16934529,10665
+bare,bare,6,6,0.49635234,10665
+bare,snow,6,7,0.0,10665
+snow,water,7,0,0.14568982,0
+snow,trees,7,1,0.15577233,0
+snow,grass,7,2,0.22288643,0
+snow,flooded veg.,7,3,0.0,0
+snow,crops,7,4,0.2063341,0
+snow,built,7,5,0.17899424,0
+snow,bare,7,6,0.18451168,0
+snow,snow,7,7,0.0,0

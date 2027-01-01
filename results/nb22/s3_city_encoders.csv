@@ -1,0 +1,3 @@
+encoder,"built classifier, same city","built classifier, other city","growth direction, city averages","growth direction, single cells",new built vs unchanged AUC (size),cities with growth
+AlphaEarth,0.9193513181969803,0.8764182660854176,0.7673983,0.097151175,0.6050672938743671,8
+TESSERA,0.9216802276821339,0.8621091947042316,0.56563675,0.035478625,0.5557438315413287,8

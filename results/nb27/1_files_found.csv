@@ -1,0 +1,17 @@
+source,datasets,files,places,empty_files,GB,folder
+chip files,"AlphaEarth, Open Buildings, Hansen",1396,1396,0,65.42,change5/chips_noee
+esri main,Esri,1396,1396,0,65.42,change5/chips_noee
+tessera,TESSERA,4025,685,0,27.52,change5/changecast_india/tessera
+presto,Presto,535,535,0,1.48,change5/changecast_india/monthly_emb/presto
+prithvi,Prithvi,536,536,0,1.48,change5/changecast_india/monthly_emb/prithvi
+olmoearth,OlmoEarth,536,536,0,1.48,change5/changecast_india/monthly_emb/olmoearth
+dynamic,Dynamic World,4815,535,0,1.12,change5/changecast_india/dynamic_world
+esri extra,Esri extra,5271,753,0,0.01,change5/changecast_india/extra/esri
+esri nb23,Esri nb23,116,116,0,0.0,change5/changecast_india/results/nb23_block_forecasts/cache/chip_esri_v1
+land ae,Landscape AlphaEarth,6165,685,0,0.64,change5/changecast_india/landscape_blocks/ae
+land lab,Landscape labels,6850,685,0,0.18,change5/changecast_india/landscape_blocks/lab
+city ae,City AlphaEarth,16,8,0,0.22,change5/changecast_india/results/nb22_change_vectors/cache/city
+city esri,City Esri,16,8,0,0.0,change5/changecast_india/results/nb22_change_vectors/cache/city
+city tessera,City TESSERA,16,8,0,0.15,change5/changecast_india/results/nb22_change_vectors/cache/city
+tile ae,Tile AlphaEarth,576,144,0,0.28,change5/changecast_india/results/nb25_change_detector/cache/tiles/alphaearth
+tile tessera,Tile TESSERA,576,144,0,0.54,change5/changecast_india/results/nb25_change_detector/cache/tiles/tessera

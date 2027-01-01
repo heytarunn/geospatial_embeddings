@@ -1,0 +1,57 @@
+target,cutoff_month,features,d_pr_auc,lo,hi
+any class gains >= 10 % (confirmed),3,AlphaEarth Y-2 + mean prithvi months,0.0,0.0,0.0
+any class gains >= 10 % (confirmed),3,AlphaEarth Y-2 + phenology (decoder),0.0,0.0,0.0
+any class gains >= 10 % (confirmed),3,AlphaEarth Y-2 + phenology (Dynamic World),-4.967215816761503e-05,-0.00020548383664652263,9.017072116449478e-05
+tree loss >= 10 %,3,AlphaEarth Y-2 + mean prithvi months,-0.010279231736507466,-0.025661924035024753,-0.0021261583497429308
+tree loss >= 10 %,3,AlphaEarth Y-2 + phenology (decoder),-0.0023236424483039572,-0.01494437516994356,0.0126626873749597
+tree loss >= 10 %,3,AlphaEarth Y-2 + phenology (Dynamic World),-0.0036529204863917017,-0.01676876261893277,0.007351537124418298
+built gain >= 10 %,3,AlphaEarth Y-2 + mean prithvi months,0.0027623690056471292,-0.00023700890192729688,0.007484191981708657
+built gain >= 10 %,3,AlphaEarth Y-2 + phenology (decoder),-0.0022776529803407476,-0.00646845672334437,0.001669887266477621
+built gain >= 10 %,3,AlphaEarth Y-2 + phenology (Dynamic World),-0.002026730383123985,-0.006236484356022039,0.002758983785835065
+majority class flips (confirmed),3,AlphaEarth Y-2 + mean prithvi months,-0.00017555739936240492,-0.0012505664728698672,0.0004871564716364633
+majority class flips (confirmed),3,AlphaEarth Y-2 + phenology (decoder),6.036367995637974e-05,-0.0009252442728277866,0.0005735063732724685
+majority class flips (confirmed),3,AlphaEarth Y-2 + phenology (Dynamic World),-0.000211350901156572,-0.0024558690173450853,0.0002856986749278132
+any class gains >= 10 % (confirmed),6,AlphaEarth Y-2 + mean prithvi months,-0.0008639781622410622,-0.0018097444195637239,-7.122191615740724e-05
+any class gains >= 10 % (confirmed),6,AlphaEarth Y-2 + phenology (decoder),-0.001571557517229455,-0.0032439263208063913,-0.00010429108229553547
+any class gains >= 10 % (confirmed),6,AlphaEarth Y-2 + phenology (Dynamic World),0.003670294828662827,0.0016546600373945192,0.007112169570478873
+tree loss >= 10 %,6,AlphaEarth Y-2 + mean prithvi months,-0.004673514949507081,-0.02356986555039052,0.011288976397406484
+tree loss >= 10 %,6,AlphaEarth Y-2 + phenology (decoder),-0.0003207786835930024,-0.016315799133518223,0.008275930469244802
+tree loss >= 10 %,6,AlphaEarth Y-2 + phenology (Dynamic World),-0.006687053348032629,-0.015377471008360608,0.0011711960180223004
+built gain >= 10 %,6,AlphaEarth Y-2 + mean prithvi months,0.003099893874935915,-0.0012203684481435879,0.010997883419529463
+built gain >= 10 %,6,AlphaEarth Y-2 + phenology (decoder),-0.001806640609619107,-0.005875480935671509,0.0043588632169906626
+built gain >= 10 %,6,AlphaEarth Y-2 + phenology (Dynamic World),-0.00036198487119899064,-0.005099548024971046,0.0027015994226790435
+majority class flips (confirmed),6,AlphaEarth Y-2 + mean prithvi months,0.003906632934251423,-9.283005944696119e-05,0.028820983999454382
+majority class flips (confirmed),6,AlphaEarth Y-2 + phenology (decoder),2.572665510666705e-06,-0.0019639470069940566,0.0014797564173309997
+majority class flips (confirmed),6,AlphaEarth Y-2 + phenology (Dynamic World),0.0004397673895082674,-0.0009217779719490827,0.00258408411645091
+any class gains >= 10 % (confirmed),9,AlphaEarth Y-2 + mean prithvi months,-0.0010602495593138722,-0.0020604404995828852,-0.00026748069274055877
+any class gains >= 10 % (confirmed),9,AlphaEarth Y-2 + phenology (decoder),7.662415809904337e-05,-0.00047827765158747797,0.0006749608717624798
+any class gains >= 10 % (confirmed),9,AlphaEarth Y-2 + phenology (Dynamic World),0.0012540548504455466,-0.00044140822350970295,0.0035327514431552094
+tree loss >= 10 %,9,AlphaEarth Y-2 + mean prithvi months,-0.00737861289216403,-0.022669239858158146,0.004877193346109882
+tree loss >= 10 %,9,AlphaEarth Y-2 + phenology (decoder),-0.006541134313435865,-0.022236700528596887,0.0036154197181750137
+tree loss >= 10 %,9,AlphaEarth Y-2 + phenology (Dynamic World),-0.000574962020362696,-0.01454055219933448,0.010071904921018497
+built gain >= 10 %,9,AlphaEarth Y-2 + mean prithvi months,0.0002749792742950015,-0.004044945398149869,0.003382327901640045
+built gain >= 10 %,9,AlphaEarth Y-2 + phenology (decoder),-0.002399942957379976,-0.0063368327487186545,0.0002788166353030174
+built gain >= 10 %,9,AlphaEarth Y-2 + phenology (Dynamic World),-0.0002308565774740562,-0.0037368159364616384,0.0023460307602553155
+majority class flips (confirmed),9,AlphaEarth Y-2 + mean prithvi months,0.00015328490281398335,-0.0008912384662698764,0.0010925693903663612
+majority class flips (confirmed),9,AlphaEarth Y-2 + phenology (decoder),-0.0003041602478089315,-0.0028975619469306523,0.00022226448001089685
+majority class flips (confirmed),9,AlphaEarth Y-2 + phenology (Dynamic World),0.0002519520223000851,-0.0027132241046822726,0.0015036789230452822
+any class gains >= 10 % (confirmed),12,AlphaEarth Y-2 + mean prithvi months,-0.00023396688418332937,-0.0013485789456067474,0.000720892601075278
+any class gains >= 10 % (confirmed),12,AlphaEarth Y-2 + phenology (decoder),0.003060078287167596,7.97930040403263e-05,0.008947551051021702
+any class gains >= 10 % (confirmed),12,AlphaEarth Y-2 + phenology (Dynamic World),0.005488378862055755,0.002688103247375226,0.00982330071438687
+any class gains >= 10 % (confirmed),12,AlphaEarth Y-1 + change + subspace (end of Y-1),0.0034773512621572647,0.00040507292355072225,0.008095401411011153
+any class gains >= 10 % (confirmed),12,end of Y-1 + phenology (decoder),0.0056310643660435825,0.001643461289479662,0.011861639873140954
+tree loss >= 10 %,12,AlphaEarth Y-2 + mean prithvi months,0.004744203819506139,-0.00754319020790647,0.01908882303115884
+tree loss >= 10 %,12,AlphaEarth Y-2 + phenology (decoder),0.014559594327726175,-0.00550756399873174,0.031327742338482956
+tree loss >= 10 %,12,AlphaEarth Y-2 + phenology (Dynamic World),0.006109261288992994,-0.011953468320656094,0.022569786808779104
+tree loss >= 10 %,12,AlphaEarth Y-1 + change + subspace (end of Y-1),0.045212374217395615,-0.00481894386672994,0.10430389548072856
+tree loss >= 10 %,12,end of Y-1 + phenology (decoder),0.02360710621227151,-0.012401890221173736,0.07379390293144546
+built gain >= 10 %,12,AlphaEarth Y-2 + mean prithvi months,-0.003003951518334321,-0.008104722868215595,0.0006187295481438537
+built gain >= 10 %,12,AlphaEarth Y-2 + phenology (decoder),0.002234284660686651,-0.002951124569973557,0.009062984240019823
+built gain >= 10 %,12,AlphaEarth Y-2 + phenology (Dynamic World),0.01681251861618698,0.004971623485096424,0.03741052681578366
+built gain >= 10 %,12,AlphaEarth Y-1 + change + subspace (end of Y-1),-0.0024489700366626364,-0.009925418074901191,0.009910207912891015
+built gain >= 10 %,12,end of Y-1 + phenology (decoder),-0.006433184839360015,-0.013243041705607332,-0.0007161491031441251
+majority class flips (confirmed),12,AlphaEarth Y-2 + mean prithvi months,0.0069112161957921164,-8.871848030725683e-05,0.05073654111054439
+majority class flips (confirmed),12,AlphaEarth Y-2 + phenology (decoder),0.002751018260513929,-0.0010042176060172348,0.02559370398582719
+majority class flips (confirmed),12,AlphaEarth Y-2 + phenology (Dynamic World),0.04445311407419679,-0.0010962528305442376,0.1590725305305257
+majority class flips (confirmed),12,AlphaEarth Y-1 + change + subspace (end of Y-1),0.00035693201054680466,-0.002305574704493067,0.002420359913634222
+majority class flips (confirmed),12,end of Y-1 + phenology (decoder),0.003497051108681222,-0.000358782197645943,0.027946573858398622

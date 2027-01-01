@@ -1,0 +1,97 @@
+scenario,regime,seed,method,rank_of_true,top1,driver_learned,true_hide_loss
+recent x own cell,structured group dropout,0,attention,2,False,True,0.1338735818862915
+recent x own cell,structured group dropout,0,value_norm,2,False,True,0.1338735818862915
+recent x own cell,structured group dropout,0,grad_x_input,2,False,True,0.1338735818862915
+recent x own cell,structured group dropout,0,hide_loss,1,True,True,0.1338735818862915
+recent x own cell,random token dropout only,0,attention,2,False,True,0.13956409692764282
+recent x own cell,random token dropout only,0,value_norm,2,False,True,0.13956409692764282
+recent x own cell,random token dropout only,0,grad_x_input,2,False,True,0.13956409692764282
+recent x own cell,random token dropout only,0,hide_loss,1,True,True,0.13956409692764282
+recent x own cell,structured group dropout,1,attention,2,False,True,0.13519740104675293
+recent x own cell,structured group dropout,1,value_norm,2,False,True,0.13519740104675293
+recent x own cell,structured group dropout,1,grad_x_input,2,False,True,0.13519740104675293
+recent x own cell,structured group dropout,1,hide_loss,1,True,True,0.13519740104675293
+recent x own cell,random token dropout only,1,attention,2,False,True,0.14175420999526978
+recent x own cell,random token dropout only,1,value_norm,2,False,True,0.14175420999526978
+recent x own cell,random token dropout only,1,grad_x_input,2,False,True,0.14175420999526978
+recent x own cell,random token dropout only,1,hide_loss,1,True,True,0.14175420999526978
+recent x own cell,structured group dropout,2,attention,2,False,True,0.14110112190246582
+recent x own cell,structured group dropout,2,value_norm,1,True,True,0.14110112190246582
+recent x own cell,structured group dropout,2,grad_x_input,1,True,True,0.14110112190246582
+recent x own cell,structured group dropout,2,hide_loss,1,True,True,0.14110112190246582
+recent x own cell,random token dropout only,2,attention,2,False,True,0.14161694049835205
+recent x own cell,random token dropout only,2,value_norm,2,False,True,0.14161694049835205
+recent x own cell,random token dropout only,2,grad_x_input,1,True,True,0.14161694049835205
+recent x own cell,random token dropout only,2,hide_loss,1,True,True,0.14161694049835205
+recent x 160 m neighbours,structured group dropout,0,attention,2,False,False,0.012441515922546387
+recent x 160 m neighbours,structured group dropout,0,value_norm,2,False,False,0.012441515922546387
+recent x 160 m neighbours,structured group dropout,0,grad_x_input,2,False,False,0.012441515922546387
+recent x 160 m neighbours,structured group dropout,0,hide_loss,2,False,False,0.012441515922546387
+recent x 160 m neighbours,random token dropout only,0,attention,7,False,False,-9.119510650634766e-06
+recent x 160 m neighbours,random token dropout only,0,value_norm,6,False,False,-9.119510650634766e-06
+recent x 160 m neighbours,random token dropout only,0,grad_x_input,6,False,False,-9.119510650634766e-06
+recent x 160 m neighbours,random token dropout only,0,hide_loss,6,False,False,-9.119510650634766e-06
+recent x 160 m neighbours,structured group dropout,1,attention,2,False,False,0.021424949169158936
+recent x 160 m neighbours,structured group dropout,1,value_norm,2,False,False,0.021424949169158936
+recent x 160 m neighbours,structured group dropout,1,grad_x_input,2,False,False,0.021424949169158936
+recent x 160 m neighbours,structured group dropout,1,hide_loss,2,False,False,0.021424949169158936
+recent x 160 m neighbours,random token dropout only,1,attention,2,False,False,0.0233767032623291
+recent x 160 m neighbours,random token dropout only,1,value_norm,2,False,False,0.0233767032623291
+recent x 160 m neighbours,random token dropout only,1,grad_x_input,1,True,False,0.0233767032623291
+recent x 160 m neighbours,random token dropout only,1,hide_loss,2,False,False,0.0233767032623291
+recent x 160 m neighbours,structured group dropout,2,attention,2,False,False,0.019732952117919922
+recent x 160 m neighbours,structured group dropout,2,value_norm,2,False,False,0.019732952117919922
+recent x 160 m neighbours,structured group dropout,2,grad_x_input,1,True,False,0.019732952117919922
+recent x 160 m neighbours,structured group dropout,2,hide_loss,2,False,False,0.019732952117919922
+recent x 160 m neighbours,random token dropout only,2,attention,5,False,False,0.0005235671997070312
+recent x 160 m neighbours,random token dropout only,2,value_norm,5,False,False,0.0005235671997070312
+recent x 160 m neighbours,random token dropout only,2,grad_x_input,5,False,False,0.0005235671997070312
+recent x 160 m neighbours,random token dropout only,2,hide_loss,5,False,False,0.0005235671997070312
+recent x 640 m blocks,structured group dropout,0,attention,9,False,False,-3.159046173095703e-06
+recent x 640 m blocks,structured group dropout,0,value_norm,8,False,False,-3.159046173095703e-06
+recent x 640 m blocks,structured group dropout,0,grad_x_input,8,False,False,-3.159046173095703e-06
+recent x 640 m blocks,structured group dropout,0,hide_loss,4,False,False,-3.159046173095703e-06
+recent x 640 m blocks,random token dropout only,0,attention,9,False,False,-3.039836883544922e-06
+recent x 640 m blocks,random token dropout only,0,value_norm,9,False,False,-3.039836883544922e-06
+recent x 640 m blocks,random token dropout only,0,grad_x_input,9,False,False,-3.039836883544922e-06
+recent x 640 m blocks,random token dropout only,0,hide_loss,4,False,False,-3.039836883544922e-06
+recent x 640 m blocks,structured group dropout,1,attention,5,False,False,0.0025038719177246094
+recent x 640 m blocks,structured group dropout,1,value_norm,5,False,False,0.0025038719177246094
+recent x 640 m blocks,structured group dropout,1,grad_x_input,5,False,False,0.0025038719177246094
+recent x 640 m blocks,structured group dropout,1,hide_loss,6,False,False,0.0025038719177246094
+recent x 640 m blocks,random token dropout only,1,attention,5,False,False,0.003118276596069336
+recent x 640 m blocks,random token dropout only,1,value_norm,5,False,False,0.003118276596069336
+recent x 640 m blocks,random token dropout only,1,grad_x_input,5,False,False,0.003118276596069336
+recent x 640 m blocks,random token dropout only,1,hide_loss,6,False,False,0.003118276596069336
+recent x 640 m blocks,structured group dropout,2,attention,5,False,False,0.0033870339393615723
+recent x 640 m blocks,structured group dropout,2,value_norm,5,False,False,0.0033870339393615723
+recent x 640 m blocks,structured group dropout,2,grad_x_input,4,False,False,0.0033870339393615723
+recent x 640 m blocks,structured group dropout,2,hide_loss,6,False,False,0.0033870339393615723
+recent x 640 m blocks,random token dropout only,2,attention,5,False,False,0.004982590675354004
+recent x 640 m blocks,random token dropout only,2,value_norm,5,False,False,0.004982590675354004
+recent x 640 m blocks,random token dropout only,2,grad_x_input,4,False,False,0.004982590675354004
+recent x 640 m blocks,random token dropout only,2,hide_loss,5,False,False,0.004982590675354004
+same season x own cell,structured group dropout,0,attention,2,False,True,0.11053967475891113
+same season x own cell,structured group dropout,0,value_norm,2,False,True,0.11053967475891113
+same season x own cell,structured group dropout,0,grad_x_input,2,False,True,0.11053967475891113
+same season x own cell,structured group dropout,0,hide_loss,1,True,True,0.11053967475891113
+same season x own cell,random token dropout only,0,attention,2,False,True,0.11354225873947144
+same season x own cell,random token dropout only,0,value_norm,2,False,True,0.11354225873947144
+same season x own cell,random token dropout only,0,grad_x_input,2,False,True,0.11354225873947144
+same season x own cell,random token dropout only,0,hide_loss,1,True,True,0.11354225873947144
+same season x own cell,structured group dropout,1,attention,2,False,True,0.11170941591262817
+same season x own cell,structured group dropout,1,value_norm,2,False,True,0.11170941591262817
+same season x own cell,structured group dropout,1,grad_x_input,2,False,True,0.11170941591262817
+same season x own cell,structured group dropout,1,hide_loss,1,True,True,0.11170941591262817
+same season x own cell,random token dropout only,1,attention,2,False,True,0.1151355504989624
+same season x own cell,random token dropout only,1,value_norm,2,False,True,0.1151355504989624
+same season x own cell,random token dropout only,1,grad_x_input,2,False,True,0.1151355504989624
+same season x own cell,random token dropout only,1,hide_loss,1,True,True,0.1151355504989624
+same season x own cell,structured group dropout,2,attention,2,False,True,0.1135360598564148
+same season x own cell,structured group dropout,2,value_norm,2,False,True,0.1135360598564148
+same season x own cell,structured group dropout,2,grad_x_input,2,False,True,0.1135360598564148
+same season x own cell,structured group dropout,2,hide_loss,1,True,True,0.1135360598564148
+same season x own cell,random token dropout only,2,attention,2,False,True,0.11381173133850098
+same season x own cell,random token dropout only,2,value_norm,2,False,True,0.11381173133850098
+same season x own cell,random token dropout only,2,grad_x_input,2,False,True,0.11381173133850098
+same season x own cell,random token dropout only,2,hide_loss,1,True,True,0.11381173133850098

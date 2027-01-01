@@ -1,0 +1,730 @@
+product,K,h,L,type,events,forecaster,n_events,flag_auc
+AE,2,1,2021,new_buildings,changes in L+1,persistence,2195,0.49929860308233176
+AE,2,1,2021,deforestation,changes in L+1,persistence,1119,0.493970332556505
+AE,2,1,2021,new_buildings,changes in L+1,mean of past years,2195,0.600105485947517
+AE,2,1,2021,deforestation,changes in L+1,mean of past years,1119,0.3812739696859434
+AE,2,1,2021,new_buildings,changes in L+1,damped trend,2195,0.6001053896169091
+AE,2,1,2021,deforestation,changes in L+1,damped trend,1119,0.38127463910904646
+AE,2,1,2021,new_buildings,changes in L+1,shrink to the mean,2195,0.600105460390417
+AE,2,1,2021,deforestation,changes in L+1,shrink to the mean,1119,0.3812742920007708
+AE,2,1,2021,new_buildings,changes in L+1,Ridge,2195,0.5429337812981831
+AE,2,1,2021,deforestation,changes in L+1,Ridge,1119,0.3707200681839662
+AE,2,1,2021,new_buildings,changes in L+1,Ridge on deviation from the mean,2195,0.5887686060357495
+AE,2,1,2021,deforestation,changes in L+1,Ridge on deviation from the mean,1119,0.4054063006499157
+AE,2,1,2021,new_buildings,changes in L+1,kNN,2195,0.4032133315427636
+AE,2,1,2021,deforestation,changes in L+1,kNN,1119,0.43891415010687457
+AE,2,1,2021,new_buildings,changes in L+1,MLP,2195,0.5005336656699987
+AE,2,1,2021,deforestation,changes in L+1,MLP,1119,0.34941409114805466
+AE,2,1,2021,new_buildings,changes in L+1,GRU,2195,0.4994908219637167
+AE,2,1,2021,deforestation,changes in L+1,GRU,1119,0.3490489828289503
+AE,2,2,2021,new_buildings,changes by L+2,persistence,5468,0.4996411219079529
+AE,2,2,2021,new_buildings,changes in L+2 only,persistence,3273,0.49987082823922047
+AE,2,2,2021,deforestation,changes by L+2,persistence,2899,0.4938553503787426
+AE,2,2,2021,deforestation,changes in L+2 only,persistence,1780,0.49378306663890204
+AE,2,2,2021,new_buildings,changes by L+2,mean of past years,5468,0.563679523579472
+AE,2,2,2021,new_buildings,changes in L+2 only,mean of past years,3273,0.5392508687069213
+AE,2,2,2021,deforestation,changes by L+2,mean of past years,2899,0.4352767605451296
+AE,2,2,2021,deforestation,changes in L+2 only,mean of past years,1780,0.46922570603469665
+AE,2,2,2021,new_buildings,changes by L+2,damped trend,5468,0.563679632485853
+AE,2,2,2021,new_buildings,changes in L+2 only,damped trend,3273,0.5392509754996686
+AE,2,2,2021,deforestation,changes by L+2,damped trend,2899,0.4352769519481555
+AE,2,2,2021,deforestation,changes in L+2 only,damped trend,1780,0.4692254566516081
+AE,2,2,2021,new_buildings,changes by L+2,shrink to the mean,5468,0.5636795780326624
+AE,2,2,2021,new_buildings,changes in L+2 only,shrink to the mean,3273,0.5392509161703645
+AE,2,2,2021,deforestation,changes by L+2,shrink to the mean,2899,0.43527699979891193
+AE,2,2,2021,deforestation,changes in L+2 only,shrink to the mean,1780,0.4692257527940258
+AE,2,2,2021,new_buildings,changes by L+2,Ridge,5468,0.4947155861881531
+AE,2,2,2021,new_buildings,changes in L+2 only,Ridge,3273,0.4842177037182468
+AE,2,2,2021,deforestation,changes by L+2,Ridge,2899,0.43668541025458557
+AE,2,2,2021,deforestation,changes in L+2 only,Ridge,1780,0.48104292631103807
+AE,2,2,2021,new_buildings,changes by L+2,Ridge on deviation from the mean,5468,0.5618115100382357
+AE,2,2,2021,new_buildings,changes in L+2 only,Ridge on deviation from the mean,3273,0.5479504827713805
+AE,2,2,2021,deforestation,changes by L+2,Ridge on deviation from the mean,2899,0.4182719893653416
+AE,2,2,2021,deforestation,changes in L+2 only,Ridge on deviation from the mean,1780,0.4547466797759044
+AE,2,2,2021,new_buildings,changes by L+2,kNN,5468,0.44422189478124596
+AE,2,2,2021,new_buildings,changes in L+2 only,kNN,3273,0.4635906793051585
+AE,2,2,2021,deforestation,changes by L+2,kNN,2899,0.46118108337864155
+AE,2,2,2021,deforestation,changes in L+2 only,kNN,1780,0.4961496186309118
+AE,2,2,2021,new_buildings,changes by L+2,MLP,5468,0.4608558316080827
+AE,2,2,2021,new_buildings,changes in L+2 only,MLP,3273,0.4576264678541161
+AE,2,2,2021,deforestation,changes by L+2,MLP,2899,0.4130506679410535
+AE,2,2,2021,deforestation,changes in L+2 only,MLP,1780,0.45792717140972516
+AE,2,2,2021,new_buildings,changes by L+2,GRU,5468,0.4474132352807202
+AE,2,2,2021,new_buildings,changes in L+2 only,GRU,3273,0.4407863801814368
+AE,2,2,2021,deforestation,changes by L+2,GRU,2899,0.4060031989570525
+AE,2,2,2021,deforestation,changes in L+2 only,GRU,1780,0.4485657822711069
+AE,3,1,2021,new_buildings,changes in L+1,persistence,2195,0.49929860308233176
+AE,3,1,2021,deforestation,changes in L+1,persistence,1119,0.493970332556505
+AE,3,1,2021,new_buildings,changes in L+1,mean of past years,2195,0.6164188424163168
+AE,3,1,2021,deforestation,changes in L+1,mean of past years,1119,0.39453434879363514
+AE,3,1,2021,new_buildings,changes in L+1,damped trend,2195,0.600105277558855
+AE,3,1,2021,deforestation,changes in L+1,damped trend,1119,0.3812743415876673
+AE,3,1,2021,new_buildings,changes in L+1,shrink to the mean,2195,0.6167694052259276
+AE,3,1,2021,deforestation,changes in L+1,shrink to the mean,1119,0.3946147539463484
+AE,3,1,2021,new_buildings,changes in L+1,Ridge,2195,0.541489284173347
+AE,3,1,2021,deforestation,changes in L+1,Ridge,1119,0.3196137795638317
+AE,3,1,2021,new_buildings,changes in L+1,Ridge on deviation from the mean,2195,0.5973316775477986
+AE,3,1,2021,deforestation,changes in L+1,Ridge on deviation from the mean,1119,0.3519053864163044
+AE,3,1,2021,new_buildings,changes in L+1,kNN,2195,0.4386259236950313
+AE,3,1,2021,deforestation,changes in L+1,kNN,1119,0.41875380393479955
+AE,3,1,2021,new_buildings,changes in L+1,MLP,2195,0.48904970464740727
+AE,3,1,2021,deforestation,changes in L+1,MLP,1119,0.37309736317710784
+AE,3,1,2021,new_buildings,changes in L+1,GRU,2195,0.4813843872186898
+AE,3,1,2021,deforestation,changes in L+1,GRU,1119,0.331198245536262
+AE,3,1,2021,new_buildings,changes in L+1,transformer (raw head),2195,0.49347918652379613
+AE,3,1,2021,deforestation,changes in L+1,transformer (raw head),1119,0.38045744705433504
+AE,3,1,2021,new_buildings,changes in L+1,transformer (anom head),2195,0.5688416643483428
+AE,3,1,2021,deforestation,changes in L+1,transformer (anom head),1119,0.3823681789380847
+AE,3,2,2021,new_buildings,changes by L+2,persistence,5468,0.4996411219079529
+AE,3,2,2021,new_buildings,changes in L+2 only,persistence,3273,0.49987082823922047
+AE,3,2,2021,deforestation,changes by L+2,persistence,2899,0.4938553503787426
+AE,3,2,2021,deforestation,changes in L+2 only,persistence,1780,0.49378306663890204
+AE,3,2,2021,new_buildings,changes by L+2,mean of past years,5468,0.5793711763561558
+AE,3,2,2021,new_buildings,changes in L+2 only,mean of past years,3273,0.5545255830160843
+AE,3,2,2021,deforestation,changes by L+2,mean of past years,2899,0.43633275974950547
+AE,3,2,2021,deforestation,changes in L+2 only,mean of past years,1780,0.46260940124367345
+AE,3,2,2021,new_buildings,changes by L+2,damped trend,5468,0.5636793941544977
+AE,3,2,2021,new_buildings,changes in L+2 only,damped trend,3273,0.5392507302718785
+AE,3,2,2021,deforestation,changes by L+2,damped trend,2899,0.4352770380795172
+AE,3,2,2021,deforestation,changes in L+2 only,damped trend,1780,0.4692257683804688
+AE,3,2,2021,new_buildings,changes by L+2,shrink to the mean,5468,0.5796072482985872
+AE,3,2,2021,new_buildings,changes in L+2 only,shrink to the mean,3273,0.5547739763541397
+AE,3,2,2021,deforestation,changes by L+2,shrink to the mean,2899,0.43639993264144716
+AE,3,2,2021,deforestation,changes in L+2 only,shrink to the mean,1780,0.4626872087673118
+AE,3,2,2021,new_buildings,changes by L+2,Ridge,5468,0.49464360301627874
+AE,3,2,2021,new_buildings,changes in L+2 only,Ridge,3273,0.48459898942366025
+AE,3,2,2021,deforestation,changes by L+2,Ridge,2899,0.4449038446704727
+AE,3,2,2021,deforestation,changes in L+2 only,Ridge,1780,0.47099567133303993
+AE,3,2,2021,new_buildings,changes by L+2,Ridge on deviation from the mean,5468,0.5550306878294051
+AE,3,2,2021,new_buildings,changes in L+2 only,Ridge on deviation from the mean,3273,0.545814287670872
+AE,3,2,2021,deforestation,changes by L+2,Ridge on deviation from the mean,2899,0.42878634135757343
+AE,3,2,2021,deforestation,changes in L+2 only,Ridge on deviation from the mean,1780,0.462915908645987
+AE,3,2,2021,new_buildings,changes by L+2,kNN,5468,0.47252503509894817
+AE,3,2,2021,new_buildings,changes in L+2 only,kNN,3273,0.4898180986478464
+AE,3,2,2021,deforestation,changes by L+2,kNN,2899,0.42998944335750916
+AE,3,2,2021,deforestation,changes in L+2 only,kNN,1780,0.47560523716955183
+AE,3,2,2021,new_buildings,changes by L+2,MLP,5468,0.4564611624093836
+AE,3,2,2021,new_buildings,changes in L+2 only,MLP,3273,0.4498477777498534
+AE,3,2,2021,deforestation,changes by L+2,MLP,2899,0.4341840311000823
+AE,3,2,2021,deforestation,changes in L+2 only,MLP,1780,0.46205241970176275
+AE,3,2,2021,new_buildings,changes by L+2,GRU,5468,0.43014760356433346
+AE,3,2,2021,new_buildings,changes in L+2 only,GRU,3273,0.4229656028445179
+AE,3,2,2021,deforestation,changes by L+2,GRU,2899,0.4269719459436512
+AE,3,2,2021,deforestation,changes in L+2 only,GRU,1780,0.4622309935796324
+AE,3,2,2021,new_buildings,changes by L+2,transformer (raw head),5468,0.5095611957991331
+AE,3,2,2021,new_buildings,changes in L+2 only,transformer (raw head),3273,0.49396855658160704
+AE,3,2,2021,deforestation,changes by L+2,transformer (raw head),2899,0.4317196310101842
+AE,3,2,2021,deforestation,changes in L+2 only,transformer (raw head),1780,0.45487690450747464
+AE,3,2,2021,new_buildings,changes by L+2,transformer (anom head),5468,0.5460225983391948
+AE,3,2,2021,new_buildings,changes in L+2 only,transformer (anom head),3273,0.5261773071756286
+AE,3,2,2021,deforestation,changes by L+2,transformer (anom head),2899,0.4785344568895117
+AE,3,2,2021,deforestation,changes in L+2 only,transformer (anom head),1780,0.5003320847553365
+AE,2,1,2022,deforestation,changes in L+1,persistence,1688,0.5112314720936305
+AE,2,1,2022,deforestation,changes in L+1,mean of past years,1688,0.6167557748382888
+AE,2,1,2022,deforestation,changes in L+1,damped trend,1688,0.6167555019356439
+AE,2,1,2022,deforestation,changes in L+1,shrink to the mean,1688,0.6167554200648504
+AE,2,1,2022,deforestation,changes in L+1,Ridge,1688,0.5200516309971993
+AE,2,1,2022,deforestation,changes in L+1,Ridge on deviation from the mean,1688,0.5978752236710079
+AE,2,1,2022,deforestation,changes in L+1,kNN,1688,0.445201039737245
+AE,2,1,2022,deforestation,changes in L+1,MLP,1688,0.487565382015672
+AE,2,1,2022,deforestation,changes in L+1,GRU,1688,0.47234988607951994
+AE,2,2,2022,deforestation,changes by L+2,persistence,3386,0.503397779974142
+AE,2,2,2022,deforestation,changes in L+2 only,persistence,1698,0.49561022267278965
+AE,2,2,2022,deforestation,changes by L+2,mean of past years,3386,0.5557849602591928
+AE,2,2,2022,deforestation,changes in L+2 only,mean of past years,1698,0.49517321997090413
+AE,2,2,2022,deforestation,changes by L+2,damped trend,3386,0.5557846609528543
+AE,2,2,2022,deforestation,changes in L+2 only,damped trend,1698,0.4951738168208818
+AE,2,2,2022,deforestation,changes by L+2,shrink to the mean,3386,0.5557850282833606
+AE,2,2,2022,deforestation,changes in L+2 only,shrink to the mean,1698,0.4951740338572374
+AE,2,2,2022,deforestation,changes by L+2,Ridge,3386,0.5421079530483044
+AE,2,2,2022,deforestation,changes in L+2 only,Ridge,1698,0.5183101093581085
+AE,2,2,2022,deforestation,changes by L+2,Ridge on deviation from the mean,3386,0.49042827852816595
+AE,2,2,2022,deforestation,changes in L+2 only,Ridge on deviation from the mean,1698,0.43411934677265857
+AE,2,2,2022,deforestation,changes by L+2,kNN,3386,0.4895787110911284
+AE,2,2,2022,deforestation,changes in L+2 only,kNN,1698,0.4827363043005971
+AE,2,2,2022,deforestation,changes by L+2,MLP,3386,0.4930885676842103
+AE,2,2,2022,deforestation,changes in L+2 only,MLP,1698,0.46669137625574525
+AE,2,2,2022,deforestation,changes by L+2,GRU,3386,0.4674780943132776
+AE,2,2,2022,deforestation,changes in L+2 only,GRU,1698,0.45015136115435567
+AE,3,1,2022,deforestation,changes in L+1,persistence,1688,0.5112314720936305
+AE,3,1,2022,deforestation,changes in L+1,mean of past years,1688,0.5906945819873775
+AE,3,1,2022,deforestation,changes in L+1,damped trend,1688,0.6167553654843214
+AE,3,1,2022,deforestation,changes in L+1,shrink to the mean,1688,0.5912397050206227
+AE,3,1,2022,deforestation,changes in L+1,Ridge,1688,0.49206895791360905
+AE,3,1,2022,deforestation,changes in L+1,Ridge on deviation from the mean,1688,0.5859979547584179
+AE,3,1,2022,deforestation,changes in L+1,kNN,1688,0.4442839231086973
+AE,3,1,2022,deforestation,changes in L+1,MLP,1688,0.4964916454675892
+AE,3,1,2022,deforestation,changes in L+1,GRU,1688,0.44869138269509046
+AE,3,1,2022,deforestation,changes in L+1,transformer (raw head),1688,0.5169411139405657
+AE,3,1,2022,deforestation,changes in L+1,transformer (anom head),1688,0.5474049632913194
+AE,3,2,2022,deforestation,changes by L+2,persistence,3386,0.503397779974142
+AE,3,2,2022,deforestation,changes in L+2 only,persistence,1698,0.49561022267278965
+AE,3,2,2022,deforestation,changes by L+2,mean of past years,3386,0.5469596951907785
+AE,3,2,2022,deforestation,changes in L+2 only,mean of past years,1698,0.5034823754542299
+AE,3,2,2022,deforestation,changes by L+2,damped trend,3386,0.5557846065335199
+AE,3,2,2022,deforestation,changes in L+2 only,damped trend,1698,0.49517278589819297
+AE,3,2,2022,deforestation,changes by L+2,shrink to the mean,3386,0.5472952039914187
+AE,3,2,2022,deforestation,changes in L+2 only,shrink to the mean,1698,0.5038144139486661
+AE,3,2,2022,deforestation,changes by L+2,Ridge,3386,0.5766511968825122
+AE,3,2,2022,deforestation,changes in L+2 only,Ridge,1698,0.5435310360903244
+AE,3,2,2022,deforestation,changes by L+2,Ridge on deviation from the mean,3386,0.5601746414391694
+AE,3,2,2022,deforestation,changes in L+2 only,Ridge on deviation from the mean,1698,0.5191034314967066
+AE,3,2,2022,deforestation,changes by L+2,kNN,3386,0.5227534175069828
+AE,3,2,2022,deforestation,changes in L+2 only,kNN,1698,0.521908300837565
+AE,3,2,2022,deforestation,changes by L+2,MLP,3386,0.5592383567929642
+AE,3,2,2022,deforestation,changes in L+2 only,MLP,1698,0.5168450054400162
+AE,3,2,2022,deforestation,changes by L+2,GRU,3386,0.5015261222055808
+AE,3,2,2022,deforestation,changes in L+2 only,GRU,1698,0.4764694880524742
+AE,3,2,2022,deforestation,changes by L+2,transformer (raw head),3386,0.5249199872528152
+AE,3,2,2022,deforestation,changes in L+2 only,transformer (raw head),1698,0.5109006780866856
+AE,3,2,2022,deforestation,changes by L+2,transformer (anom head),3386,0.6325990069995236
+AE,3,2,2022,deforestation,changes in L+2 only,transformer (anom head),1698,0.6047474695188717
+AE,2,1,2021,built_gain,changes in L+1,persistence,5849,0.4994158505754416
+AE,2,1,2021,crop_expansion,changes in L+1,persistence,2676,0.4928350015570622
+AE,2,1,2021,tree_gain,changes in L+1,persistence,2970,0.49501098961589424
+AE,2,1,2021,water_gain,changes in L+1,persistence,1812,0.4809148672193939
+AE,2,1,2021,built_gain,changes in L+1,mean of past years,5849,0.5158839376758526
+AE,2,1,2021,crop_expansion,changes in L+1,mean of past years,2676,0.6860482412754272
+AE,2,1,2021,tree_gain,changes in L+1,mean of past years,2970,0.5695190833991923
+AE,2,1,2021,water_gain,changes in L+1,mean of past years,1812,0.6405914301974742
+AE,2,1,2021,built_gain,changes in L+1,damped trend,5849,0.5158840862288531
+AE,2,1,2021,crop_expansion,changes in L+1,damped trend,2676,0.6860480623521127
+AE,2,1,2021,tree_gain,changes in L+1,damped trend,2970,0.5695193245547469
+AE,2,1,2021,water_gain,changes in L+1,damped trend,1812,0.6405912184827716
+AE,2,1,2021,built_gain,changes in L+1,shrink to the mean,5849,0.5158840560146836
+AE,2,1,2021,crop_expansion,changes in L+1,shrink to the mean,2676,0.6860484774542024
+AE,2,1,2021,tree_gain,changes in L+1,shrink to the mean,2970,0.5695195447402531
+AE,2,1,2021,water_gain,changes in L+1,shrink to the mean,1812,0.6405912252038731
+AE,2,1,2021,built_gain,changes in L+1,Ridge,5849,0.4825034124953221
+AE,2,1,2021,crop_expansion,changes in L+1,Ridge,2676,0.6231129029589222
+AE,2,1,2021,tree_gain,changes in L+1,Ridge,2970,0.537222205184058
+AE,2,1,2021,water_gain,changes in L+1,Ridge,1812,0.6347890023043431
+AE,2,1,2021,built_gain,changes in L+1,Ridge on deviation from the mean,5849,0.518927232211582
+AE,2,1,2021,crop_expansion,changes in L+1,Ridge on deviation from the mean,2676,0.634931646713425
+AE,2,1,2021,tree_gain,changes in L+1,Ridge on deviation from the mean,2970,0.5610386097906535
+AE,2,1,2021,water_gain,changes in L+1,Ridge on deviation from the mean,1812,0.6297210900078376
+AE,2,1,2021,built_gain,changes in L+1,kNN,5849,0.40283637833455005
+AE,2,1,2021,crop_expansion,changes in L+1,kNN,2676,0.5091329330375058
+AE,2,1,2021,tree_gain,changes in L+1,kNN,2970,0.4285360232662685
+AE,2,1,2021,water_gain,changes in L+1,kNN,1812,0.589111629110898
+AE,2,1,2021,built_gain,changes in L+1,MLP,5849,0.44202886844558453
+AE,2,1,2021,crop_expansion,changes in L+1,MLP,2676,0.6428091034808285
+AE,2,1,2021,tree_gain,changes in L+1,MLP,2970,0.49369621215397774
+AE,2,1,2021,water_gain,changes in L+1,MLP,1812,0.663710245590937
+AE,2,1,2021,built_gain,changes in L+1,GRU,5849,0.45306983730603795
+AE,2,1,2021,crop_expansion,changes in L+1,GRU,2676,0.6453589181649418
+AE,2,1,2021,tree_gain,changes in L+1,GRU,2970,0.4938957972091487
+AE,2,1,2021,water_gain,changes in L+1,GRU,1812,0.6561472217533133
+AE,2,2,2021,built_gain,changes by L+2,persistence,11905,0.497923354523499
+AE,2,2,2021,built_gain,changes in L+2 only,persistence,6056,0.49648187344559086
+AE,2,2,2021,crop_expansion,changes by L+2,persistence,5061,0.4958439205480626
+AE,2,2,2021,crop_expansion,changes in L+2 only,persistence,2385,0.4992199655040027
+AE,2,2,2021,tree_gain,changes by L+2,persistence,6023,0.49993638502775817
+AE,2,2,2021,tree_gain,changes in L+2 only,persistence,3053,0.5047278767975701
+AE,2,2,2021,water_gain,changes by L+2,persistence,3124,0.49086878094860853
+AE,2,2,2021,water_gain,changes in L+2 only,persistence,1312,0.5046161069221884
+AE,2,2,2021,built_gain,changes by L+2,mean of past years,11905,0.5035402360742088
+AE,2,2,2021,built_gain,changes in L+2 only,mean of past years,6056,0.4916184542598074
+AE,2,2,2021,crop_expansion,changes by L+2,mean of past years,5061,0.6533380739049177
+AE,2,2,2021,crop_expansion,changes in L+2 only,mean of past years,2385,0.6166368546665597
+AE,2,2,2021,tree_gain,changes by L+2,mean of past years,6023,0.5604971173496278
+AE,2,2,2021,tree_gain,changes in L+2 only,mean of past years,3053,0.551720425843828
+AE,2,2,2021,water_gain,changes by L+2,mean of past years,3124,0.6216880463847297
+AE,2,2,2021,water_gain,changes in L+2 only,mean of past years,1312,0.5955806291067625
+AE,2,2,2021,built_gain,changes by L+2,damped trend,11905,0.5035402039113246
+AE,2,2,2021,built_gain,changes in L+2 only,damped trend,6056,0.4916183886016129
+AE,2,2,2021,crop_expansion,changes by L+2,damped trend,5061,0.6533379376728969
+AE,2,2,2021,crop_expansion,changes in L+2 only,damped trend,2385,0.6166366137615084
+AE,2,2,2021,tree_gain,changes by L+2,damped trend,6023,0.5604971793928387
+AE,2,2,2021,tree_gain,changes in L+2 only,damped trend,3053,0.5517204564437509
+AE,2,2,2021,water_gain,changes by L+2,damped trend,3124,0.6216880054514133
+AE,2,2,2021,water_gain,changes in L+2 only,damped trend,1312,0.5955806615955024
+AE,2,2,2021,built_gain,changes by L+2,shrink to the mean,11905,0.503540296070358
+AE,2,2,2021,built_gain,changes in L+2 only,shrink to the mean,6056,0.4916184652028398
+AE,2,2,2021,crop_expansion,changes by L+2,shrink to the mean,5061,0.6533379225360056
+AE,2,2,2021,crop_expansion,changes in L+2 only,shrink to the mean,2385,0.6166367984553811
+AE,2,2,2021,tree_gain,changes by L+2,shrink to the mean,6023,0.5604971108867933
+AE,2,2,2021,tree_gain,changes in L+2 only,shrink to the mean,3053,0.5517203263940783
+AE,2,2,2021,water_gain,changes by L+2,shrink to the mean,3124,0.6216880249434688
+AE,2,2,2021,water_gain,changes in L+2 only,shrink to the mean,1312,0.5955805873355253
+AE,2,2,2021,built_gain,changes by L+2,Ridge,11905,0.4638516514679205
+AE,2,2,2021,built_gain,changes in L+2 only,Ridge,6056,0.46269984360315364
+AE,2,2,2021,crop_expansion,changes by L+2,Ridge,5061,0.603872843998662
+AE,2,2,2021,crop_expansion,changes in L+2 only,Ridge,2385,0.5918440149428585
+AE,2,2,2021,tree_gain,changes by L+2,Ridge,6023,0.5454582980112501
+AE,2,2,2021,tree_gain,changes in L+2 only,Ridge,3053,0.5452181181633876
+AE,2,2,2021,water_gain,changes by L+2,Ridge,3124,0.6563683874351965
+AE,2,2,2021,water_gain,changes in L+2 only,Ridge,1312,0.6240942000061784
+AE,2,2,2021,built_gain,changes by L+2,Ridge on deviation from the mean,11905,0.5207310854887419
+AE,2,2,2021,built_gain,changes in L+2 only,Ridge on deviation from the mean,6056,0.5150618803678128
+AE,2,2,2021,crop_expansion,changes by L+2,Ridge on deviation from the mean,5061,0.6575244422761353
+AE,2,2,2021,crop_expansion,changes in L+2 only,Ridge on deviation from the mean,2385,0.644201716544853
+AE,2,2,2021,tree_gain,changes by L+2,Ridge on deviation from the mean,6023,0.6115006462511328
+AE,2,2,2021,tree_gain,changes in L+2 only,Ridge on deviation from the mean,3053,0.589763236921051
+AE,2,2,2021,water_gain,changes by L+2,Ridge on deviation from the mean,3124,0.6171798419368952
+AE,2,2,2021,water_gain,changes in L+2 only,Ridge on deviation from the mean,1312,0.6028327424343193
+AE,2,2,2021,built_gain,changes by L+2,kNN,11905,0.4676432145038674
+AE,2,2,2021,built_gain,changes in L+2 only,kNN,6056,0.4857287367007382
+AE,2,2,2021,crop_expansion,changes by L+2,kNN,5061,0.6305595994391084
+AE,2,2,2021,crop_expansion,changes in L+2 only,kNN,2385,0.6414766789054462
+AE,2,2,2021,tree_gain,changes by L+2,kNN,6023,0.49407161221287
+AE,2,2,2021,tree_gain,changes in L+2 only,kNN,3053,0.47439189346840815
+AE,2,2,2021,water_gain,changes by L+2,kNN,3124,0.5353285025730528
+AE,2,2,2021,water_gain,changes in L+2 only,kNN,1312,0.5290299237260923
+AE,2,2,2021,built_gain,changes by L+2,MLP,11905,0.4594425462123278
+AE,2,2,2021,built_gain,changes in L+2 only,MLP,6056,0.4632772283899963
+AE,2,2,2021,crop_expansion,changes by L+2,MLP,5061,0.6328416939189363
+AE,2,2,2021,crop_expansion,changes in L+2 only,MLP,2385,0.6140456719038623
+AE,2,2,2021,tree_gain,changes by L+2,MLP,6023,0.5253936011605183
+AE,2,2,2021,tree_gain,changes in L+2 only,MLP,3053,0.5292917380080495
+AE,2,2,2021,water_gain,changes by L+2,MLP,3124,0.6521015219225355
+AE,2,2,2021,water_gain,changes in L+2 only,MLP,1312,0.6340072942976358
+AE,2,2,2021,built_gain,changes by L+2,GRU,11905,0.4415488041799478
+AE,2,2,2021,built_gain,changes in L+2 only,GRU,6056,0.4449540593018197
+AE,2,2,2021,crop_expansion,changes by L+2,GRU,5061,0.6386999773332622
+AE,2,2,2021,crop_expansion,changes in L+2 only,GRU,2385,0.6186407510648606
+AE,2,2,2021,tree_gain,changes by L+2,GRU,6023,0.5259236027044893
+AE,2,2,2021,tree_gain,changes in L+2 only,GRU,3053,0.537204832186835
+AE,2,2,2021,water_gain,changes by L+2,GRU,3124,0.6808798050314173
+AE,2,2,2021,water_gain,changes in L+2 only,GRU,1312,0.6533834442133803
+AE,3,1,2021,built_gain,changes in L+1,persistence,5849,0.4994158505754416
+AE,3,1,2021,crop_expansion,changes in L+1,persistence,2676,0.4928350015570622
+AE,3,1,2021,tree_gain,changes in L+1,persistence,2970,0.49501098961589424
+AE,3,1,2021,water_gain,changes in L+1,persistence,1812,0.4809148672193939
+AE,3,1,2021,built_gain,changes in L+1,mean of past years,5849,0.529471121330696
+AE,3,1,2021,crop_expansion,changes in L+1,mean of past years,2676,0.6924051289899684
+AE,3,1,2021,tree_gain,changes in L+1,mean of past years,2970,0.5602533994414103
+AE,3,1,2021,water_gain,changes in L+1,mean of past years,1812,0.6564270212160715
+AE,3,1,2021,built_gain,changes in L+1,damped trend,5849,0.5158836921857246
+AE,3,1,2021,crop_expansion,changes in L+1,damped trend,2676,0.6860482842170227
+AE,3,1,2021,tree_gain,changes in L+1,damped trend,2970,0.5695187636059571
+AE,3,1,2021,water_gain,changes in L+1,damped trend,1812,0.6405908891487895
+AE,3,1,2021,built_gain,changes in L+1,shrink to the mean,5849,0.5297283005654831
+AE,3,1,2021,crop_expansion,changes in L+1,shrink to the mean,2676,0.6920649098859168
+AE,3,1,2021,tree_gain,changes in L+1,shrink to the mean,2970,0.5606512641662506
+AE,3,1,2021,water_gain,changes in L+1,shrink to the mean,1812,0.6549240753437648
+AE,3,1,2021,built_gain,changes in L+1,Ridge,5849,0.4757610701941455
+AE,3,1,2021,crop_expansion,changes in L+1,Ridge,2676,0.6089298235850472
+AE,3,1,2021,tree_gain,changes in L+1,Ridge,2970,0.498866298904446
+AE,3,1,2021,water_gain,changes in L+1,Ridge,1812,0.6620604503681188
+AE,3,1,2021,built_gain,changes in L+1,Ridge on deviation from the mean,5849,0.5213127995251803
+AE,3,1,2021,crop_expansion,changes in L+1,Ridge on deviation from the mean,2676,0.6581456871494069
+AE,3,1,2021,tree_gain,changes in L+1,Ridge on deviation from the mean,2970,0.558613224498783
+AE,3,1,2021,water_gain,changes in L+1,Ridge on deviation from the mean,1812,0.6237726999496159
+AE,3,1,2021,built_gain,changes in L+1,kNN,5849,0.39651187407926564
+AE,3,1,2021,crop_expansion,changes in L+1,kNN,2676,0.5284432532255007
+AE,3,1,2021,tree_gain,changes in L+1,kNN,2970,0.43959517059789543
+AE,3,1,2021,water_gain,changes in L+1,kNN,1812,0.574251424530779
+AE,3,1,2021,built_gain,changes in L+1,MLP,5849,0.4450632082568014
+AE,3,1,2021,crop_expansion,changes in L+1,MLP,2676,0.6702660669844229
+AE,3,1,2021,tree_gain,changes in L+1,MLP,2970,0.5311833738972703
+AE,3,1,2021,water_gain,changes in L+1,MLP,1812,0.6677038435534002
+AE,3,1,2021,built_gain,changes in L+1,GRU,5849,0.44238401838419417
+AE,3,1,2021,crop_expansion,changes in L+1,GRU,2676,0.6615889303552019
+AE,3,1,2021,tree_gain,changes in L+1,GRU,2970,0.530279533364002
+AE,3,1,2021,water_gain,changes in L+1,GRU,1812,0.709188186894911
+AE,3,1,2021,built_gain,changes in L+1,transformer (raw head),5849,0.506534481403628
+AE,3,1,2021,crop_expansion,changes in L+1,transformer (raw head),2676,0.5705347768809091
+AE,3,1,2021,tree_gain,changes in L+1,transformer (raw head),2970,0.5756009163911071
+AE,3,1,2021,water_gain,changes in L+1,transformer (raw head),1812,0.7162642736372341
+AE,3,1,2021,built_gain,changes in L+1,transformer (anom head),5849,0.47472478838228516
+AE,3,1,2021,crop_expansion,changes in L+1,transformer (anom head),2676,0.6475228453582111
+AE,3,1,2021,tree_gain,changes in L+1,transformer (anom head),2970,0.518587247851553
+AE,3,1,2021,water_gain,changes in L+1,transformer (anom head),1812,0.66166136143227
+AE,3,2,2021,built_gain,changes by L+2,persistence,11905,0.497923354523499
+AE,3,2,2021,built_gain,changes in L+2 only,persistence,6056,0.49648187344559086
+AE,3,2,2021,crop_expansion,changes by L+2,persistence,5061,0.4958439205480626
+AE,3,2,2021,crop_expansion,changes in L+2 only,persistence,2385,0.4992199655040027
+AE,3,2,2021,tree_gain,changes by L+2,persistence,6023,0.49993638502775817
+AE,3,2,2021,tree_gain,changes in L+2 only,persistence,3053,0.5047278767975701
+AE,3,2,2021,water_gain,changes by L+2,persistence,3124,0.49086878094860853
+AE,3,2,2021,water_gain,changes in L+2 only,persistence,1312,0.5046161069221884
+AE,3,2,2021,built_gain,changes by L+2,mean of past years,11905,0.5200123421356735
+AE,3,2,2021,built_gain,changes in L+2 only,mean of past years,6056,0.5108768732598998
+AE,3,2,2021,crop_expansion,changes by L+2,mean of past years,5061,0.6769892090692048
+AE,3,2,2021,crop_expansion,changes in L+2 only,mean of past years,2385,0.6596923530071656
+AE,3,2,2021,tree_gain,changes by L+2,mean of past years,6023,0.5372571407373332
+AE,3,2,2021,tree_gain,changes in L+2 only,mean of past years,3053,0.5148860669243265
+AE,3,2,2021,water_gain,changes by L+2,mean of past years,3124,0.6250368653244458
+AE,3,2,2021,water_gain,changes in L+2 only,mean of past years,1312,0.5816839975838775
+AE,3,2,2021,built_gain,changes by L+2,damped trend,11905,0.503540276896331
+AE,3,2,2021,built_gain,changes in L+2 only,damped trend,6056,0.4916183107844937
+AE,3,2,2021,crop_expansion,changes by L+2,damped trend,5061,0.6533379641624564
+AE,3,2,2021,crop_expansion,changes in L+2 only,damped trend,2385,0.6166367823950443
+AE,3,2,2021,tree_gain,changes by L+2,damped trend,6023,0.5604969777524033
+AE,3,2,2021,tree_gain,changes in L+2 only,damped trend,3053,0.5517204105438664
+AE,3,2,2021,water_gain,changes by L+2,damped trend,3124,0.6216879294323971
+AE,3,2,2021,water_gain,changes in L+2 only,damped trend,1312,0.5955804016855827
+AE,3,2,2021,built_gain,changes by L+2,shrink to the mean,11905,0.5201604447948742
+AE,3,2,2021,built_gain,changes in L+2 only,shrink to the mean,6056,0.5110134386565994
+AE,3,2,2021,crop_expansion,changes by L+2,shrink to the mean,5061,0.676766197251236
+AE,3,2,2021,crop_expansion,changes in L+2 only,shrink to the mean,2385,0.6594560492422773
+AE,3,2,2021,tree_gain,changes by L+2,shrink to the mean,6023,0.5374142341473295
+AE,3,2,2021,tree_gain,changes in L+2 only,shrink to the mean,3053,0.5149571556453607
+AE,3,2,2021,water_gain,changes by L+2,shrink to the mean,3124,0.6240828013314664
+AE,3,2,2021,water_gain,changes in L+2 only,shrink to the mean,1312,0.5806808241951481
+AE,3,2,2021,built_gain,changes by L+2,Ridge,11905,0.495716985620525
+AE,3,2,2021,built_gain,changes in L+2 only,Ridge,6056,0.49648376659019644
+AE,3,2,2021,crop_expansion,changes by L+2,Ridge,5061,0.6064391222579985
+AE,3,2,2021,crop_expansion,changes in L+2 only,Ridge,2385,0.5970625081957907
+AE,3,2,2021,tree_gain,changes by L+2,Ridge,6023,0.4774854959453146
+AE,3,2,2021,tree_gain,changes in L+2 only,Ridge,3053,0.47069257953143107
+AE,3,2,2021,water_gain,changes by L+2,Ridge,3124,0.6844996999860795
+AE,3,2,2021,water_gain,changes in L+2 only,Ridge,1312,0.6392654112101673
+AE,3,2,2021,built_gain,changes by L+2,Ridge on deviation from the mean,11905,0.5136671190850516
+AE,3,2,2021,built_gain,changes in L+2 only,Ridge on deviation from the mean,6056,0.5176160789700577
+AE,3,2,2021,crop_expansion,changes by L+2,Ridge on deviation from the mean,5061,0.6406219084082304
+AE,3,2,2021,crop_expansion,changes in L+2 only,Ridge on deviation from the mean,2385,0.6279880116010236
+AE,3,2,2021,tree_gain,changes by L+2,Ridge on deviation from the mean,6023,0.5760510013289527
+AE,3,2,2021,tree_gain,changes in L+2 only,Ridge on deviation from the mean,3053,0.5549554445996683
+AE,3,2,2021,water_gain,changes by L+2,Ridge on deviation from the mean,3124,0.5822380539468676
+AE,3,2,2021,water_gain,changes in L+2 only,Ridge on deviation from the mean,1312,0.5491607777886033
+AE,3,2,2021,built_gain,changes by L+2,kNN,11905,0.495148048940999
+AE,3,2,2021,built_gain,changes in L+2 only,kNN,6056,0.5119968525017942
+AE,3,2,2021,crop_expansion,changes by L+2,kNN,5061,0.6119865469063082
+AE,3,2,2021,crop_expansion,changes in L+2 only,kNN,2385,0.6221134295010238
+AE,3,2,2021,tree_gain,changes by L+2,kNN,6023,0.5136555168338419
+AE,3,2,2021,tree_gain,changes in L+2 only,kNN,3053,0.4810461221163876
+AE,3,2,2021,water_gain,changes by L+2,kNN,3124,0.5521454605240578
+AE,3,2,2021,water_gain,changes in L+2 only,kNN,1312,0.5424875720358908
+AE,3,2,2021,built_gain,changes by L+2,MLP,11905,0.4826080787486941
+AE,3,2,2021,built_gain,changes in L+2 only,MLP,6056,0.4852877385743993
+AE,3,2,2021,crop_expansion,changes by L+2,MLP,5061,0.6341971230567268
+AE,3,2,2021,crop_expansion,changes in L+2 only,MLP,2385,0.6101031483158448
+AE,3,2,2021,tree_gain,changes by L+2,MLP,6023,0.45228254969418835
+AE,3,2,2021,tree_gain,changes in L+2 only,MLP,3053,0.4432258948788096
+AE,3,2,2021,water_gain,changes by L+2,MLP,3124,0.7019744426874392
+AE,3,2,2021,water_gain,changes in L+2 only,MLP,1312,0.6524317283474986
+AE,3,2,2021,built_gain,changes by L+2,GRU,11905,0.46684492120504706
+AE,3,2,2021,built_gain,changes in L+2 only,GRU,6056,0.4710704815718264
+AE,3,2,2021,crop_expansion,changes by L+2,GRU,5061,0.6463391878968567
+AE,3,2,2021,crop_expansion,changes in L+2 only,GRU,2385,0.6387399654012165
+AE,3,2,2021,tree_gain,changes by L+2,GRU,6023,0.473595381451678
+AE,3,2,2021,tree_gain,changes in L+2 only,GRU,3053,0.4573295421728776
+AE,3,2,2021,water_gain,changes by L+2,GRU,3124,0.7384628648509293
+AE,3,2,2021,water_gain,changes in L+2 only,GRU,1312,0.6976585327981071
+AE,3,2,2021,built_gain,changes by L+2,transformer (raw head),11905,0.5367616990619998
+AE,3,2,2021,built_gain,changes in L+2 only,transformer (raw head),6056,0.5345979727356438
+AE,3,2,2021,crop_expansion,changes by L+2,transformer (raw head),5061,0.5842307939359224
+AE,3,2,2021,crop_expansion,changes in L+2 only,transformer (raw head),2385,0.5699830539356698
+AE,3,2,2021,tree_gain,changes by L+2,transformer (raw head),6023,0.48191275212244333
+AE,3,2,2021,tree_gain,changes in L+2 only,transformer (raw head),3053,0.4698727361953866
+AE,3,2,2021,water_gain,changes by L+2,transformer (raw head),3124,0.7402780664118032
+AE,3,2,2021,water_gain,changes in L+2 only,transformer (raw head),1312,0.7005468560404997
+AE,3,2,2021,built_gain,changes by L+2,transformer (anom head),11905,0.5158002796970996
+AE,3,2,2021,built_gain,changes in L+2 only,transformer (anom head),6056,0.5136826108367225
+AE,3,2,2021,crop_expansion,changes by L+2,transformer (anom head),5061,0.6529319132719407
+AE,3,2,2021,crop_expansion,changes in L+2 only,transformer (anom head),2385,0.6283926919364824
+AE,3,2,2021,tree_gain,changes by L+2,transformer (anom head),6023,0.44521493997933315
+AE,3,2,2021,tree_gain,changes in L+2 only,transformer (anom head),3053,0.4349597387888576
+AE,3,2,2021,water_gain,changes by L+2,transformer (anom head),3124,0.6841832035835567
+AE,3,2,2021,water_gain,changes in L+2 only,transformer (anom head),1312,0.6336891274259621
+AE,2,1,2021,water_loss,changes in L+1,persistence,1604,0.49969912250324616
+AE,2,1,2021,water_loss,changes in L+1,mean of past years,1604,0.6651320548259589
+AE,2,1,2021,water_loss,changes in L+1,damped trend,1604,0.665132310964577
+AE,2,1,2021,water_loss,changes in L+1,shrink to the mean,1604,0.6651319694464196
+AE,2,1,2021,water_loss,changes in L+1,Ridge,1604,0.6613974683942021
+AE,2,1,2021,water_loss,changes in L+1,Ridge on deviation from the mean,1604,0.6870928676664952
+AE,2,1,2021,water_loss,changes in L+1,kNN,1604,0.5103061641978319
+AE,2,1,2021,water_loss,changes in L+1,MLP,1604,0.524285356179532
+AE,2,1,2021,water_loss,changes in L+1,GRU,1604,0.5750061814786507
+AE,2,2,2021,water_loss,changes by L+2,persistence,3531,0.5006183057120325
+AE,2,2,2021,water_loss,changes in L+2 only,persistence,1927,0.5013834172153502
+AE,2,2,2021,water_loss,changes by L+2,mean of past years,3531,0.6122243096148594
+AE,2,2,2021,water_loss,changes in L+2 only,mean of past years,1927,0.5681848579705399
+AE,2,2,2021,water_loss,changes by L+2,damped trend,3531,0.6122243096148594
+AE,2,2,2021,water_loss,changes in L+2 only,damped trend,1927,0.5681843604918331
+AE,2,2,2021,water_loss,changes by L+2,shrink to the mean,3531,0.6122246198924717
+AE,2,2,2021,water_loss,changes in L+2 only,shrink to the mean,1927,0.5681850001073132
+AE,2,2,2021,water_loss,changes by L+2,Ridge,3531,0.5208575980122375
+AE,2,2,2021,water_loss,changes in L+2 only,Ridge,1927,0.460471905458578
+AE,2,2,2021,water_loss,changes by L+2,Ridge on deviation from the mean,3531,0.5915618374360954
+AE,2,2,2021,water_loss,changes in L+2 only,Ridge on deviation from the mean,1927,0.5459909114904363
+AE,2,2,2021,water_loss,changes by L+2,kNN,3531,0.4343053089818155
+AE,2,2,2021,water_loss,changes in L+2 only,kNN,1927,0.4272276066000926
+AE,2,2,2021,water_loss,changes by L+2,MLP,3531,0.4470864970984001
+AE,2,2,2021,water_loss,changes in L+2 only,MLP,1927,0.39210603630713314
+AE,2,2,2021,water_loss,changes by L+2,GRU,3531,0.4506723366797549
+AE,2,2,2021,water_loss,changes in L+2 only,GRU,1927,0.400141951995579
+AE,3,1,2021,water_loss,changes in L+1,persistence,1604,0.49969912250324616
+AE,3,1,2021,water_loss,changes in L+1,mean of past years,1604,0.6013592593427415
+AE,3,1,2021,water_loss,changes in L+1,damped trend,1604,0.6651329086213527
+AE,3,1,2021,water_loss,changes in L+1,shrink to the mean,1604,0.6015942238350986
+AE,3,1,2021,water_loss,changes in L+1,Ridge,1604,0.6362167369852553
+AE,3,1,2021,water_loss,changes in L+1,Ridge on deviation from the mean,1604,0.6045506611450011
+AE,3,1,2021,water_loss,changes in L+1,kNN,1604,0.47108177925495764
+AE,3,1,2021,water_loss,changes in L+1,MLP,1604,0.5562827046325572
+AE,3,1,2021,water_loss,changes in L+1,GRU,1604,0.5842813023590026
+AE,3,1,2021,water_loss,changes in L+1,transformer (raw head),1604,0.6555133666791663
+AE,3,1,2021,water_loss,changes in L+1,transformer (anom head),1604,0.6226866413806623
+AE,3,2,2021,water_loss,changes by L+2,persistence,3531,0.5006183057120325
+AE,3,2,2021,water_loss,changes in L+2 only,persistence,1927,0.5013834172153502
+AE,3,2,2021,water_loss,changes by L+2,mean of past years,3531,0.5718674314078979
+AE,3,2,2021,water_loss,changes in L+2 only,mean of past years,1927,0.5473189664325533
+AE,3,2,2021,water_loss,changes by L+2,damped trend,3531,0.6122247362465764
+AE,3,2,2021,water_loss,changes in L+2 only,damped trend,1927,0.5681849290389266
+AE,3,2,2021,water_loss,changes by L+2,shrink to the mean,3531,0.5719093964549696
+AE,3,2,2021,water_loss,changes in L+2 only,shrink to the mean,1927,0.5472766807424713
+AE,3,2,2021,water_loss,changes by L+2,Ridge,3531,0.5275580430511738
+AE,3,2,2021,water_loss,changes in L+2 only,Ridge,1927,0.48883465897195033
+AE,3,2,2021,water_loss,changes by L+2,Ridge on deviation from the mean,3531,0.5677598988060595
+AE,3,2,2021,water_loss,changes in L+2 only,Ridge on deviation from the mean,1927,0.533725076494458
+AE,3,2,2021,water_loss,changes by L+2,kNN,3531,0.4497885496856462
+AE,3,2,2021,water_loss,changes in L+2 only,kNN,1927,0.44599093991779093
+AE,3,2,2021,water_loss,changes by L+2,MLP,3531,0.45066275685847323
+AE,3,2,2021,water_loss,changes in L+2 only,MLP,1927,0.41717590719150954
+AE,3,2,2021,water_loss,changes by L+2,GRU,3531,0.4698847264371497
+AE,3,2,2021,water_loss,changes in L+2 only,GRU,1927,0.44444371007111527
+AE,3,2,2021,water_loss,changes by L+2,transformer (raw head),3531,0.6402854678144766
+AE,3,2,2021,water_loss,changes in L+2 only,transformer (raw head),1927,0.60034728277841
+AE,3,2,2021,water_loss,changes by L+2,transformer (anom head),3531,0.5137511159328252
+AE,3,2,2021,water_loss,changes in L+2 only,transformer (anom head),1927,0.48139159576529067
+TE,2,1,2021,new_buildings,changes in L+1,persistence,2195,0.4954618198571221
+TE,2,1,2021,deforestation,changes in L+1,persistence,1121,0.4957735099192594
+TE,2,1,2021,new_buildings,changes in L+1,mean of past years,2195,0.6631042887581127
+TE,2,1,2021,deforestation,changes in L+1,mean of past years,1121,0.4514579704744732
+TE,2,1,2021,new_buildings,changes in L+1,damped trend,2195,0.6631043025211723
+TE,2,1,2021,deforestation,changes in L+1,damped trend,1121,0.45145735060909703
+TE,2,1,2021,new_buildings,changes in L+1,shrink to the mean,2195,0.6631043025211723
+TE,2,1,2021,deforestation,changes in L+1,shrink to the mean,1121,0.4514575489660175
+TE,2,1,2021,new_buildings,changes in L+1,Ridge,2195,0.5650342000233421
+TE,2,1,2021,deforestation,changes in L+1,Ridge,1121,0.43392418570393076
+TE,2,1,2021,new_buildings,changes in L+1,Ridge on deviation from the mean,2195,0.637236582904424
+TE,2,1,2021,deforestation,changes in L+1,Ridge on deviation from the mean,1121,0.468617306968591
+TE,2,1,2021,new_buildings,changes in L+1,kNN,2195,0.33875164606192465
+TE,2,1,2021,deforestation,changes in L+1,kNN,1121,0.6083353842612413
+TE,2,1,2021,new_buildings,changes in L+1,MLP,2195,0.5418872151085992
+TE,2,1,2021,deforestation,changes in L+1,MLP,1121,0.4033074231259077
+TE,2,1,2021,new_buildings,changes in L+1,GRU,2195,0.5423513683941639
+TE,2,1,2021,deforestation,changes in L+1,GRU,1121,0.4155107871700165
+TE,2,2,2021,new_buildings,changes by L+2,persistence,5466,0.49657447568686525
+TE,2,2,2021,new_buildings,changes in L+2 only,persistence,3271,0.49732112183369687
+TE,2,2,2021,deforestation,changes by L+2,persistence,2907,0.4943304706161161
+TE,2,2,2021,deforestation,changes in L+2 only,persistence,1786,0.49342473318116453
+TE,2,2,2021,new_buildings,changes by L+2,mean of past years,5466,0.6142231616883328
+TE,2,2,2021,new_buildings,changes in L+2 only,mean of past years,3271,0.5814215493623875
+TE,2,2,2021,deforestation,changes by L+2,mean of past years,2907,0.48382970076714127
+TE,2,2,2021,deforestation,changes in L+2 only,mean of past years,1786,0.5041481272274329
+TE,2,2,2021,new_buildings,changes by L+2,damped trend,5466,0.6142230661522969
+TE,2,2,2021,new_buildings,changes in L+2 only,damped trend,3271,0.5814214886707632
+TE,2,2,2021,deforestation,changes by L+2,damped trend,2907,0.4838299302388726
+TE,2,2,2021,deforestation,changes in L+2 only,damped trend,1786,0.5041485318544485
+TE,2,2,2021,new_buildings,changes by L+2,shrink to the mean,5466,0.6142230827329312
+TE,2,2,2021,new_buildings,changes in L+2 only,shrink to the mean,3271,0.5814215322104067
+TE,2,2,2021,deforestation,changes by L+2,shrink to the mean,2907,0.4838296625218526
+TE,2,2,2021,deforestation,changes in L+2 only,shrink to the mean,1786,0.5041482828532081
+TE,2,2,2021,new_buildings,changes by L+2,Ridge,5466,0.5242132774826824
+TE,2,2,2021,new_buildings,changes in L+2 only,Ridge,3271,0.49207225814978744
+TE,2,2,2021,deforestation,changes by L+2,Ridge,2907,0.4720292795220593
+TE,2,2,2021,deforestation,changes in L+2 only,Ridge,1786,0.4673781451735747
+TE,2,2,2021,new_buildings,changes by L+2,Ridge on deviation from the mean,5466,0.5939971454085122
+TE,2,2,2021,new_buildings,changes in L+2 only,Ridge on deviation from the mean,3271,0.5669396873235061
+TE,2,2,2021,deforestation,changes by L+2,Ridge on deviation from the mean,2907,0.4825921405970238
+TE,2,2,2021,deforestation,changes in L+2 only,Ridge on deviation from the mean,1786,0.48856938018050966
+TE,2,2,2021,new_buildings,changes by L+2,kNN,5466,0.37974924715077113
+TE,2,2,2021,new_buildings,changes in L+2 only,kNN,3271,0.3989302364976335
+TE,2,2,2021,deforestation,changes by L+2,kNN,2907,0.5845652475427259
+TE,2,2,2021,deforestation,changes in L+2 only,kNN,1786,0.5839335404484152
+TE,2,2,2021,new_buildings,changes by L+2,MLP,5466,0.49521677202349124
+TE,2,2,2021,new_buildings,changes in L+2 only,MLP,3271,0.46080997733151996
+TE,2,2,2021,deforestation,changes by L+2,MLP,2907,0.46205733683943195
+TE,2,2,2021,deforestation,changes in L+2 only,MLP,1786,0.4827379890049767
+TE,2,2,2021,new_buildings,changes by L+2,GRU,5466,0.49979625637574343
+TE,2,2,2021,new_buildings,changes in L+2 only,GRU,3271,0.46713968100313313
+TE,2,2,2021,deforestation,changes by L+2,GRU,2907,0.46750054972821653
+TE,2,2,2021,deforestation,changes in L+2 only,GRU,1786,0.4754254762008661
+TE,2,1,2022,deforestation,changes in L+1,persistence,1685,0.5067305409618493
+TE,2,1,2022,deforestation,changes in L+1,mean of past years,1685,0.6773244426652398
+TE,2,1,2022,deforestation,changes in L+1,damped trend,1685,0.6773245521921958
+TE,2,1,2022,deforestation,changes in L+1,shrink to the mean,1685,0.6773246617191515
+TE,2,1,2022,deforestation,changes in L+1,Ridge,1685,0.67510405745346
+TE,2,1,2022,deforestation,changes in L+1,Ridge on deviation from the mean,1685,0.682296062861901
+TE,2,1,2022,deforestation,changes in L+1,kNN,1685,0.6123981775809823
+TE,2,1,2022,deforestation,changes in L+1,MLP,1685,0.6870831027562732
+TE,2,1,2022,deforestation,changes in L+1,GRU,1685,0.6576074822244596
+TE,2,2,2022,deforestation,changes by L+2,persistence,3377,0.5017312834606344
+TE,2,2,2022,deforestation,changes in L+2 only,persistence,1692,0.49675270846681246
+TE,2,2,2022,deforestation,changes by L+2,mean of past years,3377,0.6385564660755307
+TE,2,2,2022,deforestation,changes in L+2 only,mean of past years,1692,0.5999488770958263
+TE,2,2,2022,deforestation,changes by L+2,damped trend,3377,0.6385563431131172
+TE,2,2,2022,deforestation,changes in L+2 only,damped trend,1692,0.5999483862635909
+TE,2,2,2022,deforestation,changes by L+2,shrink to the mean,3377,0.6385562748006649
+TE,2,2,2022,deforestation,changes in L+2 only,shrink to the mean,1692,0.5999484135320485
+TE,2,2,2022,deforestation,changes by L+2,Ridge,3377,0.6919464045639931
+TE,2,2,2022,deforestation,changes in L+2 only,Ridge,1692,0.678251643579009
+TE,2,2,2022,deforestation,changes by L+2,Ridge on deviation from the mean,3377,0.6493147345669122
+TE,2,2,2022,deforestation,changes in L+2 only,Ridge on deviation from the mean,1692,0.6223614495126691
+TE,2,2,2022,deforestation,changes by L+2,kNN,3377,0.6227890913976617
+TE,2,2,2022,deforestation,changes in L+2 only,kNN,1692,0.6369858505064625
+TE,2,2,2022,deforestation,changes by L+2,MLP,3377,0.6791456893927348
+TE,2,2,2022,deforestation,changes in L+2 only,MLP,1692,0.6606079971623353
+TE,2,2,2022,deforestation,changes by L+2,GRU,3377,0.6771455691081693
+TE,2,2,2022,deforestation,changes in L+2 only,GRU,1692,0.660424153221681
+TE,3,1,2022,deforestation,changes in L+1,persistence,1685,0.5067305409618493
+TE,3,1,2022,deforestation,changes in L+1,mean of past years,1685,0.6728556333409911
+TE,3,1,2022,deforestation,changes in L+1,damped trend,1685,0.6773247712461073
+TE,3,1,2022,deforestation,changes in L+1,shrink to the mean,1685,0.6741418357648775
+TE,3,1,2022,deforestation,changes in L+1,Ridge,1685,0.6709412390620222
+TE,3,1,2022,deforestation,changes in L+1,Ridge on deviation from the mean,1685,0.6644465370177836
+TE,3,1,2022,deforestation,changes in L+1,kNN,1685,0.5702475227056225
+TE,3,1,2022,deforestation,changes in L+1,MLP,1685,0.683820020925125
+TE,3,1,2022,deforestation,changes in L+1,GRU,1685,0.6845968134775109
+TE,3,1,2022,deforestation,changes in L+1,transformer (raw head),1685,0.4868907460401214
+TE,3,1,2022,deforestation,changes in L+1,transformer (anom head),1685,0.6752222918022633
+TE,3,2,2022,deforestation,changes by L+2,persistence,3377,0.5017312834606344
+TE,3,2,2022,deforestation,changes in L+2 only,persistence,1692,0.49675270846681246
+TE,3,2,2022,deforestation,changes by L+2,mean of past years,3377,0.6148822666312062
+TE,3,2,2022,deforestation,changes in L+2 only,mean of past years,1692,0.5571487424550905
+TE,3,2,2022,deforestation,changes by L+2,damped trend,3377,0.6385561655007417
+TE,3,2,2022,deforestation,changes in L+2 only,damped trend,1692,0.5999483317266758
+TE,3,2,2022,deforestation,changes by L+2,shrink to the mean,3377,0.6156638293954985
+TE,3,2,2022,deforestation,changes in L+2 only,shrink to the mean,1692,0.5578172014229336
+TE,3,2,2022,deforestation,changes by L+2,Ridge,3377,0.6909907680093006
+TE,3,2,2022,deforestation,changes in L+2 only,Ridge,1692,0.6653068159581994
+TE,3,2,2022,deforestation,changes by L+2,Ridge on deviation from the mean,3377,0.6467533045260633
+TE,3,2,2022,deforestation,changes in L+2 only,Ridge on deviation from the mean,1692,0.6106777607840751
+TE,3,2,2022,deforestation,changes by L+2,kNN,3377,0.6407191973210371
+TE,3,2,2022,deforestation,changes in L+2 only,kNN,1692,0.6812990300500583
+TE,3,2,2022,deforestation,changes by L+2,MLP,3377,0.6743599512620713
+TE,3,2,2022,deforestation,changes in L+2 only,MLP,1692,0.6508903096845999
+TE,3,2,2022,deforestation,changes by L+2,GRU,3377,0.7010837142048558
+TE,3,2,2022,deforestation,changes in L+2 only,GRU,1692,0.6800111953379226
+TE,3,2,2022,deforestation,changes by L+2,transformer (raw head),3377,0.5478596082925742
+TE,3,2,2022,deforestation,changes in L+2 only,transformer (raw head),1692,0.5246268802419519
+TE,3,2,2022,deforestation,changes by L+2,transformer (anom head),3377,0.6572980282922305
+TE,3,2,2022,deforestation,changes in L+2 only,transformer (anom head),1692,0.6084843951343474
+TE,2,1,2021,built_gain,changes in L+1,persistence,5853,0.5007532000244598
+TE,2,1,2021,crop_expansion,changes in L+1,persistence,2680,0.5029618984041271
+TE,2,1,2021,tree_gain,changes in L+1,persistence,2961,0.49847764884472245
+TE,2,1,2021,water_gain,changes in L+1,persistence,1812,0.4983624235201712
+TE,2,1,2021,built_gain,changes in L+1,mean of past years,5853,0.5400262372638729
+TE,2,1,2021,crop_expansion,changes in L+1,mean of past years,2680,0.6422784384541259
+TE,2,1,2021,tree_gain,changes in L+1,mean of past years,2961,0.4889483147675695
+TE,2,1,2021,water_gain,changes in L+1,mean of past years,1812,0.588642589500326
+TE,2,1,2021,built_gain,changes in L+1,damped trend,5853,0.540026166812324
+TE,2,1,2021,crop_expansion,changes in L+1,damped trend,2680,0.642278602773831
+TE,2,1,2021,tree_gain,changes in L+1,damped trend,2961,0.48894832791000303
+TE,2,1,2021,water_gain,changes in L+1,damped trend,1812,0.5886424954060485
+TE,2,1,2021,built_gain,changes in L+1,shrink to the mean,5853,0.5400262687154571
+TE,2,1,2021,crop_expansion,changes in L+1,shrink to the mean,2680,0.642278567052156
+TE,2,1,2021,tree_gain,changes in L+1,shrink to the mean,2961,0.48894826482632225
+TE,2,1,2021,water_gain,changes in L+1,shrink to the mean,1812,0.5886425054875783
+TE,2,1,2021,built_gain,changes in L+1,Ridge,5853,0.49859917285503635
+TE,2,1,2021,crop_expansion,changes in L+1,Ridge,2680,0.5820640612515274
+TE,2,1,2021,tree_gain,changes in L+1,Ridge,2961,0.4823541671026669
+TE,2,1,2021,water_gain,changes in L+1,Ridge,1812,0.5535548569369098
+TE,2,1,2021,built_gain,changes in L+1,Ridge on deviation from the mean,5853,0.5334412379319422
+TE,2,1,2021,crop_expansion,changes in L+1,Ridge on deviation from the mean,2680,0.5949474191232701
+TE,2,1,2021,tree_gain,changes in L+1,Ridge on deviation from the mean,2961,0.4798482073113534
+TE,2,1,2021,water_gain,changes in L+1,Ridge on deviation from the mean,1812,0.5758658098387988
+TE,2,1,2021,built_gain,changes in L+1,kNN,5853,0.38804885313697557
+TE,2,1,2021,crop_expansion,changes in L+1,kNN,2680,0.5243712413653567
+TE,2,1,2021,tree_gain,changes in L+1,kNN,2961,0.4743591727086245
+TE,2,1,2021,water_gain,changes in L+1,kNN,1812,0.5716969326287125
+TE,2,1,2021,built_gain,changes in L+1,MLP,5853,0.47422450828775536
+TE,2,1,2021,crop_expansion,changes in L+1,MLP,2680,0.559486019393726
+TE,2,1,2021,tree_gain,changes in L+1,MLP,2961,0.45808247121992374
+TE,2,1,2021,water_gain,changes in L+1,MLP,1812,0.5836941748060905
+TE,2,1,2021,built_gain,changes in L+1,GRU,5853,0.4794527064024121
+TE,2,1,2021,crop_expansion,changes in L+1,GRU,2680,0.567774148138072
+TE,2,1,2021,tree_gain,changes in L+1,GRU,2961,0.471074492190958
+TE,2,1,2021,water_gain,changes in L+1,GRU,1812,0.5699490037244128
+TE,2,2,2021,built_gain,changes by L+2,persistence,11899,0.5035603998162835
+TE,2,2,2021,built_gain,changes in L+2 only,persistence,6046,0.5062779883676471
+TE,2,2,2021,crop_expansion,changes by L+2,persistence,5050,0.4989386975765816
+TE,2,2,2021,crop_expansion,changes in L+2 only,persistence,2370,0.4943892552905808
+TE,2,2,2021,tree_gain,changes by L+2,persistence,6016,0.4977810936268907
+TE,2,2,2021,tree_gain,changes in L+2 only,persistence,3055,0.4971059708772998
+TE,2,2,2021,water_gain,changes by L+2,persistence,3124,0.49471799019333884
+TE,2,2,2021,water_gain,changes in L+2 only,persistence,1312,0.48968467221451245
+TE,2,2,2021,built_gain,changes by L+2,mean of past years,11899,0.5239438875323452
+TE,2,2,2021,built_gain,changes in L+2 only,mean of past years,6046,0.508374917473028
+TE,2,2,2021,crop_expansion,changes by L+2,mean of past years,5050,0.6141094796084494
+TE,2,2,2021,crop_expansion,changes in L+2 only,mean of past years,2370,0.582255973403212
+TE,2,2,2021,tree_gain,changes by L+2,mean of past years,6016,0.49302231832071447
+TE,2,2,2021,tree_gain,changes in L+2 only,mean of past years,3055,0.496970967918378
+TE,2,2,2021,water_gain,changes by L+2,mean of past years,3124,0.5906701816444083
+TE,2,2,2021,water_gain,changes in L+2 only,mean of past years,1312,0.5934704842092537
+TE,2,2,2021,built_gain,changes by L+2,damped trend,11899,0.5239438640168474
+TE,2,2,2021,built_gain,changes in L+2 only,damped trend,6046,0.508374887025439
+TE,2,2,2021,crop_expansion,changes by L+2,damped trend,5050,0.6141096009348197
+TE,2,2,2021,crop_expansion,changes in L+2 only,damped trend,2370,0.5822562238468203
+TE,2,2,2021,tree_gain,changes by L+2,damped trend,6016,0.4930223053836315
+TE,2,2,2021,tree_gain,changes in L+2 only,damped trend,3055,0.496971008680141
+TE,2,2,2021,water_gain,changes by L+2,damped trend,3124,0.5906702791034987
+TE,2,2,2021,water_gain,changes in L+2 only,damped trend,1312,0.5934706327273992
+TE,2,2,2021,built_gain,changes by L+2,shrink to the mean,11899,0.5239438565909008
+TE,2,2,2021,built_gain,changes in L+2 only,shrink to the mean,6046,0.5083749016402819
+TE,2,2,2021,crop_expansion,changes by L+2,shrink to the mean,5050,0.6141096274749631
+TE,2,2,2021,crop_expansion,changes in L+2 only,shrink to the mean,2370,0.5822561672950377
+TE,2,2,2021,tree_gain,changes by L+2,shrink to the mean,6016,0.49302227950946553
+TE,2,2,2021,tree_gain,changes in L+2 only,shrink to the mean,3055,0.496970967918378
+TE,2,2,2021,water_gain,changes by L+2,shrink to the mean,3124,0.5906702615608623
+TE,2,2,2021,water_gain,changes in L+2 only,shrink to the mean,1312,0.5934706095214389
+TE,2,2,2021,built_gain,changes by L+2,Ridge,11899,0.4871176064012561
+TE,2,2,2021,built_gain,changes in L+2 only,Ridge,6046,0.4736085998684011
+TE,2,2,2021,crop_expansion,changes by L+2,Ridge,5050,0.5844470512763156
+TE,2,2,2021,crop_expansion,changes in L+2 only,Ridge,2370,0.5468151571056992
+TE,2,2,2021,tree_gain,changes by L+2,Ridge,6016,0.49971218871515427
+TE,2,2,2021,tree_gain,changes in L+2 only,Ridge,3055,0.514496044618641
+TE,2,2,2021,water_gain,changes by L+2,Ridge,3124,0.5953431968845775
+TE,2,2,2021,water_gain,changes in L+2 only,Ridge,1312,0.5933169907060315
+TE,2,2,2021,built_gain,changes by L+2,Ridge on deviation from the mean,11899,0.5118380734415156
+TE,2,2,2021,built_gain,changes in L+2 only,Ridge on deviation from the mean,6046,0.4972796187556544
+TE,2,2,2021,crop_expansion,changes by L+2,Ridge on deviation from the mean,5050,0.5879217361500262
+TE,2,2,2021,crop_expansion,changes in L+2 only,Ridge on deviation from the mean,2370,0.5519398392442872
+TE,2,2,2021,tree_gain,changes by L+2,Ridge on deviation from the mean,6016,0.49163518099786346
+TE,2,2,2021,tree_gain,changes in L+2 only,Ridge on deviation from the mean,3055,0.4982061537880683
+TE,2,2,2021,water_gain,changes by L+2,Ridge on deviation from the mean,3124,0.581616641487396
+TE,2,2,2021,water_gain,changes in L+2 only,Ridge on deviation from the mean,1312,0.5693940869950977
+TE,2,2,2021,built_gain,changes by L+2,kNN,11899,0.42330082431708205
+TE,2,2,2021,built_gain,changes in L+2 only,kNN,6046,0.4425677980969614
+TE,2,2,2021,crop_expansion,changes by L+2,kNN,5050,0.45504821964926057
+TE,2,2,2021,crop_expansion,changes in L+2 only,kNN,2370,0.46888834383742295
+TE,2,2,2021,tree_gain,changes by L+2,kNN,6016,0.4684250980982778
+TE,2,2,2021,tree_gain,changes in L+2 only,kNN,3055,0.4350746461248442
+TE,2,2,2021,water_gain,changes by L+2,kNN,3124,0.558805877506679
+TE,2,2,2021,water_gain,changes in L+2 only,kNN,1312,0.545441447166749
+TE,2,2,2021,built_gain,changes by L+2,MLP,11899,0.4622703369904606
+TE,2,2,2021,built_gain,changes in L+2 only,MLP,6046,0.4529436215051156
+TE,2,2,2021,crop_expansion,changes by L+2,MLP,5050,0.5663049598978431
+TE,2,2,2021,crop_expansion,changes in L+2 only,MLP,2370,0.5331723546449534
+TE,2,2,2021,tree_gain,changes by L+2,MLP,6016,0.46225059710330224
+TE,2,2,2021,tree_gain,changes in L+2 only,MLP,3055,0.4713522202792166
+TE,2,2,2021,water_gain,changes by L+2,MLP,3124,0.6419199369831081
+TE,2,2,2021,water_gain,changes in L+2 only,MLP,1312,0.6101228027854281
+TE,2,2,2021,built_gain,changes by L+2,GRU,11899,0.47208350516097164
+TE,2,2,2021,built_gain,changes in L+2 only,GRU,6046,0.46161313279827
+TE,2,2,2021,crop_expansion,changes by L+2,GRU,5050,0.5758592030222398
+TE,2,2,2021,crop_expansion,changes in L+2 only,GRU,2370,0.5400168895937933
+TE,2,2,2021,tree_gain,changes by L+2,GRU,6016,0.48260623037289274
+TE,2,2,2021,tree_gain,changes in L+2 only,GRU,3055,0.49422361999968767
+TE,2,2,2021,water_gain,changes by L+2,GRU,3124,0.635745299368752
+TE,2,2,2021,water_gain,changes in L+2 only,GRU,1312,0.6185905694839172
+TE,2,1,2021,water_loss,changes in L+1,persistence,1603,0.4883624026867432
+TE,2,1,2021,water_loss,changes in L+1,mean of past years,1603,0.6627156273767507
+TE,2,1,2021,water_loss,changes in L+1,damped trend,1603,0.6627169092198703
+TE,2,1,2021,water_loss,changes in L+1,shrink to the mean,1603,0.6627164819388305
+TE,2,1,2021,water_loss,changes in L+1,Ridge,1603,0.6396708226869141
+TE,2,1,2021,water_loss,changes in L+1,Ridge on deviation from the mean,1603,0.6660584178637656
+TE,2,1,2021,water_loss,changes in L+1,kNN,1603,0.551434724275545
+TE,2,1,2021,water_loss,changes in L+1,MLP,1603,0.6020206120373615
+TE,2,1,2021,water_loss,changes in L+1,GRU,1603,0.6061147335048155
+TE,2,2,2021,water_loss,changes by L+2,persistence,3527,0.4893740265894023
+TE,2,2,2021,water_loss,changes in L+2 only,persistence,1924,0.4902168712442685
+TE,2,2,2021,water_loss,changes by L+2,mean of past years,3527,0.62124309145496
+TE,2,2,2021,water_loss,changes in L+2 only,mean of past years,1924,0.5866898299775013
+TE,2,2,2021,water_loss,changes by L+2,damped trend,3527,0.6212428584190065
+TE,2,2,2021,water_loss,changes in L+2 only,damped trend,1924,0.5866890467917865
+TE,2,2,2021,water_loss,changes by L+2,shrink to the mean,3527,0.6212432468122624
+TE,2,2,2021,water_loss,changes in L+2 only,shrink to the mean,1924,0.5866896875800985
+TE,2,2,2021,water_loss,changes by L+2,Ridge,3527,0.602877023043372
+TE,2,2,2021,water_loss,changes in L+2 only,Ridge,1924,0.5668236835360123
+TE,2,2,2021,water_loss,changes by L+2,Ridge on deviation from the mean,3527,0.6259348819867092
+TE,2,2,2021,water_loss,changes in L+2 only,Ridge on deviation from the mean,1924,0.5982320650471336
+TE,2,2,2021,water_loss,changes by L+2,kNN,3527,0.5719244109045291
+TE,2,2,2021,water_loss,changes in L+2 only,kNN,1924,0.561473029931934
+TE,2,2,2021,water_loss,changes by L+2,MLP,3527,0.5692386327003818
+TE,2,2,2021,water_loss,changes in L+2 only,MLP,1924,0.5424193318713866
+TE,2,2,2021,water_loss,changes by L+2,GRU,3527,0.5708023816274455
+TE,2,2,2021,water_loss,changes in L+2 only,GRU,1924,0.5364301683137299

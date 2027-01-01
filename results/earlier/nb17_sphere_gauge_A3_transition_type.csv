@@ -1,0 +1,7 @@
+level,features,transitions,test_cases,balanced_accuracy
+pixel,gamma (8),21,22405,0.24572072327125694
+pixel,RRR coordinates (8),21,22405,0.34234074465916403
+pixel,gamma + angle (9),21,22405,0.2684605515499138
+cell,gamma (8),7,728,0.5162276554535714
+cell,RRR coordinates (8),7,728,0.6149656217727469
+cell,gamma + angle (9),7,728,0.5498955902779527

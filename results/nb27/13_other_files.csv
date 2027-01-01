@@ -1,0 +1,49 @@
+notebook,what,files_found,expected_from_pdf,opened,usable,years,state,path
+22,tables,36,36.0,36,1.0,,ok,nb22_change_vectors/tables/*.csv
+22,figures,29,29.0,29,1.0,,ok,nb22_change_vectors/figures/*.png
+22,"own embedding, weak labels",2,1.0,2,1.0,,ok,nb22_change_vectors/models/changeembed_weak_*.pt
+22,"own embedding, no labels",2,1.0,2,1.0,,ok,nb22_change_vectors/models/changeembed_ssl_*.pt
+22,seasonal Sentinel-1/2,1278,,100,1.0,2018–2023,ok,nb22_change_vectors/cache/sentinel/*.npz
+22,eight cities,48,,48,1.0,"2018, 2023",ok,nb22_change_vectors/cache/city/*.npz
+22,Telangana layers,42,,42,1.0,,ok,nb22_change_vectors/cache/region/*
+22,"events, 40 m",160,,100,1.0,,ok,nb22_change_vectors/cache/events_v2_g4/*.npz
+22,"events, 160 m",160,,100,1.0,,ok,nb22_change_vectors/cache/events_v2_g16/*.npz
+22,cell history,160,,100,1.0,,ok,nb22_change_vectors/cache/cellhist_v1/*.npz
+23,table,1,1.0,1,1.0,,ok,nb23_block_forecasts/tables/2_reliability.csv
+23,table,1,1.0,1,1.0,,ok,nb23_block_forecasts/tables/8_chips.csv
+23,table,1,1.0,1,1.0,,ok,nb23_block_forecasts/tables/8_chip_gains.csv
+23,table,1,1.0,1,1.0,,ok,nb23_block_forecasts/tables/9_leaderboard.csv
+23,table,1,1.0,1,1.0,,ok,nb23_block_forecasts/tables/9_forecast*.csv
+23,table,1,1.0,1,1.0,,ok,nb23_block_forecasts/tables/10_strict.csv
+23,four 256 km regions,168,,100,1.0,2015–2025,ok,nb23_block_forecasts/cache/region/*_256_*.npz
+23,finished experiments,1,1.0,1,1.0,,ok,nb23_block_forecasts/cache/experiments_*.json
+23,chip tables,240,,100,1.0,,ok,nb23_block_forecasts/cache/chipblocks_v1/*.npz
+24,table,1,1.0,1,1.0,,ok,nb24_anomalies/tables/3_controlled.csv
+24,table,1,1.0,1,1.0,,ok,nb24_anomalies/tables/4_additions.csv
+24,table,1,1.0,1,1.0,,ok,nb24_anomalies/tables/5_alarms.csv
+24,table,1,1.0,1,1.0,,ok,nb24_anomalies/tables/6_fires.csv
+24,table,1,1.0,1,1.0,,ok,nb24_anomalies/tables/6_swapped.csv
+24,networks,16,,16,1.0,,ok,nb24_anomalies/models/*.pt
+24,monthly Sentinel-1/2,992,,100,1.0,2020–2025,ok,nb24_anomalies/cache/monthly_v1/*.npz
+24,MODIS fires,535,,100,1.0,,ok,nb24_anomalies/cache/burn_v1/*.npz
+25,table,1,1.0,1,1.0,,ok,nb25_change_detector/tables/5_scores.csv
+25,table,1,1.0,1,1.0,,ok,nb25_change_detector/tables/5_comparisons.csv
+25,table,1,1.0,1,1.0,,ok,nb25_change_detector/tables/5_your_files.csv
+25,table,1,1.0,1,1.0,,ok,nb25_change_detector/tables/6_regions.csv
+25,table,1,1.0,1,1.0,,ok,nb25_change_detector/tables/6_simple_or_complex.csv
+25,table,1,1.0,1,1.0,,ok,nb25_change_detector/tables/7_alarms.csv
+25,table,1,1.0,1,1.0,,ok,nb25_change_detector/tables/7_alarms_new_regions.csv
+25,trained detectors,57,,57,1.0,,ok,nb25_change_detector/models/detector_*.pt
+25,"chosen tiles, per region",12,,12,1.0,,ok,nb25_change_detector/cache/tiles/places_*.npz
+25,"tile images, seasonal",576,,100,0.97,2020–2023,some unusable,nb25_change_detector/cache/tiles/seasonal/*.npz
+25,"tile images, monthly",992,,100,0.98,2020–2023,some unusable,nb25_change_detector/cache/tiles/monthly40/*.npz
+25,tile labels,144,144.0,100,1.0,,ok,nb25_change_detector/cache/tiles/labels/*.npz
+25,compressed inputs,248,,100,1.0,,ok,nb25_change_detector/cache/compact_*/*.npz
+26,table,1,1.0,1,1.0,,ok,nb26_clusters_and_drift/agreed_pixels.csv
+26,table,1,1.0,1,1.0,,ok,nb26_clusters_and_drift/agreed_cells_160m.csv
+26,one table per place,228,228.0,100,1.0,,ok,nb26_clusters_and_drift/cache/places_v1_*/*.npz
+22,summary,1,1.0,1,1.0,,ok,nb22_change_vectors/summary.json
+23,summary,1,1.0,1,1.0,,ok,nb23_block_forecasts/summary.json
+24,summary,1,1.0,1,1.0,,ok,nb24_anomalies/summary.json
+25,summary,1,1.0,1,1.0,,ok,nb25_change_detector/summary.json
+26,summary,1,1.0,1,1.0,,ok,nb26_clusters_and_drift/summary.json

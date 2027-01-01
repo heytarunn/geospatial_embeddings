@@ -1,0 +1,13 @@
+input,AUC,AUC,AUC,found at 1% false alarms,found at 1% false alarms,found at 1% false alarms
+,new buildings,forest loss,land-cover change,new buildings,forest loss,land-cover change
+Presto,0.952,0.992,0.759,0.697,0.826,0.142
+OlmoEarth,0.976,0.99,0.755,0.893,0.827,0.15
+Prithvi,0.889,0.968,0.706,0.307,0.641,0.087
+Presto (your files),0.787,0.943,0.694,0.187,0.556,0.074
+Prithvi (your files),0.662,0.951,0.669,0.087,0.556,0.043
+OlmoEarth (your files),0.666,0.945,0.65,0.042,0.565,0.035
+Yearly embeddings,0.994,0.996,0.803,0.909,0.906,0.191
+Monthly models,0.988,0.991,0.774,0.897,0.826,0.139
+"Your monthly files, all three",0.862,0.962,0.696,0.209,0.639,0.078
+All embeddings,0.993,0.995,0.804,0.916,0.896,0.197
+All images,0.994,0.992,0.737,0.868,0.864,0.149

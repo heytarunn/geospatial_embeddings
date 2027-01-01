@@ -1,0 +1,13 @@
+product,representation,truth,pooled_r,mean_class_r
+AlphaEarth,gamma (geodesic progress),Dynamic World share change,0.13696613788572695,0.17781228088778064
+AlphaEarth,gamma (geodesic progress),Esri share change,0.09584014661310505,0.12287299808032082
+AlphaEarth,probe change (supervised),Dynamic World share change,0.3039164979267842,0.26013999781404806
+AlphaEarth,probe change (supervised),Esri share change,0.20589520390004862,0.20732029324615497
+TESSERA,gamma (geodesic progress),Dynamic World share change,0.08275875622764618,0.1335785647766185
+TESSERA,gamma (geodesic progress),Esri share change,0.0511100655779242,0.0835670357071814
+TESSERA,probe change (supervised),Dynamic World share change,0.31569794766985304,0.32463947444090235
+TESSERA,probe change (supervised),Esri share change,0.1992509603398056,0.23712744013597972
+prithvi,gamma (geodesic progress),Dynamic World share change,0.22902768368167872,0.2561610466212441
+prithvi,gamma (geodesic progress),Esri share change,0.172549236770556,0.1987538282296615
+prithvi,probe change (supervised),Dynamic World share change,0.2933705778003786,0.3086948591640618
+prithvi,probe change (supervised),Esri share change,0.19247978052210712,0.22174596429860816

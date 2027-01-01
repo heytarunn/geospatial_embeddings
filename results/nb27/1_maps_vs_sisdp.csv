@@ -1,0 +1,5 @@
+pixels,map,macro_F1,accuracy,kappa,F1_low,F1_high
+all pixels,Esri,0.503,0.67,0.539,0.456,0.534
+all pixels,Dynamic World,0.509,0.646,0.519,0.462,0.54
+interior (20 m from edges),Esri,0.537,0.709,0.588,0.485,0.569
+interior (20 m from edges),Dynamic World,0.54,0.684,0.563,0.488,0.575

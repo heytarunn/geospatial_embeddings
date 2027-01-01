@@ -1,0 +1,30 @@
+product,level,category,n,drift,x stable
+AlphaEarth,pixel,stable,96577,0.03660375,1.0
+AlphaEarth,pixel,persistent change,8965,0.050749898,1.3864672
+AlphaEarth,pixel,change in last year,5242,0.05185646,1.416698
+AlphaEarth,pixel,flicker (1-year excursion),4706,0.047396988,1.294867
+AlphaEarth,pixel,temporary change (back after >= 2 y),1255,0.049294133,1.3466963
+AlphaEarth,pixel,transitional (A->B->C),1132,0.06266907,1.7120943
+AlphaEarth,pixel,oscillating / recurrent,2123,0.089532815,2.4460013
+AlphaEarth,cell,stable,23834,0.029010782,1.0
+AlphaEarth,cell,changed,10102,0.03798595,1.3093735
+AlphaEarth,cell,fluctuating,4464,0.037995774,1.3097122
+TESSERA,pixel,stable,96532,0.10644205,1.0
+TESSERA,pixel,persistent change,8964,0.12955149,1.2171081
+TESSERA,pixel,change in last year,5241,0.12908207,1.2126981
+TESSERA,pixel,flicker (1-year excursion),4706,0.13461009,1.2646326
+TESSERA,pixel,temporary change (back after >= 2 y),1254,0.13783684,1.2949473
+TESSERA,pixel,transitional (A->B->C),1132,0.14974487,1.4068207
+TESSERA,pixel,oscillating / recurrent,2123,0.13305902,1.2500607
+TESSERA,cell,stable,23832,0.069475025,1.0
+TESSERA,cell,changed,10102,0.07966059,1.1466075
+TESSERA,cell,fluctuating,4464,0.08864853,1.2759769
+presto,cell,stable,23834,0.004587303,1.0
+presto,cell,changed,10102,0.0059439344,1.2957362
+presto,cell,fluctuating,4464,0.0058279634,1.2704554
+prithvi,cell,stable,23834,0.067643836,1.0
+prithvi,cell,changed,10102,0.08820736,1.3039969
+prithvi,cell,fluctuating,4464,0.08244779,1.2188514
+olmoearth,cell,stable,23834,0.075342305,1.0
+olmoearth,cell,changed,10102,0.095506474,1.267634
+olmoearth,cell,fluctuating,4464,0.09206053,1.2218969

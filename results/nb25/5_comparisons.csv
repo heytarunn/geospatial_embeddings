@@ -1,0 +1,97 @@
+places,change,question,score,difference,low,high,verdict
+current places,new buildings,embeddings against images,AUC,0.001869463780168501,0.00033808475825452823,0.0032429163324311787,better
+current places,new buildings,embeddings against images,found at 1% false alarms,0.07263294422827504,0.03808950553331287,0.10125168144920993,better
+current places,new buildings,embeddings against the image network,AUC,0.008551736476665073,0.006256631613675259,0.010917592960805795,better
+current places,new buildings,embeddings against the image network,found at 1% false alarms,0.1572632944228275,0.12074645641754825,0.18802371797142972,better
+current places,new buildings,monthly models added to yearly embeddings,AUC,0.0007820742049836626,-0.0008761407713507418,0.0020510536222643435,not settled
+current places,new buildings,monthly models added to yearly embeddings,found at 1% false alarms,0.029182879377431914,0.014531945290177603,0.04164815634419093,better
+current places,new buildings,embeddings added to images,AUC,0.0018966197574497023,0.00037772107002746746,0.003326205009853967,better
+current places,new buildings,embeddings added to images,found at 1% false alarms,0.08527885862516216,0.0502123156304352,0.11687036779619252,better
+current places,new buildings,images added to embeddings,AUC,2.7155977281201338e-05,-0.0009435170350347826,0.0007327362573897519,not settled
+current places,new buildings,images added to embeddings,found at 1% false alarms,0.012645914396887115,0.0017217309871938897,0.023004709786813442,better
+current places,new buildings,10 m pixels added to everything,AUC,-0.0019165994487883031,-0.005962093640271155,0.0008888306817718379,not settled
+current places,new buildings,10 m pixels added to everything,found at 1% false alarms,-0.023346303501945553,-0.04817192303110656,-0.00247196894962889,worse
+current places,new buildings,"training, AlphaEarth",AUC,0.11957368698116022,0.09552952329085401,0.14988011457926553,better
+current places,new buildings,"training, AlphaEarth",found at 1% false alarms,0.5872243839169908,0.5169478122549152,0.6640143569207975,better
+current places,new buildings,"training, seasonal images",AUC,0.07945088432574299,0.06237581397582753,0.10111065722129006,better
+current places,new buildings,"training, seasonal images",found at 1% false alarms,0.4659533073929961,0.3969332324429404,0.5623906665512725,better
+current places,forest loss,embeddings against images,AUC,0.002121442560413689,-0.0005713254549338326,0.007965323909391262,not settled
+current places,forest loss,embeddings against images,found at 1% false alarms,0.02747768905589476,-0.004714004732495658,0.07763547517854985,not settled
+current places,forest loss,embeddings against the image network,AUC,0.002547569795081306,0.0006918238279080807,0.004698393496646325,better
+current places,forest loss,embeddings against the image network,found at 1% false alarms,0.05143259746359796,0.018881333076204574,0.10126977216089184,better
+current places,forest loss,monthly models added to yearly embeddings,AUC,-0.000578946482275855,-0.0012768796527825809,0.00010566452798182242,not settled
+current places,forest loss,monthly models added to yearly embeddings,found at 1% false alarms,-0.011507750117425997,-0.02631053270868352,0.012656368614573742,not settled
+current places,forest loss,embeddings added to images,AUC,0.002824055147177318,0.0001517152688499668,0.00864537292133734,better
+current places,forest loss,embeddings added to images,found at 1% false alarms,0.04180366369187416,0.01568006571078811,0.08557450068159542,better
+current places,forest loss,images added to embeddings,AUC,0.000702612586763629,-2.372530938004879e-05,0.0015457353195583445,not settled
+current places,forest loss,images added to embeddings,found at 1% false alarms,0.0143259746359794,-0.0025330739979239863,0.028022662370806976,not settled
+current places,forest loss,10 m pixels added to everything,AUC,-0.0016459569798749074,-0.003375807234950409,-0.00039874559292040705,worse
+current places,forest loss,10 m pixels added to everything,found at 1% false alarms,-0.046970408642555195,-0.07840512731077771,-0.018344649009686697,worse
+current places,forest loss,"training, AlphaEarth",AUC,0.02350153881644923,0.011679059538294121,0.0355966397992064,better
+current places,forest loss,"training, AlphaEarth",found at 1% false alarms,0.4866134335368718,0.322994926404806,0.6513044611734026,better
+current places,forest loss,"training, seasonal images",AUC,0.05211935052212846,0.03698954955557213,0.06931533606608208,better
+current places,forest loss,"training, seasonal images",found at 1% false alarms,0.6514795678722405,0.5627549554396842,0.7346132419267217,better
+current places,land-cover change,embeddings against images,AUC,0.05743731119193862,0.03921004353330039,0.07870059266590604,better
+current places,land-cover change,embeddings against images,found at 1% false alarms,0.05326551178079561,0.023438406986256953,0.0859535120674876,better
+current places,land-cover change,embeddings against the image network,AUC,0.06150043964847651,0.0398507212905824,0.08677372658631115,better
+current places,land-cover change,embeddings against the image network,found at 1% false alarms,0.012716541100820572,-0.021942066659854955,0.043616687240277834,not settled
+current places,land-cover change,monthly models added to yearly embeddings,AUC,0.006736021204683085,-0.012362092659265134,0.027334642998324474,not settled
+current places,land-cover change,monthly models added to yearly embeddings,found at 1% false alarms,0.012860501943471353,-0.009090815091065659,0.03776400553539655,not settled
+current places,land-cover change,embeddings added to images,AUC,0.05400543540780234,0.0337784322510107,0.0741372361017276,better
+current places,land-cover change,embeddings added to images,found at 1% false alarms,0.057968232640721734,0.032929353288601707,0.09011445889578973,better
+current places,land-cover change,images added to embeddings,AUC,-0.0034318757841362846,-0.012363551677089423,0.007333643119717689,not settled
+current places,land-cover change,images added to embeddings,found at 1% false alarms,0.004702720859926124,-0.015137396730373892,0.023993238577480185,not settled
+current places,land-cover change,10 m pixels added to everything,AUC,-0.025095360969075053,-0.04600565392200856,-0.006339519334226219,worse
+current places,land-cover change,10 m pixels added to everything,found at 1% false alarms,-0.007246029080090227,-0.03314474305184601,0.01488060038639128,not settled
+current places,land-cover change,"training, AlphaEarth",AUC,0.23693333150710372,0.18645504460101878,0.29258564447823093,better
+current places,land-cover change,"training, AlphaEarth",found at 1% false alarms,0.08949565718124672,0.048643384869647734,0.13112435248415485,better
+current places,land-cover change,"training, seasonal images",AUC,0.24325473788093743,0.192685855424826,0.29118136897089864,better
+current places,land-cover change,"training, seasonal images",found at 1% false alarms,0.13177215797303135,0.07771909107398417,0.18802230751237153,better
+new regions,new buildings,embeddings against images,AUC,0.004664703532767822,0.0031352711420370967,0.0065365533773108836,better
+new regions,new buildings,embeddings against images,found at 1% false alarms,0.055821371610845216,0.032948159577267856,0.0806273235675423,better
+new regions,new buildings,embeddings against the image network,AUC,0.01172997442465129,0.007696958044843863,0.01676424876763211,better
+new regions,new buildings,embeddings against the image network,found at 1% false alarms,0.12121212121212122,0.09222704390743681,0.1640948572535206,better
+new regions,new buildings,monthly models added to yearly embeddings,AUC,0.0028583288661616635,0.0018827778451263378,0.004188649812113682,better
+new regions,new buildings,monthly models added to yearly embeddings,found at 1% false alarms,0.054625199362041466,0.03391528907624505,0.07650399353476607,better
+new regions,new buildings,embeddings added to images,AUC,0.004467135469191197,0.003266705551517199,0.005781813166417376,better
+new regions,new buildings,embeddings added to images,found at 1% false alarms,0.05940988835725669,0.03628420913601547,0.08013866449413903,better
+new regions,new buildings,images added to embeddings,AUC,-0.00019756806357662526,-0.0007429636491474601,0.0002706157537689575,not settled
+new regions,new buildings,images added to embeddings,found at 1% false alarms,0.0035885167464114742,-0.005530824550725588,0.012095377976124509,not settled
+new regions,new buildings,10 m pixels added to everything,AUC,-0.0012113377492071198,-0.0022826227444931097,-0.00033991146989733597,worse
+new regions,new buildings,10 m pixels added to everything,found at 1% false alarms,-0.00797448165869219,-0.017358899936243836,0.003992602143529694,not settled
+new regions,new buildings,"training, AlphaEarth",AUC,0.12762263738388213,0.09623416496700933,0.15413940090067427,better
+new regions,new buildings,"training, AlphaEarth",found at 1% false alarms,0.567384370015949,0.4760006093171744,0.639174243608588,better
+new regions,new buildings,"training, seasonal images",AUC,0.06975179321697733,0.04967611203618984,0.08506271557250925,better
+new regions,new buildings,"training, seasonal images",found at 1% false alarms,0.4529505582137161,0.3625428363413476,0.5307799318830174,better
+new regions,forest loss,embeddings against images,AUC,0.0026956646677429585,0.0013310956976978511,0.0047303412983011935,better
+new regions,forest loss,embeddings against images,found at 1% false alarms,0.053672316384180796,0.027629632586728507,0.09213783435977571,better
+new regions,forest loss,embeddings against the image network,AUC,0.009765492975674861,0.004517628097840831,0.019907810385824388,better
+new regions,forest loss,embeddings against the image network,found at 1% false alarms,0.10875706214689262,0.05853459858918373,0.1909189537884119,better
+new regions,forest loss,monthly models added to yearly embeddings,AUC,0.0006915651329879591,0.00025155347701718845,0.0013289104524991826,better
+new regions,forest loss,monthly models added to yearly embeddings,found at 1% false alarms,0.013418079096045199,-0.00035978021535790434,0.029262740183792872,not settled
+new regions,forest loss,embeddings added to images,AUC,0.0020064039593380434,0.0008773402506914524,0.0038240103763865314,better
+new regions,forest loss,embeddings added to images,found at 1% false alarms,0.04096045197740117,0.01791509282970557,0.06874915466287956,better
+new regions,forest loss,images added to embeddings,AUC,-0.0006892607084049152,-0.0012019622538165548,-0.00025405413483995385,worse
+new regions,forest loss,images added to embeddings,found at 1% false alarms,-0.012711864406779627,-0.028529492968404267,-0.0007633900008158711,worse
+new regions,forest loss,10 m pixels added to everything,AUC,-0.0008722247046606402,-0.001439374195388496,-0.00026117699924348424,worse
+new regions,forest loss,10 m pixels added to everything,found at 1% false alarms,-0.02330508474576276,-0.04611344835401446,-0.004756373231158319,worse
+new regions,forest loss,"training, AlphaEarth",AUC,0.018576442079641486,0.009202482504765385,0.024585673474339,better
+new regions,forest loss,"training, AlphaEarth",found at 1% false alarms,0.423728813559322,0.21435593622660912,0.5948641153901251,better
+new regions,forest loss,"training, seasonal images",AUC,0.044160840496070164,0.022003976106733346,0.05888638882268059,better
+new regions,forest loss,"training, seasonal images",found at 1% false alarms,0.5783898305084745,0.4087298934108527,0.683871732407717,better
+new regions,land-cover change,embeddings against images,AUC,0.047233415690423386,0.03223530260156462,0.06140502948155386,better
+new regions,land-cover change,embeddings against images,found at 1% false alarms,0.033906177426846235,0.0013469135745743952,0.07484842818054763,better
+new regions,land-cover change,embeddings against the image network,AUC,0.08003160426450606,0.04971489716353138,0.11541869030717342,better
+new regions,land-cover change,embeddings against the image network,found at 1% false alarms,0.06858646849357483,0.026497038470560636,0.1161676744740238,better
+new regions,land-cover change,monthly models added to yearly embeddings,AUC,-0.004281532228931129,-0.013908355219910873,0.006809390588193579,not settled
+new regions,land-cover change,monthly models added to yearly embeddings,found at 1% false alarms,0.039944263817928455,0.0018010307634635523,0.07272759053369428,better
+new regions,land-cover change,embeddings added to images,AUC,0.04914430768436806,0.0319829893231131,0.0690217993446604,better
+new regions,land-cover change,embeddings added to images,found at 1% false alarms,0.013314754605976142,-0.017821892953778846,0.05142688909179675,not settled
+new regions,land-cover change,images added to embeddings,AUC,0.0019108919939446745,-0.009343201903448079,0.013309785807024677,not settled
+new regions,land-cover change,images added to embeddings,found at 1% false alarms,-0.020591422820870092,-0.03656591391656484,-0.0052667165367394145,worse
+new regions,land-cover change,10 m pixels added to everything,AUC,-0.036347710343878514,-0.0544450659201591,-0.019134839673700114,worse
+new regions,land-cover change,10 m pixels added to everything,found at 1% false alarms,-0.016875677349434903,-0.03826776570607139,0.010001213674922505,not settled
+new regions,land-cover change,"training, AlphaEarth",AUC,0.16201475331578674,0.10438519156284266,0.21515763308448238,better
+new regions,land-cover change,"training, AlphaEarth",found at 1% false alarms,0.059606750270939785,0.01804273398914494,0.1045636952157532,better
+new regions,land-cover change,"training, seasonal images",AUC,0.23886653098174815,0.19953289486824358,0.27126106862659605,better
+new regions,land-cover change,"training, seasonal images",found at 1% false alarms,0.09722867316922124,0.061343387716473165,0.14785260102195683,better

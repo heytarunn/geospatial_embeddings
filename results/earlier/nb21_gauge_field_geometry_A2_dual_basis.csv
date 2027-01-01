@@ -1,0 +1,13 @@
+encoder,test,positives,negatives,auc_gamma,auc_gamma_dual,balanced_accuracy
+AE,crops -> built vs stable crops,353,69475.0,0.6618525627760613,0.7922355545996023,
+AE,crops -> built vs crops -> grass,353,205.0,0.6636219166724245,0.8103088509638637,
+AE,destination class of confirmed changes (gamma),2736,,,,0.4300997798880494
+AE,destination class of confirmed changes (gamma~),2736,,,,0.4625501861239961
+TESSERA,crops -> built vs stable crops,222,38822.0,0.7282700182537903,0.7297689477638991,
+TESSERA,crops -> built vs crops -> grass,222,87.0,0.6928135031583308,0.7184425805115461,
+TESSERA,destination class of confirmed changes (gamma),1868,,,,0.407019463748219
+TESSERA,destination class of confirmed changes (gamma~),1868,,,,0.46182330906070795
+Prithvi,crops -> built vs stable crops,171,34121.0,0.6786340527716035,0.6685300044166863,
+Prithvi,crops -> built vs crops -> grass,171,60.0,0.626803118908382,0.6355750487329435,
+Prithvi,destination class of confirmed changes (gamma),1159,,,,0.4010783723123037
+Prithvi,destination class of confirmed changes (gamma~),1159,,,,0.3843743262907078

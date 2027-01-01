@@ -1,0 +1,85 @@
+type,comparison,diff,lo,hi,sig
+new_buildings,yearly TE + history - yearly AE + history,0.027584790687137813,0.001972141347974513,0.04966554182436896,True
+new_buildings,yearly TE - yearly AE + history,0.0156913642863409,-0.008215236495219547,0.03739403782110379,False
+new_buildings,presto monthly (XGB) - yearly AE + history,-0.04563149247832198,-0.08966243979083688,-0.00531590502931983,True
+new_buildings,presto monthly + history (XGB) - yearly AE + history,-0.01918039485602428,-0.06337999642506112,0.017739559350102324,False
+new_buildings,presto monthly + history (GRU) - yearly AE + history,0.02128600520655596,-0.02156126177944554,0.05397275763251525,False
+new_buildings,prithvi monthly (XGB) - yearly AE + history,-0.00433171314334335,-0.036005620792408204,0.021704950563942702,False
+new_buildings,prithvi monthly + history (XGB) - yearly AE + history,0.010150631010309214,-0.015539612718706889,0.03280151487134232,False
+new_buildings,prithvi monthly + history (GRU) - yearly AE + history,0.05363699758162294,0.029700488903141812,0.0787672011372248,True
+new_buildings,olmoearth monthly (XGB) - yearly AE + history,-0.05184176350936493,-0.07880906504126038,-0.02718858659529533,True
+new_buildings,olmoearth monthly + history (XGB) - yearly AE + history,-0.014602368045538662,-0.04144678569745263,0.008909211002976983,False
+new_buildings,olmoearth monthly + history (GRU) - yearly AE + history,-0.026056010913264233,-0.06324350777746987,0.00440455921478512,False
+new_buildings,all monthly products + history (XGB) - yearly AE + history,-0.0019069066761847938,-0.03585038848848417,0.025049188410433798,False
+built_gain,yearly TE + history - yearly AE + history,-0.020262310700329557,-0.03504533752068491,-0.006228283890892977,True
+built_gain,yearly TE - yearly AE + history,-0.13191188044076949,-0.16696233869925706,-0.09876748261568175,True
+built_gain,presto monthly (XGB) - yearly AE + history,-0.1606653467618531,-0.19769673699319015,-0.12246828292676323,True
+built_gain,presto monthly + history (XGB) - yearly AE + history,-0.03477416611565479,-0.05956016769731604,-0.010440662432995561,True
+built_gain,presto monthly + history (GRU) - yearly AE + history,-0.17036242459477025,-0.22426910947252449,-0.12228214970921787,True
+built_gain,prithvi monthly (XGB) - yearly AE + history,-0.1645975667897362,-0.19698512284441125,-0.12858639303479016,True
+built_gain,prithvi monthly + history (XGB) - yearly AE + history,-0.02326791504424777,-0.050810256365757034,0.0037347295927100048,False
+built_gain,prithvi monthly + history (GRU) - yearly AE + history,-0.06874160792897897,-0.09869840099841241,-0.041894481536284445,True
+built_gain,olmoearth monthly (XGB) - yearly AE + history,-0.22873015381840134,-0.26610631986705846,-0.18779675332527843,True
+built_gain,olmoearth monthly + history (XGB) - yearly AE + history,-0.033307026402683244,-0.06247735073697406,-0.007121752674269942,True
+built_gain,olmoearth monthly + history (GRU) - yearly AE + history,-0.1330461091644172,-0.17943412617167934,-0.08449647710952728,True
+built_gain,all monthly products + history (XGB) - yearly AE + history,-0.012833315626998354,-0.03506960891874977,0.0068786506149916314,False
+crop_expansion,yearly TE + history - yearly AE + history,-0.013232282058473188,-0.07917971203007894,0.05882178753039829,False
+crop_expansion,yearly TE - yearly AE + history,-0.13511593537062003,-0.23302485869772321,-0.05411551587108788,True
+crop_expansion,presto monthly (XGB) - yearly AE + history,-0.12437402677100957,-0.18770045406752284,-0.04811133734428643,True
+crop_expansion,presto monthly + history (XGB) - yearly AE + history,-0.005689513331415845,-0.051756759335457175,0.05588019990090487,False
+crop_expansion,presto monthly + history (GRU) - yearly AE + history,-0.09992727728719601,-0.16710136103580187,-0.039866953482513824,True
+crop_expansion,prithvi monthly (XGB) - yearly AE + history,-0.11292822291088396,-0.18526758278965816,-0.03717541229671387,True
+crop_expansion,prithvi monthly + history (XGB) - yearly AE + history,-0.011989017967502189,-0.07854333065773833,0.06678908814852666,False
+crop_expansion,prithvi monthly + history (GRU) - yearly AE + history,-0.12560381298909643,-0.20185033459062318,-0.0378738090643446,True
+crop_expansion,olmoearth monthly (XGB) - yearly AE + history,-0.14562309212946942,-0.23514845114156346,-0.059056656302877784,True
+crop_expansion,olmoearth monthly + history (XGB) - yearly AE + history,-0.0029321046899527404,-0.061582380067263395,0.06576787994982708,False
+crop_expansion,olmoearth monthly + history (GRU) - yearly AE + history,-0.24272265052608172,-0.3446064974164784,-0.14397967194710265,True
+crop_expansion,all monthly products + history (XGB) - yearly AE + history,0.004462244494058223,-0.05183688764688164,0.0737559317359067,False
+tree_gain,yearly TE + history - yearly AE + history,-0.02411674135611645,-0.04440480909684407,-0.009406845361220585,True
+tree_gain,yearly TE - yearly AE + history,-0.061873003067247724,-0.09251946560635843,-0.033668604851787604,True
+tree_gain,presto monthly (XGB) - yearly AE + history,-0.12668494104995312,-0.18821625424025248,-0.0674828659050442,True
+tree_gain,presto monthly + history (XGB) - yearly AE + history,-0.06391759573577115,-0.11202846953275053,-0.028666025457261678,True
+tree_gain,presto monthly + history (GRU) - yearly AE + history,-0.11166679380475975,-0.1708938980118797,-0.06377477826415705,True
+tree_gain,prithvi monthly (XGB) - yearly AE + history,-0.07297853167039549,-0.11440703067919382,-0.03912388056037987,True
+tree_gain,prithvi monthly + history (XGB) - yearly AE + history,-0.027864583526547762,-0.04718542861996787,-0.009363673347959948,True
+tree_gain,prithvi monthly + history (GRU) - yearly AE + history,-0.0728753814446119,-0.11326352121201154,-0.03911085337706851,True
+tree_gain,olmoearth monthly (XGB) - yearly AE + history,-0.10566355694196788,-0.14584814746797542,-0.06510655895078159,True
+tree_gain,olmoearth monthly + history (XGB) - yearly AE + history,-0.05042012457100945,-0.08060893291283006,-0.023229426672374206,True
+tree_gain,olmoearth monthly + history (GRU) - yearly AE + history,-0.11373768594420146,-0.1564529342617569,-0.07274344967844147,True
+tree_gain,all monthly products + history (XGB) - yearly AE + history,-0.03061768378609876,-0.05156061492092196,-0.00791647544119411,True
+water_gain,yearly TE + history - yearly AE + history,-0.0018833105005290633,-0.024627946436929372,0.01855129281570663,False
+water_gain,yearly TE - yearly AE + history,-0.026348667826644544,-0.05930062834932216,0.00031195826611843955,False
+water_gain,presto monthly (XGB) - yearly AE + history,-0.12202370430005786,-0.20225174947568178,-0.052962114225272826,True
+water_gain,presto monthly + history (XGB) - yearly AE + history,-0.049479115385571815,-0.09694366157919317,-0.009531461682583077,True
+water_gain,presto monthly + history (GRU) - yearly AE + history,-0.11431385361850772,-0.18005254990491354,-0.05967864057256014,True
+water_gain,prithvi monthly (XGB) - yearly AE + history,-0.036016184805319706,-0.08117126323203547,-0.001379403034610471,True
+water_gain,prithvi monthly + history (XGB) - yearly AE + history,-0.012576959758833392,-0.04646115715843496,0.015349996064950086,False
+water_gain,prithvi monthly + history (GRU) - yearly AE + history,-0.012815292531236328,-0.045535805041297686,0.023259700157008276,False
+water_gain,olmoearth monthly (XGB) - yearly AE + history,-0.09962235596117268,-0.14924822987531686,-0.05319637545573066,True
+water_gain,olmoearth monthly + history (XGB) - yearly AE + history,-0.05123744889055967,-0.08976316065556189,-0.010717079881873386,True
+water_gain,olmoearth monthly + history (GRU) - yearly AE + history,-0.11246512566773222,-0.16098205322417297,-0.06090379093823374,True
+water_gain,all monthly products + history (XGB) - yearly AE + history,0.004911244635098909,-0.01811933815404655,0.02742037772214608,False
+water_loss,yearly TE + history - yearly AE + history,0.060164103308335444,-0.07901290543377457,0.1557258476448984,False
+water_loss,yearly TE - yearly AE + history,0.07953231569786577,-0.11569025736989472,0.2234107723067915,False
+water_loss,presto monthly (XGB) - yearly AE + history,0.08420459796244598,-0.0735076817469539,0.24787799416771247,False
+water_loss,presto monthly + history (XGB) - yearly AE + history,0.09404050997146186,-0.07566717893117422,0.25768928752943343,False
+water_loss,presto monthly + history (GRU) - yearly AE + history,-0.10663914029125567,-0.25868259894026757,0.04365583552121437,False
+water_loss,prithvi monthly (XGB) - yearly AE + history,0.02933747880183697,-0.14688884021769683,0.16091579211579213,False
+water_loss,prithvi monthly + history (XGB) - yearly AE + history,0.06612149424052689,-0.08624655153294003,0.1909593099474137,False
+water_loss,prithvi monthly + history (GRU) - yearly AE + history,-0.04253756291701805,-0.18077582371026513,0.08120454231059947,False
+water_loss,olmoearth monthly (XGB) - yearly AE + history,-0.11149740882433415,-0.2300764369108524,-0.021277705409938657,True
+water_loss,olmoearth monthly + history (XGB) - yearly AE + history,-0.08544458927215494,-0.20052297011905756,0.02529572882331512,False
+water_loss,olmoearth monthly + history (GRU) - yearly AE + history,-0.1676713478025081,-0.32508517258908626,-0.03897084899789796,True
+water_loss,all monthly products + history (XGB) - yearly AE + history,0.02037578192593677,-0.11402597536195459,0.14746384435595672,False
+deforestation,yearly TE + history - yearly AE + history,0.011008490788178253,-0.05306260396515279,0.07354642927959358,False
+deforestation,yearly TE - yearly AE + history,0.0049903701437565865,-0.05244930863938858,0.06811659999021108,False
+deforestation,presto monthly (XGB) - yearly AE + history,-0.03164149831907575,-0.08141147508400719,0.021908483658920883,False
+deforestation,presto monthly + history (XGB) - yearly AE + history,-0.042528784695841274,-0.0955913580057813,0.008897213933261717,False
+deforestation,presto monthly + history (GRU) - yearly AE + history,-0.028080788009530167,-0.06834747506582513,0.012160067876109269,False
+deforestation,prithvi monthly (XGB) - yearly AE + history,0.03199690995095872,-0.013175122559960725,0.07799150414013001,False
+deforestation,prithvi monthly + history (XGB) - yearly AE + history,0.035137193231898255,-0.009306269288766553,0.08239215659674697,False
+deforestation,prithvi monthly + history (GRU) - yearly AE + history,0.07012663695515405,0.018768697962523687,0.12512378029618657,True
+deforestation,olmoearth monthly (XGB) - yearly AE + history,-0.035985091735481325,-0.09066794431921595,0.016074130136080826,False
+deforestation,olmoearth monthly + history (XGB) - yearly AE + history,-0.021069092639314543,-0.07368048117970458,0.030224604205855345,False
+deforestation,olmoearth monthly + history (GRU) - yearly AE + history,0.022907603126215797,-0.05046022993936684,0.11670908652469864,False
+deforestation,all monthly products + history (XGB) - yearly AE + history,-0.0055444874960299895,-0.051914893145864775,0.03198142149807517,False

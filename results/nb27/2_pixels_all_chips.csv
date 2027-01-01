@@ -1,0 +1,9 @@
+method,group,macro_F1,accuracy,kappa,F1_low,F1_high,macro_F1_interior,F1 water,F1 trees,F1 crops,F1 built,F1 rangeland,F1 bare,F1 flooded_veg
+Always the most common class,Baseline,0.091,0.465,0.0,0.08,0.1,0.093,0.0,0.0,0.635,0.0,0.0,0.0,0.0
+Esri,Published map,0.503,0.67,0.539,0.456,0.533,0.538,0.566,0.652,0.805,0.694,0.276,0.409,0.117
+Dynamic World,Published map,0.509,0.645,0.518,0.463,0.541,0.54,0.584,0.653,0.762,0.663,0.25,0.397,0.256
+"Esri, retrained",Retrained map,0.468,0.673,0.539,0.422,0.501,0.499,0.576,0.657,0.805,0.694,0.132,0.409,0.0
+"Dynamic World, retrained",Retrained map,0.53,0.69,0.565,0.483,0.566,0.565,0.605,0.718,0.802,0.715,0.181,0.393,0.294
+"Esri + Dynamic World, retrained",Retrained map,0.536,0.698,0.577,0.489,0.569,0.57,0.592,0.723,0.809,0.726,0.198,0.39,0.312
+AlphaEarth,Embedding,0.597,0.717,0.603,0.526,0.636,0.639,0.671,0.717,0.821,0.751,0.287,0.639,0.291
+AlphaEarth + both maps,Combined,0.595,0.718,0.605,0.53,0.629,0.635,0.651,0.723,0.821,0.756,0.271,0.662,0.279

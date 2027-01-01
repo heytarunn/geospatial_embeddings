@@ -1,0 +1,19 @@
+test,question,median difference in AUC,clearly better in,clearly worse in
+new places,map model against the best simple rule,0.04188361374257171,11 of 16,0 of 16
+new places,embeddings against images,0.02016980481189412,3 of 16,0 of 16
+new places,embeddings against the image network,0.19875311016562502,12 of 16,0 of 16
+new places,monthly added to yearly embeddings,0.002568306765873052,3 of 16,1 of 16
+new places,yearly added to monthly embeddings,0.02041129278675785,7 of 16,0 of 16
+new places,images added to map history,0.0017139624156349287,1 of 16,3 of 16
+new places,embeddings added to map history,0.0008722838918249765,0 of 16,2 of 16
+new places,scrambled embeddings added to map history,-0.008877405702422903,0 of 16,15 of 16
+new places,embeddings added to history and images,-0.00018601297061449085,0 of 16,3 of 16
+"new places, later year",map model against the best simple rule,0.029792197988999014,6 of 12,0 of 12
+"new places, later year",embeddings against images,0.01974651275209044,2 of 12,1 of 12
+"new places, later year",embeddings against the image network,0.20312380371784988,9 of 12,0 of 12
+"new places, later year",monthly added to yearly embeddings,0.010089104640806534,1 of 12,0 of 12
+"new places, later year",yearly added to monthly embeddings,0.021054374846160795,3 of 12,0 of 12
+"new places, later year",images added to map history,-0.00790390813646985,0 of 12,2 of 12
+"new places, later year",embeddings added to map history,-0.009132176589560947,0 of 12,3 of 12
+"new places, later year",scrambled embeddings added to map history,-0.009375769193861128,0 of 12,10 of 12
+"new places, later year",embeddings added to history and images,-0.0007498477437655748,0 of 12,3 of 12

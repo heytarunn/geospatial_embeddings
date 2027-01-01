@@ -1,0 +1,9 @@
+A,B,A minus B,low,high,result
+AlphaEarth,Esri,0.094,0.044,0.122,A better
+AlphaEarth,Dynamic World,0.087,0.032,0.118,A better
+AlphaEarth,"Esri, retrained",0.129,0.078,0.156,A better
+AlphaEarth,"Dynamic World, retrained",0.067,0.034,0.092,A better
+AlphaEarth,"Esri + Dynamic World, retrained",0.061,0.025,0.085,A better
+AlphaEarth + both maps,AlphaEarth,-0.002,-0.011,0.01,not clear
+"Esri, retrained",Esri,-0.035,-0.052,-0.015,B better
+"Dynamic World, retrained",Dynamic World,0.02,-0.019,0.05,not clear
